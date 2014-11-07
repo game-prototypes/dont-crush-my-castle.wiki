@@ -5,6 +5,9 @@ Planned Features:
 - [ ] Custom Campaign mode
 - [ ] Random [Maps](Maps)   
 - [ ] Custom enemies/builds   
+
+To check the latest version [click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/Development)
+
  
 Don't Crush My Castle is being developed in C++ with [Allegro 5](https://github.com/liballeg/allegro5) and [Tiled](https://github.com/bjorn/tiled)
 
