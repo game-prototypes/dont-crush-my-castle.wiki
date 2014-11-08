@@ -1,0 +1,31 @@
+For Don't Crush My Castle Debugging, debug_log.h is used.
+
+* `enum log_type{comment,warning,err,fatal_error}` define type of log
+
+### Variables
+Following variables are into debug_log namespace (e.g. `debug_log::version`) and can be used to modify the default behaviour of debug_log::report function
+* `const string version` defines the program version(which will appear in log)
+* `const string log_file` defines the output log file (by default dcmc.log)
+* `const bool show_contact` if true show the contact info in terminal log
+* `const string contact_info` the info that will appear when `show_contact==true`
+Following variables allow developer to override all the report options defined in each report
+* `const bool hide_assert` if true, reports won't asser
+* `const bool hide_write` if true, reports won't write on debug log file
+* `const bool hide_show` if true, reports won't appear on execution
+Following variables override the settings given by previous options
+* `const bool force_assert` if true, every report will assert
+* `const bool force_write` if true, every report will write on file
+* `const bool force_show` if true, every report will show on execution
+If, for example, `force_show==true` every report will show, even if `hide_show==true`
+
+###Functions
+* `void report(string error,log_type type,bool write,bool show,bool assert=false)` will make a report with given options (e.g. `debug_log::report("fail with something",fatal_error,true,true,true)` will assert the program after showing the error in terminal and writing it in log file.
+* `void report(string error,log_type=comment)` will make a report (with show==true), calling this is the same as calling `report(error,log_type,false,true,false)`
+
+###Example output of debug log
+```
+V0.1::Log - Error
+This is a test (asserted)
+------------
+```
+Output of calling `debug_log::report("This is a test",err,true,true,true);`
