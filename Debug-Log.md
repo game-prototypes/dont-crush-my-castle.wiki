@@ -1,4 +1,4 @@
-For Don't Crush My Castle Debugging, debug_log.h is used.
+For Don't Crush My Castle Debugging, [debug_log.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Development/libs/debug_log.h) is used.
 
 * `enum log_type{comment,warning,err,fatal_error}` define type of log
 
