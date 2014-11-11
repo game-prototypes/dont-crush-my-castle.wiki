@@ -1,5 +1,5 @@
 # Welcome
-Don't Crush My Castle is an open-source and highly-customizable tower defense programmed in C++ by @demiurgosoft
+Don't Crush My Castle is an open-source and highly-customizable tower defense programmed in C++
 
 Planned Features:
 - [ ] Custom Campaign mode
