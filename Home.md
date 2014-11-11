@@ -17,6 +17,7 @@ This project participates in the following contests:
 
 * [Certamen de Proyectos Libres de la UGR](http://osl.ugr.es/bases-de-los-premios-a-proyectos-libres-de-la-ugr/)
 
+Too see the full Documentation [click here](Documentation)
 ### Find Don't Crush My Castle in:
 [GitHub](https://github.com/demiurgosoft/dont-crush-my-castle)
 
