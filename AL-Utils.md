@@ -1,6 +1,6 @@
 Al Utils are some generic utilities based on ALLEGRO 5.0 for drawing and manipulation bitmaps ([See Here](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Development/lib/al_utils.h))
 
-##Al Utils Functions:
+###Al Utils Functions:
 
 * `void resize_bitmap(ALLEGRO_BITMAP *&bitmap,unsigned int x,unsigned int y);` Resize given bitmap (bmp) to given sizes x and y (original bitmap will be destroyed and bmp will point to resized bitmap)
 
