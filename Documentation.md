@@ -8,7 +8,7 @@ To check the repositories or get more info go to the wiki [Home](Home)
 ###Index
 Don't Crush my Castle documentation is divided in the following parts:
 * **[Maps](Maps)**
-  * [Tiles](Tiles)
+  * [Tile](Tile)
   * [Tileset](Tileset)
 * _TO DO: stuff (enemies,builds...)_
 * **Other Documentation**
