@@ -2,7 +2,7 @@ For Don't Crush My Castle Debugging, [debug_log.h](https://github.com/demiurgoso
 
 * `enum log_type{comment,warning,err,fatal_error}` define type of log
 
-### Variables
+###Variables
 Following variables are into debug_log namespace (e.g. `debug_log::version`) and can be used to modify the default behaviour of debug_log::report function
 * `const string version` defines the program version(which will appear in log)
 * `const string log_file` defines the output log file (by default dcmc.log)
