@@ -1,4 +1,4 @@
-##Types references
+###Types references
 Some types are defined in _Don't Crush My Castle_, here is a small reference to those types:
 
 * **log_type**: enumeration with the different types of logs (comment,warning,err,fatal_error) defined in [Debug Log](Debug Log)
