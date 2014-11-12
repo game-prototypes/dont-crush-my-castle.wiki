@@ -11,6 +11,7 @@ Don't Crush my Castle documentation is divided in the following parts:
 * **[Maps](Maps)**
   * [Tile](Tile)
   * [Tileset](Tileset)
+  * [Tilemap](Tilemap)
 * _TO DO: stuff (enemies,builds...)_
 * **Other Documentation**
   * [AL Utils](Al Utils)
