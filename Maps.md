@@ -13,6 +13,7 @@ _Before reading more about maps, remember to check the pages about [tiles](Tile)
 **Private**
 * `vector< vector<tile_id> > background` the matrix (STL vectors) of tile_id ([See reference](Reference)), background defines the tilemap itself, placing the tiles in the position of the matrix
 * `vector< vector<bool> > foreground` same as background (foreground and background should have the same size) foreground represent the empty or occupied tiles in the map as a matrix of booleans, being true occupied and false empty
+* `string name` name (if any) of the map
 * `tileset *tiles` pointer to the [tileset](Tileset) which will be used to draw the map
 
 ###Constructors
@@ -20,8 +21,10 @@ _Before reading more about maps, remember to check the pages about [tiles](Tile)
   
 ###Methods
 **Public**
+* `void clear()` clear all the map info except the tileset
 * `int get_height()` returns the height of the map (in [tiles](Tile))
 * `int get_width()` returns the width of the map (in [tiles](Tile))
+* `string get_name()` returns the name of the map
 * `bool occupied_tile(unsigned int x,unsigned int y)` returns true if the tile in position (x,y) is occupied
 * `tile_id get_tile_id(unsigned int x,unsigned int y)` returns the id of the tile in position (x,y) ([See reference](Reference))
 * `tile_type get_tile_type(unsigned int x,unsigned int y)` returns the [type of the tile](Reference) in position (x,y)
