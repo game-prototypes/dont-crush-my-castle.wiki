@@ -1,5 +1,3 @@
-_Or How I Learned to Stop Worrying and Love the Bomb_
-
 ###Types reference
 Some types are defined in _Don't Crush My Castle_, here is a small reference to those types:
 
