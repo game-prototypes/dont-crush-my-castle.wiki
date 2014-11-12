@@ -23,8 +23,8 @@ _Before reading more about maps, remember to check the pages about [tiles](Tile)
 ###Methods
 **Public**
 * `void clear()` clear all the map info except the tileset
-* `int get_height()` returns the height of the map (in [tiles](Tile))
-* `int get_width()` returns the width of the map (in [tiles](Tile))
+* `unsigned int get_width()` returns the width of the map (in [tiles](Tile))
+* `unsigned int get_height()` returns the height of the map (in [tiles](Tile))
 * `string get_name()` returns the name of the map
 * `bool occupied_tile(unsigned int x,unsigned int y)` returns true if the tile in position (x,y) is occupied
 * `tile_id get_tile_id(unsigned int x,unsigned int y)` returns the id of the tile in position (x,y) ([See reference](Reference))
