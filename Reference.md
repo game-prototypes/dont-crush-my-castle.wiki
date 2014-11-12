@@ -9,6 +9,7 @@ Some types are defined in _Don't Crush My Castle_, here is a small reference to 
 
 ###Global Variables
 * `const string tmx_tiletype_property="tiletype"` defines the name of the property where the tile_type will be defined on a tmx file
+
 ###Other definitions
 * **empty_tile**: boolean value defined as 0(false) representing an empty tile on foreground [map](Maps)
 * **occupied_tile**: boolean value define as 1(true) representing an occupied tile on foreground [map](Maps)
