@@ -1,7 +1,8 @@
+###Overview
 Maps in Don't Crush My Castle are [TileMaps](Maps), this means that all the map is composed by simple images (called Tiles), each tile define a bitmap that will be used to draw the tile and a type that will define the kind of tile, also, each tile has an id defined in his (Tileset)[Tileset].
 Tile class is defined on [tileset.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Maps/tileset.h)
 
-###Types of Tiles
+**Types of Tiles**   
 Tiles are defined with a tile_type enum ([See Reference](Reference)), which defines the behaviour of the tile in-game, the different types are:
 * _blocked:_ defines a tile where it is not allowed to build anything, enemies can't pass through blocked tiles
 * _road:_ defines a tile where player can't build anything, enemies will pass through these tiles, and there must be a connection of road tiles between spawner and castle (this may change in the future)
