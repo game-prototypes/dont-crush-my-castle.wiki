@@ -1,5 +1,6 @@
-###Overview
+_Or How I Learned to Stop Worrying and Love the Bug_
 
+###Overview
 For Don't Crush My Castle Debugging, [debug_log.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Development/libs/debug_log.h) is used to handle the bugs.   
  _yeah,we have spent more time dealing with bugs than doing actual programming_
 
