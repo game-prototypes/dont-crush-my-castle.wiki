@@ -17,7 +17,7 @@ Tiles are defined with a tile_type enum ([See Reference](Reference)), which defi
 * `tile_type type` defines the type of tile (blocked,road,special or null_tile) as a _tile_type_ enum ([See Reference](Reference))
 
 **Private**
-* `ALLEGRO_BITMAP* bitmap` pointer to the bitmap (allegro_bitmap) that will be used to draw the tile
+* `ALLEGRO_BITMAP* bitmap` pointer to the bitmap (allegro_bitmap) that will be used to draw the tile **it is heavily recommended to assign only one tile for each bitmap, avoiding duplicated pointers, because the bitmap will be destroyed when the tile is destroyed** (and we don't like null pointers)
 
 ###Constructors
 * `tile()` default constructor, defines a tile with null type
