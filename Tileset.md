@@ -24,7 +24,7 @@ Some definitions are given to use in the class (see all definitions and global v
 
 **Public**
 * `void clear()` erases all the data from tileset, this will destroy the tiles bitmap and set tiles size to 0
-* `tile get_tile(tile_id id)` returns the [tile](Tile) defined by the [tile_id](Reference) (seriously, if you don't understand the description, go back to the [Documentation Page](Documentation)
+* `tile get_tile(tile_id id)` returns the [tile](Tile) defined by the [tile_id](Reference) (_seriously, if you don't understand the description, go back to the [Documentation Page](Documentation)_
 * `unsigned int get_tile_width()` returns the width of a tile (in pixels)
 * `unsigned int get_tile_height()` returns the height of a tile (in pixels)
 * `string get_name()` returns tileset name
