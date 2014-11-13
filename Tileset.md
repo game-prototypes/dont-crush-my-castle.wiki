@@ -19,7 +19,7 @@ Some definitions are given to use in the class (see all definitions and global v
 
 ###Constructors
 * `tileset()` default constructors, with empty name, and tile size equals to 0,0
-* `tileset(string name,const ALLEGRO_BITMAP* bitmap,const vector<tile_type> & types,unsigned int width,unsigned int height,int ntiles=-1)` full constructor of a tileset, given by a name, a bitmap (which will be sliced into ntiles tiles with [slice_bitmap](Al Utils)), tiles types are given in the types vector, and each tile size is given with width and height, if ntiles<=0, it will generates all the possible tiles in the bitmap
+* `tileset(const string &name,const ALLEGRO_BITMAP* bitmap,const vector<tile_type> & types,unsigned int width,unsigned int height,int ntiles=-1)` full constructor of a tileset, given by a name, a bitmap (which will be sliced into ntiles tiles with [slice_bitmap](Al Utils)), tiles types are given in the types vector, and each tile size is given with width and height, if ntiles<=0, it will generates all the possible tiles in the bitmap
 * `tileset(const ALLEGRO_BITMAP* bitmap,const vector<tile_type> &types,unsigned int width,unsigned int height,int ntiles=-1)` same as full constructor but without a name (which will be an empty name by default) 
 
 ###Methods
