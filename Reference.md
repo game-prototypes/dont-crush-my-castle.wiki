@@ -8,5 +8,4 @@ Some types are defined in _Don't Crush My Castle_, here is a small reference to 
 * **tile_id**: define the data type for a tile id (the id referenced in a [tileset](Tileset) and [tilemap](Tilemap)), currently defined as int in [Tileset](Tileset)
 
 ###Other definitions
-* **empty_tile**: boolean value defined as 0(false) representing an empty tile on foreground [map](Maps)
-* **occupied_tile**: boolean value define as 1(true) representing an occupied tile on foreground [map](Maps)
+_Nothing to see here, keep moving_
