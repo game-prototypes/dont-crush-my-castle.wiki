@@ -6,7 +6,6 @@ Tileset stores and defines a set of [tiles](Tile) to be used when drawing a [map
 ###Definitions
 Some definitions are given to use in the class (see all definitions and global variables in [Reference page](Reference))
 * **tile_id** define the data type to store a tile id (the id referenced in a tileset and tilemap), currently defined as int.
-* `const string tmx_tiletype_property="tiletype"` global variable, defines the name of the property where the tile_type will be defined on a tmx file _(currently unused)_
 
 ###Variables
 **Private**
@@ -14,6 +13,9 @@ Some definitions are given to use in the class (see all definitions and global v
 * `string name` name (if any) of the tileset
 * `unsigned int tile_width` the width of a tile (in pixels)
 * `unsigned int tile_height` the height of a tile (in pixels)
+    
+**Static**
+* `const static string tmx_tiletype_property` defines the name of the property (_by default tmx_tiletype_property="tiletype"_) where the tile_type will be defined on a tmx file _(currently unused)_
 
 ###Constructors
 * `tileset()` default constructors, with empty name, and tile size equals to 0,0
