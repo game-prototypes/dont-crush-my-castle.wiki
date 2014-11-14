@@ -23,8 +23,8 @@ Following variables override the settings given by previous options
 If, for example, `force_show==true` every report will show, even if `hide_show==true`
 
 ###Functions
-* `void report(string error,log_type type,bool write,bool show,bool assert=false)` will make a report with given options (e.g. `debug_log::report("fail with something",fatal_error,true,true,true)` will assert the program after showing the error in terminal and writing it in log file.
-* `void report(string error,log_type=comment)` will make a report (with show==true), calling this is the same as calling `report(error,log_type,false,true,false)`
+* `void report(const string &error,log_type type,bool write,bool show,bool assert=false)` will make a report with given options (e.g. `debug_log::report("fail with something",fatal_error,true,true,true)` will assert the program after showing the error in terminal and writing it in log file.
+* `void report(const string &error,log_type type=comment)` will make a report (with show==true), calling this is the same as calling `report(error,type,false,true,false)`, by default log_type will be comment
 
 ###Example output of debug log
 ```
