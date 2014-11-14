@@ -24,16 +24,22 @@ _Before reading more about maps, remember to check the pages about [tiles](Tile)
   
 ###Methods
 **Public**
-* `void clear()` clear all the map info except the tileset
 * ~~`void loadtmx(const string &filename)`~~ loads a map from a tmx file (not implemented yet)
+* `void clear()` clear all the map info except the tileset
+* `void occupy_tile(unsigned int x,unsigned int y)` set tile in position x,y to occupied
+* `void occupy_section(unsigned int x,unsigned int y,unsigned int width,unsigned int height)` set all tiles in the given section to occupied
+* `void free_tile(unsigned int x,unsigned int y)` set given tile to empty
+* `void free_section(unsigned int x,unsigned int y,unsigned int width,unsigned int height)` set given section to empty
 * `unsigned int get_width() const` returns the width of the map (in [tiles](Tile))
 * `unsigned int get_height() const` returns the height of the map (in [tiles](Tile))
 * `string get_name() const` returns the name of the map
-* `bool occupied_tile(unsigned int x,unsigned int y) const` returns true if the tile in position (x,y) is occupied
+* `bool empty_tile(unsigned int x,unsigned int y) const` returns true if the tile in position (x,y) is empty
+* `bool empty_section(unsigned int x,unsigned int y,unsigned int width,unsigned int height) const` return true if all the tiles in the section of the given size (width x height) starting from position (x,y) (included) are empty, if the section (or part of it) is out of bounds return false
 * `tile_id get_tile_id(unsigned int x,unsigned int y) const` returns the id of the tile in position (x,y) ([See reference](Reference))
 * `tile_type get_tile_type(unsigned int x,unsigned int y) const` returns the [type of the tile](Reference) in position (x,y)
 * `void draw_tilemap() const` draw the tilemap in the target bitmap, using the tiles stores in the tileset
 
 **Private**
 * `void init_foreground_matrix(int width,int height)` initializes foreground matrix to given size and with all elements to 0 (empty)
+* `bool in_matrix(unsigned int x,unsigned int y)` return true if the given position is within the range of the map matrix
 * `void check()` check that the class is working properly, reporting through [debug_log](Debug Log)
