@@ -2,11 +2,11 @@ _This Documentation is from a code still under heavy development, you may find e
 ###Overview
 Don't Crush my Castle is a tiled-based tower defense game, so all the maps in the game are made from cells where all objects, enemies and buildings are placed.
 
-For the creation of new maps, the application [Tiled](https://github.com/bjorn/tiled) will be used, this means that Don't Crush My Castle will work with tmx maps.Also, it is expected to add random map creation to Don't Crush My Castle as well as quick an easy maps and textures import.
+For the creation of new maps, the application [Tiled](https://github.com/bjorn/tiled) will be used, this means that Don't Crush My Castle will work with tmx maps. Also, it is expected to add random map creation to Don't Crush my Castle as well as quick an easy maps and textures import.
 
 To see the latest features [click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/Development)
 
-All code involving maps is placed under [lib/map directory](https://github.com/demiurgosoft/dont-crush-my-castle/tree/Maps/lib/map), a map is basically a matrix with an index to a [Tile](Tile) in each position, the class Tilemap representing a map is implmented in the files [tilemap.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Maps/lib/map/tilemap.h) and [tilemap.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Maps/lib/map/tilemap.cpp)
+All code involving maps is placed under [lib/map directory](https://github.com/demiurgosoft/dont-crush-my-castle/tree/Development/lib/map), a map is basically a matrix with an index to a [Tile](Tile) in each position, the class Tilemap representing a map is implmented in the files [tilemap.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Development/lib/map/tilemap.h) and [tilemap.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Development/lib/map/tilemap.cpp)
 
 _Before reading more about maps, remember to check the pages about [tiles](Tile) and [tilesets](Tileset) as well as the [reference](Reference)_
 
@@ -18,19 +18,22 @@ _Before reading more about maps, remember to check the pages about [tiles](Tile)
 * `tileset *tiles` pointer to the [tileset](Tileset) which will be used to draw the map
 
 ###Constructors
-* `tilemap()` default constructor  
+* `tilemap()` default constructor
+* `tilemap(const string &name,const vector< vector<tile_id> > &background,tileset *tiles)`full constructor with a name, a matrix of tile_id and a pointer to a [tileset](Tileset), foreground with the same size as background will be automatically generated, with all the tiles to 0 (empty) by default
+* `tilemap(const vector< vector<tile_id> > &background,tileset *tiles)` same as before, but the map will have an empty name
   
 ###Methods
 **Public**
 * `void clear()` clear all the map info except the tileset
-* `unsigned int get_width()` returns the width of the map (in [tiles](Tile))
-* `unsigned int get_height()` returns the height of the map (in [tiles](Tile))
-* `string get_name()` returns the name of the map
-* `bool occupied_tile(unsigned int x,unsigned int y)` returns true if the tile in position (x,y) is occupied
-* `tile_id get_tile_id(unsigned int x,unsigned int y)` returns the id of the tile in position (x,y) ([See reference](Reference))
-* `tile_type get_tile_type(unsigned int x,unsigned int y)` returns the [type of the tile](Reference) in position (x,y)
-* `void draw_tilemap()` draw the tilemap in the target bitmap, using the tiles stores in the tileset
+* ~~`void loadtmx(const string &filename)`~~ loads a map from a tmx file (not implemented yet)
+* `unsigned int get_width() const` returns the width of the map (in [tiles](Tile))
+* `unsigned int get_height() const` returns the height of the map (in [tiles](Tile))
+* `string get_name() const` returns the name of the map
+* `bool occupied_tile(unsigned int x,unsigned int y) const` returns true if the tile in position (x,y) is occupied
+* `tile_id get_tile_id(unsigned int x,unsigned int y) const` returns the id of the tile in position (x,y) ([See reference](Reference))
+* `tile_type get_tile_type(unsigned int x,unsigned int y) const` returns the [type of the tile](Reference) in position (x,y)
+* `void draw_tilemap() const` draw the tilemap in the target bitmap, using the tiles stores in the tileset
 
 **Private**
-* `void init_matrix(int width,int height)` initializes both foreground and background matrixes, erasing all the elements (if any), resizing both matrixes and setting foreground to 0 (empty)
+* `void init_foreground_matrix(int width,int height)` initializes foreground matrix to given size and with all elements to 0 (empty)
 * `void check()` check that the class is working properly, reporting through [debug_log](Debug Log)
