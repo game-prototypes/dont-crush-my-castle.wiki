@@ -15,26 +15,28 @@ Some definitions are given to use in the class (see all definitions and global v
 * `unsigned int tile_height` the height of a tile (in pixels)
     
 **Static**
-* `const static string tmx_tiletype_property` defines the name of the property (_by default tmx_tiletype_property="tiletype"_) where the tile_type will be defined on a tmx file _(currently unused)_
+* ~~`const static string tmx_tiletype_property`~~ defines the name of the property (_by default tmx_tiletype_property="tiletype"_) where the tile_type will be defined on a tmx file _(currently unused)_
 
 ###Constructors
 * `tileset()` default constructors, with empty name, and tile size equals to 0,0
-* `tileset(const string &name,const ALLEGRO_BITMAP* bitmap,const vector<tile_type> & types,unsigned int width,unsigned int height,int ntiles=-1)` full constructor of a tileset, given by a name, a bitmap (which will be sliced into ntiles tiles with [slice_bitmap](Al Utils)), tiles types are given in the types vector, and each tile size is given with width and height, if ntiles<=0, it will generates all the possible tiles in the bitmap
-* `tileset(const ALLEGRO_BITMAP* bitmap,const vector<tile_type> &types,unsigned int width,unsigned int height,int ntiles=-1)` same as full constructor but without a name (which will be an empty name by default) 
+* `tileset(const string &name,ALLEGRO_BITMAP* bitmap,const vector<tile_type> & types,unsigned int width,unsigned int height,int ntiles=-1)` full constructor of a tileset, given by a name, a bitmap (which will be sliced into ntiles tiles with [slice_bitmap](Al Utils)), tiles types are given in the types vector, and each tile size is given with width and height, if ntiles<=0, it will generates all the possible tiles in the bitmap
+* `tileset(ALLEGRO_BITMAP* bitmap,const vector<tile_type> &types,unsigned int width,unsigned int height,int ntiles=-1)` same as full constructor but without a name (which will be an empty name by default) 
 
+###Destructor
+* `~tileset()` destroy all the bitmaps of each [tile](Tile) in the tile_list
 ###Methods
 
 **Public**
-* `void clear()` erases all the data from tileset, this will destroy the tiles bitmap and set tiles size to 0
-* `tile get_tile(tile_id id)` returns the [tile](Tile) defined by the [tile_id](Reference) (_seriously, if you don't understand the description, go back to the [Documentation Page](Documentation)_
-* `unsigned int get_tile_width()` returns the width of a tile (in pixels)
-* `unsigned int get_tile_height()` returns the height of a tile (in pixels)
-* `string get_name()` returns tileset name
-* `void draw_tile(tile_id id,float x,float y)` draw the [tile](Tile) given by the tile_id in the position (x,y)
+* `unsigned int size() const` returns the size of the tileset
+* `tile get_tile(tile_id id) const` returns the [tile](Tile) defined by the [tile_id](Reference) (_seriously, if you don't understand the description, go back to the [Documentation Page](Documentation)_
+* `unsigned int get_tile_width() const` returns the width of a tile (in pixels)
+* `unsigned int get_tile_height() consr` returns the height of a tile (in pixels)
+* `string get_name() const` returns tileset name
+* `void draw_tile(tile_id id,float x,float y) const` draw the [tile](Tile) given by the tile_id in the position (x,y)
 * `void draw_scaled_tile(tile_id id,float x,float y,unsigned int width,unsigned int height)` draw the tile bitmap scaled to given width and height
 * `void resize_tileset(int width,int height)` resize all the bitmaps of the tileset to the given size _All the bitmaps will be resized permanently, so you will never recover the original bitmaps...ever_
-
+* `void destroy_tileset()` destroy all the bitmaps of the tiles, clear the tile_list and the name and set tile_height and tile_width to 0
 **Private**
-* `bool add_tile(tile_id id,tile_type type,const ALLEGRO_BITMAP* bitmap)` create a new tile with the given parameters, return true if a new tile was inserted, false if the given id was already on use
-* `void load_from_bitmap(const ALLEGRO_BITMAP* bitmap,const vector<tile_types> & types,unsigned int twidth,unsigned int theight,int ntiles)` slices ntiles from the given bitmap (each tile with twidth and theight size) assigning to each one the type given by types vector, if ntiles<=0 all possible tiles will be sliced, if types vector size is less than sliced bitmaps, all new bitmaps will have the default parameter null_tile for its type, all tiles will have an id from 0 to ntiles
+* `bool add_tile(tile_id id,tile_type type,ALLEGRO_BITMAP* bitmap)` create a new tile with the given parameters, return true if a new tile was inserted, false if the given id was already on use
+* `void load_from_bitmap(ALLEGRO_BITMAP* bitmap,const vector<tile_types> & types,unsigned int twidth,unsigned int theight,int ntiles)` slices ntiles from the given bitmap (each tile with twidth and theight size) assigning to each one the type given by types vector, if ntiles<=0 all possible tiles will be sliced, if types vector size is less than sliced bitmaps, all new bitmaps will have the default parameter null_tile for its type, all tiles will have an id from 0 to ntiles
 * `void check()` check that the class is working properly, reporting any warning or error with [debug_log](Debug Log)
