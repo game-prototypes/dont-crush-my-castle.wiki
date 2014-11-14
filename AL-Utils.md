@@ -5,3 +5,5 @@ Al Utils are some generic utilities based on ALLEGRO 5.0 for drawing and manipul
 * `void resize_bitmap(ALLEGRO_BITMAP *&bitmap,unsigned int x,unsigned int y)` Resize given bitmap (bmp) to given sizes x and y (original bitmap will be destroyed and bmp will point to resized bitmap)
 
 * `vector<ALLEGRO_BITMAP*> slice_bitmap(ALLEGRO_BITMAP *bitmap,int width,int height,int ntiles=-1)`  _Slice_ given bitmap in small bitmaps (returned in a vector of pointers), each _piece_ has the given sizes (widthxheight), also is possible to assign a max number of tiles (ntiles) to slice, for example if the given bitmap have tiles at the end you don't want to slice.
+
+* ~~`al_start(ALLEGRO_DISPLAY *&display,ALLEGRO_EVENT_QUEUE *&event_queue,ALLEGRO_TIMER *&timer)`~~ start allegro with the basic configuration for Don't Crush My Castle (not tested yet)
