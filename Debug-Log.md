@@ -1,12 +1,12 @@
 > Or How I Learned to Stop Worrying and Love the Bug
 
 ###Overview
-For Don't Crush My Castle Debugging, [debug_log.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Development/libs/debug_log.h) is used to handle the bugs.   
+For Don't Crush My Castle Debugging, [debug_log.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Development/libs/debug_log.h) is used to handle the bugs, defined as a `namespace debug_log`  
  _yeah,we have spent more time dealing with bugs than doing actual programming_
 
 * `enum log_type{comment,warning,err,fatal_error}` define type of log report ([See Reference](Reference))
 
-###Variables (Global)
+###Variables
 Following variables are into debug_log namespace (e.g. `debug_log::version`) and can be used to modify the default behaviour of debug_log::report function
 * `const string version` defines the program version(which will appear in log)
 * `const string log_file` defines the output log file (by default dcmc.log)
