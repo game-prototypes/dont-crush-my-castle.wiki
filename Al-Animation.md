@@ -38,6 +38,7 @@ _Speed and duration values will change according to the given timer and animatio
 * `draw(double x,double y)` draw the current frame in the position x,y of the target bitmap
 * `draw_resized(double x,double y,unsigned int width,unsigned int height) const` draw the current frame in position x,y, resizing it to given width and height _note that this function have worse performance that draw_
 * `void destroy()` destroy all the bitmaps in the animation and set all the values to default _only use this when there are no instances of al_anim with the same bitmaps still in use
+
 **Private**
 * `void load_from_bitmap(ALLEGRO_BITMAP *bitmap,unsigned int width,unsigned int height)` slices given bitmap in small bitmaps as frames
 * `void check() const` check that the class is working properly and report all problems using [Debug Log](Debug Log)
