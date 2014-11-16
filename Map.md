@@ -6,7 +6,7 @@ For the creation of new maps, the application [Tiled](https://github.com/bjorn/t
 
 To see the latest features [click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development/lib/map)
 
-All code involving maps is placed under [lib/map directory](https://github.com/demiurgosoft/dont-crush-my-castle/tree/Development/lib/map), a map is basically a matrix with an index to a [Tile](Tile) in each position, the class Tilemap representing a map is implmented in the files [tilemap.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Development/lib/map/tilemap.h) and [tilemap.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Development/lib/map/tilemap.cpp)
+All code involving maps is placed under [lib/map directory](https://github.com/demiurgosoft/dont-crush-my-castle/tree/Development/lib/map), a map is basically a matrix with an index to a [Tile](Tile) in each position, the class Tilemap representing a map is implemented in the files [tilemap.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/map/tilemap.h) and [tilemap.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/map/tilemap.cpp)
 
 _Before reading more about maps, remember to check the pages about [tiles](Tile) and [tilesets](Tileset) as well as the [reference](Reference)_
 
