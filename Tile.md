@@ -27,5 +27,5 @@ Tiles are defined with a tile_type enum ([See Reference](Reference)), which defi
 **Public**
 * `void resize(unsigned int width,unsigned int height)` resize the bitmap of the tile to the given width and height
 * `void draw(float x,float y) const` draws tile in x,y position (this method uses al_draw_bitmap, so the tile will be drawn on the target bitmap defined by al_set_target_bitmap)
-* `draw_resized(float x,float y,unsigned int width,unsigned int height) const` same as draw, but it will resize the bitmap to given size before drawing
+* `draw_resized(float x,float y,unsigned int width,unsigned int height) const` same as draw, but it will resize the bitmap to given size before drawing _note that this function have worse performance that draw_
 * `void destroy_bitmap()` destroy the ALLEGRO_BITMAP of the tile, this function should only be called by [tileset](Tileset)
