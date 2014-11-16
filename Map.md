@@ -4,7 +4,7 @@ Don't Crush my Castle is a tiled-based tower defense game, so all the maps in th
 
 For the creation of new maps, the application [Tiled](https://github.com/bjorn/tiled) will be used, this means that Don't Crush My Castle will work with tmx maps. Also, it is expected to add random map creation to Don't Crush my Castle as well as quick an easy maps and textures import.
 
-To see the latest features [click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/Development)
+To see the latest features [click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development/lib/map)
 
 All code involving maps is placed under [lib/map directory](https://github.com/demiurgosoft/dont-crush-my-castle/tree/Development/lib/map), a map is basically a matrix with an index to a [Tile](Tile) in each position, the class Tilemap representing a map is implmented in the files [tilemap.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Development/lib/map/tilemap.h) and [tilemap.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Development/lib/map/tilemap.cpp)
 
