@@ -2,7 +2,7 @@ _This Documentation is from a code still under heavy development, you may find e
 
 ###Overview
 Maps in Don't Crush My Castle are [Tilemaps](Map), this means that all the map is composed by simple images (called Tiles), each tile define a bitmap that will be used to draw the tile and a type that will define the kind of tile, also, each tile has an id defined in his [Tileset](Tileset).
-Tile class is defined on [tile.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Development/lib/map/tile.h) and [tile.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Development/lib/map/tile.cpp)
+Tile class is defined on [tile.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/map/tile.h) and [tile.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/map/tile.cpp)
 
 **Types of Tiles**   
 Tiles are defined with a tile_type enum ([See Reference](Reference)), which defines the behaviour of the tile in-game, the different types are:
