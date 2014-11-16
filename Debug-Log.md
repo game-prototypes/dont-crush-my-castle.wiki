@@ -1,7 +1,7 @@
 > Or How I Learned to Stop Worrying and Love the Bug
 
 ###Overview
-For Don't Crush My Castle Debugging, [debug_log.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/Development/libs/debug_log.h) is used to handle the bugs, defined as a `namespace debug_log`  
+For Don't Crush My Castle Debugging, [debug_log.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/utilities/debug_log.h) is used to handle the bugs, defined as a `namespace debug_log`  
 
 * `enum log_type{comment,warning,err,fatal_error}` define type of log report ([See Reference](Reference))
 
