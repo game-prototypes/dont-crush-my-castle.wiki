@@ -14,6 +14,7 @@ Don't Crush my Castle documentation is divided in the following parts:
 * **[Enemies](Enemy)**
 * **[Other Documentation](Other Documentation)**
   * [AL Utils](Al Utils)
+  * [Al Animation](Al Animation)
   * [Debug Log](Debug Log)
   * [Reference](Reference)
 
