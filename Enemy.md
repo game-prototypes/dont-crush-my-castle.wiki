@@ -32,15 +32,15 @@ To check the latest features involving enemies, [click here](https://github.com/
 ###Constructors   
 All constructors will set the active value to false, so spawn method should be called for the enemy to start working
 * `enemy()` default constructor, set all values to 0 and the coordinates to (-1,-1)
-* `enemy(const string &name,unsigned int life,unsigned int armor,double speed,const map<enemy_animation,al_anim> &animation)` full constructor, set all values except position and destiny, this constructor also makes active=false
-* `enemy(const string &name,unsigned int life,unsigned int armor,double speed)` constructor without animation set, which should be defined using the specific methods
+* `enemy(const string &name,unsigned int life,unsigned int armor,double speed,const map<enemy_animation,al_anim> &animation,const ALLEGRO_TIMER *timer)` full constructor, set all values except position and destiny, this constructor also makes active=false
+* `enemy(const string &name,unsigned int life,unsigned int armor,double speed,const ALLEGRO_TIMER *timer)` constructor without animation set, which should be defined using the specific methods
 
 ###Methods
 
 **Public**
 * `void set_life(unsigned int life)` sets enemy life
 * `set_armor(unsigned int armor)` sets enemy armor
-* `void set_speed(double speed)` sets enemy speed, if speed<=0 a warning will be logged ([See Debug Log](Debug Log)), if speed is negative, it will automatically set to positive
+* `void set_speed(double enemy_speed,const ALLEGRO_TIMER *timer)` sets enemy speed, if speed<=0 a warning will be logged ([See Debug Log](Debug Log)), if speed is negative, it will automatically set to positive. _given speed should be in pixels per second, the given timer should be which will be used for update the enemy_
 * `void set_idle_animation(const al_anim &idle)` set the [animation](Al Animation) to use when enemy is in idle state (not moving)
 * `void set_dead_animation(const al_anim &dead)` set the animation for the enemy dying, this animation will not be looped, drawing the final frame (corpse) until deactivate is called
 * `void set_movement_animation(const al_anim &up,const al_anim &down,const al_anim &left,const al_anim &right)` sets the different animation for enemy movement(one per axis), these animations will be used simultaneously and is recommended to have the same size
