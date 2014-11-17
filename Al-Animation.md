@@ -15,6 +15,7 @@ al_animation class is defined on the files [al_anim.h](https://github.com/demiur
 * `unsigned int count` counter for the current bitmap to draw (kind of iterator over bitmap_set)
 * `unsigned int current_delay` counter of "frames" that the current bitmap has passed, this value resets to animation_delay, when it hits 0, change bitmap and resets
 * `bool active` if true, means that the animation is ready and functioning, if false, the animation will still be visible, but it will be "paused" no matter the updates
+* `bool loop` if true, the animation will loop, starting again when finished, if not, it will pause in the last frame (true by default)
 
 ###Constructors
 Even if the animation is ready to work, all constructors set active boolean to false by default, so it is important to call `activate()` method to start the animation
@@ -26,15 +27,19 @@ Even if the animation is ready to work, all constructors set active boolean to f
 
 **Public**
 * `void activate()` activates the animation, changing the bitmap when called to update certain amount of times
+* `void start()` same as activate, but resets count to 0 and current_delay (act like calling to stop and activate)
 * `void pause()` deactivate the animation, so the current bitmap will not be changed, when activated again, all the time counts will restart
 * `void stop()` same as pause, but the bitmap and current_delay are set to the default values, making the animation ready to play again since the beginning
+* `void set_frame(unsigned int frame)` set count to given frame, making the animation to start from the given frame
 * `void set_duration(double seconds,const ALLEGRO_TIMER *timer)` set the total duration of the animation (for the given timer)    
 _All the timing in the animation is relative to the given timer, and it is supposed to be handled externally by calling to update in the timer event_
 _Speed and duration values will change according to the given timer and animation frames, so the animation will fit in a integer number of timer calls_
+* `void animation_loop(bool loop)` change the value of animation loop to the given boolean
 * `double size() const` returns the number of bitmaps in the animation
 * `double duration(const ALLEGRO_TIMER *timer) const` returns the duration (in seconds) of the animation (from first frame to last) with the given timer _note that the returned duration is different to the given duration in set_duration because of commented issues_
 * `unsigned int fps(const ALLEGRO_TIMER *timer) const` returns the fps (frames per second) of the animation, _it is recommended that similar animations have a similar value of fps_
 * `bool is_active() const` return true if the animation has been activated
+* `void update()` updates one timer count the animation values, this method should be called once in each timer event for the animation to work properly (the timer should also be the same given in set_duration method, function draw should also be called in the same event to show the changes
 * `draw(double x,double y)` draw the current frame in the position x,y of the target bitmap
 * `draw_resized(double x,double y,unsigned int width,unsigned int height) const` draw the current frame in position x,y, resizing it to given width and height _note that this function have worse performance that draw_
 * `void destroy()` destroy all the bitmaps in the animation and set all the values to default _only use this when there are no instances of al_anim with the same bitmaps still in use
