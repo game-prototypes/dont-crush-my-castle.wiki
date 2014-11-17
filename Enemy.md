@@ -63,7 +63,7 @@ All constructors will set the active value to false, so spawn method should be c
 
 **Private**
 
-*`void insert_animation(enemy_animation anim,const al_anim &animation)` insert given animation into animation map, with key anim, overriding any previous animation
+* `void insert_animation(enemy_animation anim,const al_anim &animation)` insert given animation into animation map, with key anim, overriding any previous animation
 * `void set_to_idle()` set enemy to idle (stopping all animations and loading idle animation)
 * `void stop_movement_anim()` stop all movement animations
 * `void check()` checks the enemy is ready to spawn (all animations and values set correctly) showing the errors with [Debug Log](Debug Log)
