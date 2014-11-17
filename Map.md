@@ -14,6 +14,7 @@ _Before reading more about maps, remember to check the pages about [tiles](Tile)
 **Private**
 * `vector< vector<tile_id> > background` the matrix (STL vectors) of tile_id ([See reference](Reference)), background defines the tilemap itself, placing the tiles in the position of the matrix
 * `vector< vector<bool> > foreground` same as background (foreground and background should have the same size) foreground represent the empty or occupied tiles in the map as a matrix of booleans, being true occupied and false empty
+* `vector< vector<int> > path_map` each ground tile connected to the destination has an integer value over 0 (-1 all ground or unconnected road tiles), being 0 the final destination(wall) and each number the distance (in tiles) to the closest destination tile
 * `string name` name (if any) of the map
 * `tileset *tiles` pointer to the [tileset](Tileset) which will be used to draw the map
 
@@ -40,6 +41,7 @@ _Before reading more about maps, remember to check the pages about [tiles](Tile)
 * `void draw_tilemap() const` draw the tilemap in the target bitmap, using the tiles stores in the tileset
 
 **Private**
-* `void init_foreground_matrix(int width,int height)` initializes foreground matrix to given size and with all elements to 0 (empty)
+* `void init_matrix(int width,int height)` initializes foreground matrix and path_map to given size and with all elements to 0 (empty) and -1 respectively
+* `void update_path_map(vector< pair<unsigned int,unsigned int> > destination)` updates path_map with the current background map and the given tiles as destinations
 * `bool in_matrix(unsigned int x,unsigned int y)` return true if the given position is within the range of the map matrix
 * `void check()` check that the class is working properly, reporting through [debug_log](Debug Log)
