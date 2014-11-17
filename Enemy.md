@@ -43,7 +43,27 @@ All constructors will set the active value to false, so spawn method should be c
 * `void set_speed(double speed)` sets enemy speed, if speed<=0 a warning will be logged ([See Debug Log](Debug Log)), if speed is negative, it will automatically set to positive
 * `void set_idle_animation(const al_anim &idle)` set the [animation](Al Animation) to use when enemy is in idle state (not moving)
 * `void set_dead_animation(const al_anim &dead)` set the animation for the enemy dying, this animation will not be looped, drawing the final frame (corpse) until deactivate is called
+* `void set_movement_animation(const al_anim &up,const al_anim &down,const al_anim &left,const al_anim &right)` sets the different animation for enemy movement(one per axis), these animations will be used simultaneously and is recommended to have the same size
+* `string get_name() const` returns the enemy name
+* `unsigned int get_life() const` returns the enemy remaining life
+* `pair<double,double> get_position() const` return current position given in a pair of coordinates x,y
+* `pair<double,double> get_destiny() const` return destiny of the enemy (if equals to position, the neemy is on idle)
+* `bool alive() const` true if the enemy still alive(life>0)
+* `bool spawned() const` true if enemy is active (after calling spawn)
+* `bool idle() const` true if enemy is on idle state (position equals destiny)
+* `void spawn(double posx,double posy)` sets the enemy to active (spawned) in the position given, the enemy will be on idle state by default (dead if life=0) until move_to is called
+* `void stop()` sets the destiny to the current position, stopping the movement, making the enemy to be in a idle state
+* `decrease_life(unsigned int dam)` decrease life in dam value (without counting the armor), this should be used for continuous damage,special or magical damage
+* `void move_to(double x,double y)` sets destination, this will make enemy to start moving to given position until reached,stopped or called again to move_to
+* `void damage(unsigned int dam)` damage the enemy, reducing the damage according to armor, this is recommended for physical damage 
+* `void kill()` sets life automatically to 0 and starts the dead animation
+* `void deactivate()` deactivates the enemy, so no longer will be drawn or updated (recommended to call this after the enemy was killed)
+* `void update()` updates the movement one frame, also updates the animation between idle,movement and dead. It is important to call this function each timer event (being timer the same timer given at constructor) before calling draw
+* `void draw()` draw current animation, should be called after update in the same frame
 
 **Private**
 
-### **_Page Under Construction_**
+*`void insert_animation(enemy_animation anim,const al_anim &animation)` insert given animation into animation map, with key anim, overriding any previous animation
+* `void set_to_idle()` set enemy to idle (stopping all animations and loading idle animation)
+* `void stop_movement_anim()` stop all movement animations
+* `void check()` checks the enemy is ready to spawn (all animations and values set correctly) showing the errors with [Debug Log](Debug Log)
