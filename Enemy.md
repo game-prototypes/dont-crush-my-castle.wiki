@@ -43,6 +43,7 @@ All constructors will set the active value to false, so spawn method should be c
 * `void set_speed(double speed)` sets enemy speed, if speed<=0 a warning will be logged ([See Debug Log](Debug Log)), if speed is negative, it will automatically set to positive
 * `void set_idle_animation(const al_anim &idle)` set the [animation](Al Animation) to use when enemy is in idle state (not moving)
 * `void set_dead_animation(const al_anim &dead)` set the animation for the enemy dying, this animation will not be looped, drawing the final frame (corpse) until deactivate is called
+
 **Private**
 
 ### **_Page Under Construction_**
