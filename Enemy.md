@@ -3,6 +3,7 @@ _This Documentation is from a code still under heavy development, you may find e
 ###Overview
 Enemies are the bad guys that will try to break into your castle and destroy it (like in any Tower Defense), enemy class defines **one instance** of an enemy, defined on [enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/enemies/lib/enemy/enemy.h) and [enemy.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/enemies/lib/enemy/enemy.cpp)
 
+To check the latest features, [click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development/lib/enemy)
 **Enemies Animations**    
 Each enemy have a set of [animations](Al Animation) which will be used to draw the enemy in the scenery, depending on his actions, currently there are 6 different animations per enemy, these types are defined on the enumeration _enemy_animation_ in [enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/enemies/lib/enemy/enemy.h) file ([See Reference](Reference)).
 * _idle_anim:_ animation to use when enemy is not moving
@@ -13,8 +14,6 @@ Each enemy have a set of [animations](Al Animation) which will be used to draw t
 * _dead_anim:_ when enemy die    
 
 Up,down,left and right animations are used when the enemy is moving, changing between them depending on the direction of movement _These set of animations may be updated with new not necessary animations like combat or special effects_
-
-To check the latest features involving enemies, [click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/enemies)
 
 ###Variables
 **Private**
