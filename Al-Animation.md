@@ -39,6 +39,7 @@ _Speed and duration values will change according to the given timer and animatio
 * `double duration(const ALLEGRO_TIMER *timer) const` returns the duration (in seconds) of the animation (from first frame to last) with the given timer _note that the returned duration is different to the given duration in set_duration because of commented issues_
 * `unsigned int fps(const ALLEGRO_TIMER *timer) const` returns the fps (frames per second) of the animation, _it is recommended that similar animations have a similar value of fps_
 * `bool is_active() const` return true if the animation has been activated
+* `unsigned int get_frame() const` returns the current frame of animation (count)
 * `void update()` updates one timer count the animation values, this method should be called once in each timer event for the animation to work properly (the timer should also be the same given in set_duration method, function draw should also be called in the same event to show the changes
 * `draw(double x,double y)` draw the current frame in the position x,y of the target bitmap
 * `draw_resized(double x,double y,unsigned int width,unsigned int height) const` draw the current frame in position x,y, resizing it to given width and height _note that this function have worse performance that draw_
