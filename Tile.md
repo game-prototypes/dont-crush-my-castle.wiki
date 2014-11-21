@@ -1,7 +1,7 @@
 _This Documentation is from a code still under heavy development, you may find errors,sudden changes or the answer to life,universe and everything_
 
 ###Overview
-Maps in Don't Crush My Castle are [Tilemaps](Map), this means that all the map is composed by simple images (called Tiles), each tile define a bitmap that will be used to draw the tile and a type that will define the kind of tile, also, each tile has an id defined in his [Tileset](Tileset).
+Maps in Don't Crush My Castle are [Tilemaps](Map), this means that all the map is composed by simple images (called Tiles), each tile define a **squared** bitmap that will be used to draw the tile and a type that will define the kind of tile, also, each tile has an id defined in his [Tileset](Tileset).
 Tile class is defined on [tile.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/map/tile.h) and [tile.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/map/tile.cpp)
 
 **Types of Tiles**   
@@ -21,11 +21,11 @@ Tiles are defined with a tile_type enum ([See Reference](Reference)), which defi
 
 ###Constructors
 * `tile()` default constructor, defines a tile with null type
-* `tile(tile_type type,ALLEGRO_BITMAP *bitmap)` constructor with type and bitmap
+* `tile(tile_type type,ALLEGRO_BITMAP *bitmap)` constructor with type and bitmap, will resize given bitmap if width and height are different (to the lower value)
 
 ###Methods
 **Public**
-* `void resize(unsigned int width,unsigned int height)` resize the bitmap of the tile to the given width and height
+* `void resize(unsigned int width)` resize the bitmap of the tile to the given width (height will be the same)
 * `void draw(float x,float y) const` draws tile in x,y position (this method uses al_draw_bitmap, so the tile will be drawn on the target bitmap defined by al_set_target_bitmap)
-* `draw_resized(float x,float y,unsigned int width,unsigned int height) const` same as draw, but it will resize the bitmap to given size before drawing _note that this function have worse performance that draw_
+* `draw_resized(float x,float y,unsigned int width) const` same as draw, but it will resize the bitmap to given size before drawing _note that this function have worse performance that draw_
 * `void destroy_bitmap()` destroy the ALLEGRO_BITMAP of the tile, this function should only be called by [tileset](Tileset)
