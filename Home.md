@@ -3,7 +3,7 @@ Don't Crush My Castle is an open-source and highly-customizable tower defense pr
 
 Planned Features:
 - [ ] Custom Campaign mode
-- [ ] Random [Maps](Maps)   
+- [ ] Random [Maps](Map)   
 - [ ] Custom enemies/builds   
 
 To check the latest version [click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/Development)
