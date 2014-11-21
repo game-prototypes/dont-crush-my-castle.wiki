@@ -8,7 +8,7 @@ For the creation of new maps, the application [Tiled](https://github.com/bjorn/t
 |----|-------|------|--------------|
 |Map|0.3|[tilemap.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/map/tilemap.h)|[tilemap.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/map/tilemap.cpp)|
 
-To see the latest features [click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development/lib/map)
+_To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_
 
 _Before reading more about maps, remember to check the pages about [tiles](Tile) and [tilesets](Tileset) as well as the [reference](Reference)_
 
