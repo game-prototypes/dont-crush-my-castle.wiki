@@ -9,6 +9,8 @@ Enemies are the bad guys that will try to break into your castle and destroy it 
 
 _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_   
 
+_Before reading more about maps, remember to check the page about [enemy info](Enemy Info) as well as the [reference](Reference)_
+
 **Enemies Animations**    
 Each enemy have a set of [animations](Al Animation) which will be used to draw the enemy in the scenery, depending on his actions, currently there are 6 different animations per enemy, these types are defined on the enumeration _enemy_animation_ in [enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/enemies/lib/enemy/enemy.h) file ([See Reference](Reference)).
 * _idle_anim:_ animation to use when enemy is not moving
