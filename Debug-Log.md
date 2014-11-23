@@ -9,6 +9,7 @@ Simple namespace debug_log handle easy error debugging
 |----|-------|--------------|
 |Debug Log|0.2|[debug_log.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/utilities/debug_log.h)
 
+_Note that logs report will show the version of the debug_log class (which will represent the general version of Don't Crush My Castle) and may change from class to class in development stages_
 
 ###Variables
 Following variables are into debug_log namespace (e.g. `debug_log::version`) and can be used to modify the default behaviour of debug_log::report function
