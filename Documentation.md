@@ -12,8 +12,8 @@ Don't Crush my Castle documentation is divided in the following parts:
   * [Tiles](Tile)
   * [Tilesets](Tileset)
 * **[Enemies](Enemy)**
-  * [Enemy Info](Enemy Info)
-  * [Enemyset](Enemyset)
+  * [Enemy Attributes](Enemy Attributes)
+  * [Enemy Set](Enemy Set)
 * **[Other Documentation](Other Documentation)**
   * [AL Utils](Al Utils)
   * [Al Animation](Al Animation)
