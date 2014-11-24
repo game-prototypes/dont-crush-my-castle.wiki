@@ -30,6 +30,7 @@ _Before reading more about enemy set, remember to check the pages about [enemy a
 * `void set_name(const string &name)` change the enemy_set name
 * `void add_enemy(const enemy_attributes &info)` adds new enemy info, automatically sets the attribute name as key of the map
 * `string get_name() const` returns the name of the enemy set
+* `unsigned int get_size() const` returns the size of enemy_set (number of different [enemy attributes](Enemy Attributes) in the set
 * `enemy spawn_enemy(const string &name,unsigned int level,double posx,double posy)` returns the enemy with given name, spawned int given position (will show an error and return a null enemy if name is not found in the map)
 
 **Private**
