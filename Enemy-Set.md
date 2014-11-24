@@ -1,0 +1,37 @@
+_This Documentation is from a code still under heavy development, you may find errors,sudden changes or the answer to life,universe and everything_
+
+###Overview
+All [enemies](Enemy) should be an enemy instance with attributes given by enemy set, which will spawn new enemies and correctly delete all information related to bitmaps at the end
+
+|Name|Version|Header|Implementation|
+|----|-------|------|--------------|
+|Enemy Attributes|0.2|[enemyset.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/development/lib/enemy/enemyset.h)|[enemyset.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/development/lib/enemy/enemyset.cpp)|
+
+_To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_   
+
+_Before reading more about enemy set, remember to check the pages about [enemy attributes](Enemy Attributes), [enemies](Enemy) as well as the [reference](Reference)_
+
+###Variables
+**Private**
+* `string name` name of the set, currently it's not necessary, but it is recommended to assign a name to each enemy set
+* `map<string,enemy_attributes> enemies` stores all the different [enemies attributes](Enemy Attribute), the key of the map is the name of the enemy
+
+###Constructors
+* `enemy_set()` default constructor
+* `enemy_set(const string &name)` constructor with name
+* `enemy_set(const string &name,const vector<enemy_attributes> &enemy_list)` full constructor, with attributes in a vector
+* `enemy_set(const string &name,const enemy_attributes &enemy_list)` constructor with one enemy attributes
+
+###Destructor
+* `~enemy_set()` the destructor clears all the information and destroy all the bitmaps _under no circumstances an enemy should be used after enemy set is destroyed, even if it has been spawned before (if you do that, i won't like you anymore)_
+
+###Methods
+**Public**
+* `void set_name(const string &name)` change the enemy_set name
+* `void add_enemy(const enemy_attributes &info)` adds new enemy info, automatically sets the attribute name as key of the map
+* `string get_name() const` returns the name of the enemy set
+* `enemy spawn_enemy(const string &name,unsigned int level,double posx,double posy)` returns the enemy with given name, spawned int given position (will show an error and return a null enemy if name is not found in the map)
+
+**Private**
+* `void check()` checks that all the class is working properly, showing errors through [debug log](Debug Log) 
+
