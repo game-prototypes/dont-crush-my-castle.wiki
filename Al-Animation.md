@@ -1,3 +1,5 @@
+> Ford, you're turning into a penguin. Stop it
+
 ###Overview
 
 Al Animation stores and handles simple animation by switching between bitmaps when drawing and updating in the main timed loop of the game. Al Animation stores bitmaps in a similar way to [tilesets](Tileset), but not storing tile-related info.
