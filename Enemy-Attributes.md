@@ -19,11 +19,15 @@ enemy attributes are given as a struct, so all variables and methods are **Publi
 * `unsigned int max_life` maximum life of the enemy (and life when spawned)
 * `unsigned int armor` armor of the enemy
 
-###Methods
-like variables, all methods are public
+###Constructors
+
 * `enemy_attributes()` default constructor, set all info to 0
 * `enemy_attributes(const string &name,unsigned int life,unsigned int armor,double enemy_speed,const ALLEGRO_TIMER* timer)` full constructor (without animations), ALLEGRO_TIMER should be the timer used in main game loop, will be used to calculate speed
 * `enemy_attributes(const string &name,unsigned int life,unsigned int armor,double enemy_speed,const map<enemy_animation,al_anim> &animation,const ALLEGRO_TIMER *timer)` full constructor with animations
+
+###Methods
+
+like variables, all methods are public
 * `void insert_animation(enemy_animation type,const al_anim &anim)` inserts new animation of given type, erasing any old animation with same type _This behaviour may change in the future to avoid undestroyed bitmaps_
 * `void set_speed(double enemy_speed,const ALLEGRO_TIMER *timer)` sets enemy speed, if speed<=0 a warning will be logged ([See Debug Log](Debug Log)), if speed is negative, it will automatically set to positive. _given speed should be in pixels per second, the given timer should be which will be used for update the enemy_
 * `void clear()` clear all info of attribute, but don't destroy [animations](Al Anim)
