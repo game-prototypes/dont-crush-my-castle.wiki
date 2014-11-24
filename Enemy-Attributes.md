@@ -11,7 +11,7 @@ _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-cr
 
 **Enemies Animations:** Enemy animations define the full set of [animations](Al Anim) that an enemy need to be drawn, you can [check the reference](Reference) or see the full information [here](https://github.com/demiurgosoft/dont-crush-my-castle/wiki/Enemy#overview)
 
-##Variables
+###Variables
 enemy attributes are given as a struct, so all variables and methods are **Public**
 * `map<enemy_animation,al_anim> animation` stores all the needed animations to draw an enemy along with it's type
 * `string name` the general name for that enemy (shared between enemies of the same kind) _you know, those people don't need personal names_
@@ -19,7 +19,7 @@ enemy attributes are given as a struct, so all variables and methods are **Publi
 * `unsigned int max_life` maximum life of the enemy (and life when spawned)
 * `unsigned int armor` armor of the enemy
 
-##Methods
+###Methods
 like variables, all methods are public
 * `enemy_attributes()` default constructor, set all info to 0
 * `enemy_attributes(const string &name,unsigned int life,unsigned int armor,double enemy_speed,const ALLEGRO_TIMER* timer)` full constructor (without animations), ALLEGRO_TIMER should be the timer used in main game loop, will be used to calculate speed
