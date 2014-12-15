@@ -24,9 +24,10 @@ Up,down,left and right animations are used when the enemy is moving, changing be
 
 ###Variables
 **Private**
-* `enemy_attributes attributes` defines all the [general information](Enemy Info) of the enemy (animations,name, max armor etc..), this information is shared between all enemies of the same kind (same name in same [enemy set](Enemy Set)), the information about the current enemy (spawned on the game) is stored in this enemy class), also, to avoid redundancy, all enemy animations are stored in attributes (even if they are changed in enemy class)
+* `enemy_attributes attributes` defines all the general information of the enemy (animations,name, max armor etc..), this information is shared between all enemies of the same kind (same name in same [enemy set](Enemy Set)), the information about the current enemy (spawned on the game) is stored in this enemy class), also, to avoid redundancy, all enemy animations are stored in attributes (even if they are changed in enemy class)
 * `unsigned int life` defines the current life of the enemy, if drops to 0, enemy dies :cry:
 * ~~`unsigned int level`~~ defines the level of the enemy (which may change enemy base attributes) _(currently unused, check issue #30)_
+* `double speed` current speed of the enemy (in pixels per frame)
 * `pair<double,double> position` current position of the enemy to be drawn _currently is the top-left pixel of the enemy, but it may change to be the center of the bitmap
 * `pair<double,double> destiny` position that the enemy will move (in a straight line) if equals to position, enemy don't move and goes to idle state
 * `bool active` if active, enemy will react to update method and will be drawn into the scenery
@@ -36,7 +37,7 @@ _Some relevant information of the enemy is stored in [Enemy Attributes class](En
 ###Constructors   
 All constructors will set the active value to false, so spawn method should be called for the enemy to start working
 * `enemy()` default constructor, set all values to 0 and the coordinates of position/destiny to (-1,-1), set active to false
-* ` enemy(enemy_attributes attributes,unsigned int level,double posx,double posy);` sets all values to the base attributes, set given level (currently unused) and spawn the enemy to given position
+* ` enemy(enemy_attributes attributes,unsigned int level,double posx,double posy,const ALLEGRO_TIMER *timer);` sets all values to the base attributes, set given level (currently unused) and spawn the enemy to given position, also formats enemy speed according to given Allegro timer
 
 ###Methods
 
@@ -59,8 +60,6 @@ All constructors will set the active value to false, so spawn method should be c
 * `void damage(unsigned int dam)` damage the enemy, reducing the damage according to armor, this is recommended for physical damage 
 * `void kill()` sets life automatically to 0 and starts the dead animation
 * `void deactivate()` deactivates the enemy, so no longer will be drawn or updated (recommended to call this after the enemy was killed)
-* `void clear()` clear all the enemy info (not destroying attribute bitmaps), first enemy should be deactivated
-
 * `void update()` updates the movement one frame, also updates the animation between idle,movement and dead. It is important to call this function each timer event (being timer the same timer given at attributes constructor) before calling draw
 * `void draw()` draw current animation, should be called after update in the same frame
 
@@ -69,4 +68,5 @@ All constructors will set the active value to false, so spawn method should be c
 * `void change_movement_animation(enemy_animation anim)` if given animation is different to current, change current animation to given, this change will start the next animation in the same frame  (this method should only be called for changes between movement animations)
 * `void set_to_idle()` set enemy to idle (stopping all animations and loading idle animation)
 * `void stop_movement_anim()` stop all movement animations
+* `void set_speed(double spd,const ALLEGRO_TIMER *timer)` sets enemy speed in pixels per frame from given speed in pixels per second using convert_speed from [Al Utils](Al Utils)
 * `void check()` checks the enemy is ready to spawn (all animations and values set correctly) showing the errors with [Debug Log](Debug Log)
