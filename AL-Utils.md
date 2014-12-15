@@ -15,3 +15,5 @@ Al Utils are some generic utilities based on ALLEGRO 5.0 for drawing and manipul
 * ~~`al_start(ALLEGRO_DISPLAY *&display,ALLEGRO_EVENT_QUEUE *&event_queue,ALLEGRO_TIMER *&timer)`~~ start allegro with the basic configuration for Don't Crush My Castle _(not tested, it may kill your cat)_
 
 * `pair<double,double> movement_update(pair<double,double> position,pair<double,double> destiny,double speed)` returns the position updated **one frame** moving to destiny, speed is set in pixels per frame, this function should be called inside the main game loop with the proper timer
+
+* `double convert_speed(double speed,const ALLEGRO_TIMER *timer)` return the given speed (in pixels per second) into pixels per frame of the given timer _Note that the given timer should be the same that will be used when calling movement_update_
