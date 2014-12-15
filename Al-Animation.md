@@ -39,14 +39,16 @@ Even if the animation is ready to work, all constructors set active boolean to f
 _All the timing in the animation is relative to the given timer, and it is supposed to be handled externally by calling to update in the timer event_
 _Speed and duration values will change according to the given timer and animation frames, so the animation will fit in a integer number of timer calls_
 * `void animation_loop(bool loop)` change the value of animation loop to the given boolean
+* `bool is_active() const` return true if the animation has been activated
+* `unsigned int get_frame() const` returns the current frame of animation (count)
 * `double size() const` returns the number of bitmaps in the animation
 * `double duration(const ALLEGRO_TIMER *timer) const` returns the duration (in seconds) of the animation (from first frame to last) with the given timer _note that the returned duration is different to the given duration in set_duration because of commented issues_
 * `unsigned int fps(const ALLEGRO_TIMER *timer) const` returns the fps (frames per second) of the animation, _it is recommended that similar animations have a similar value of fps_
-* `bool is_active() const` return true if the animation has been activated
-* `unsigned int get_frame() const` returns the current frame of animation (count)
+* `unsigned int get_width() const` returns current frame width (in pixels)
+* `unsigned int get_height() const`returns current frame height (in pixels)
 * `void update()` updates one timer count the animation values, this method should be called once in each timer event for the animation to work properly (the timer should also be the same given in set_duration method, function draw should also be called in the same event to show the changes
-* `draw(double x,double y)` draw the current frame in the position x,y of the target bitmap
-* `draw_resized(double x,double y,unsigned int width,unsigned int height) const` draw the current frame in position x,y, resizing it to given width and height _note that this function have worse performance that draw_
+* `draw(double x,double y)` draw the current frame centered in the position x,y of the target bitmap
+* `void clear()` removes all the animation info without destroying bitmaps
 * `void destroy()` destroy all the bitmaps in the animation and set all the values to default _only use this when there are no instances of al_anim with the same bitmaps still in use
 
 **Private**
