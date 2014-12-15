@@ -15,20 +15,21 @@ _Before reading more about enemy set, remember to check the pages about [enemy a
 **Private**
 * `string name` name of the set, currently it's not necessary, but it is recommended to assign a name to each enemy set
 * `map<string,enemy_attributes> enemies` stores all the different [enemies attributes](Enemy Attribute), the key of the map is the name of the enemy
-
+* `const ALLEGRO_TIMER *timer` timer that will be used to format the speed of all enemies spawned
 ###Constructors
 * `enemy_set()` default constructor
-* `enemy_set(const string &name)` constructor with name
-* `enemy_set(const string &name,const vector<enemy_attributes> &enemy_list)` full constructor, with attributes in a vector
-* `enemy_set(const string &name,const enemy_attributes &enemy_list)` constructor with one enemy attributes
+* `enemy_set(const string &name,const ALLEGRO_TIMER* timer)` constructor with name and timer
+* `enemy_set(const string &name,const vector<enemy_attributes> &enemy_list,const ALLEGRO_TIMER* timer)` full constructor, with attributes in a vector
+* `enemy_set(const string &name,const enemy_attributes &enemy_list,const ALLEGRO_TIMER* timer)` constructor with one enemy attributes
 
 ###Destructor
-* `~enemy_set()` the destructor clears all the information and destroy all the bitmaps _under no circumstances an enemy should be used after enemy set is destroyed, even if it has been spawned before (if you do that, i won't like you anymore)_
+* `~enemy_set()` the destructor clears all the information and destroy all the bitmaps _under no circumstances an enemy should be used after enemy set is destroyed, even if it has been spawned before (if you do that, i won't like you anymore)_ _This destructor will not destroy or change the Allegro timer_
 
 ###Methods
 **Public**
 * `void set_name(const string &name)` change the enemy_set name
 * `void add_enemy(const enemy_attributes &info)` adds new enemy info, automatically sets the attribute name as key of the map
+* `void set_timer(const ALLEGRO_TIMER *timer)` sets the timer to given timer _This will change speed of future spawned enemies, but won't modify already spawned enemies_
 * `string get_name() const` returns the name of the enemy set
 * `unsigned int get_size() const` returns the size of enemy_set (number of different [enemy attributes](Enemy Attributes) in the set
 * `enemy spawn_enemy(const string &name,unsigned int level,double posx,double posy)` returns the enemy with given name, spawned int given position (will show an error and return a null enemy if name is not found in the map)
