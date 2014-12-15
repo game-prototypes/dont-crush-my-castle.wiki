@@ -5,7 +5,7 @@ All [enemies](Enemy) base attributes are defined on a struct as well as the anim
 
 |Name|Version|Header|Implementation|
 |----|-------|------|--------------|
-|Enemy Attributes|0.2|[enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/development/lib/enemy/enemy.h)|[enemy.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/development/lib/enemy/enemy.cpp)|
+|Enemy Attributes|0.2|[enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/enemy/enemy.h)|[enemy.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/enemy/enemy.cpp)|
 
 _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_   
 
