@@ -7,6 +7,7 @@ Don't Crush my Castle is a Tower Defense style game programmed with [Allegro 5](
 To check the repositories or get more info go to the wiki [Home](Home)
 
 ###Index
+* **[Getting Started](Getting Started)**
 * **[Maps](Map)**
   * [Tiles](Tile)
   * [Tilesets](Tileset)
