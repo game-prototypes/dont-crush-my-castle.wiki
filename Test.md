@@ -12,3 +12,9 @@ _Also, a cute output will tell you if each module was OK or not_
 |[Test Utils](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_utils.cpp)|[Al Utils](https://github.com/demiurgosoft/dont-crush-my-castle/wiki/Al%20Utils)|0.3|
 |[Test Anim](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_anim.cpp)|[Al Anim](https://github.com/demiurgosoft/dont-crush-my-castle/wiki/Al%20Animation)|0.3|
 |[Test Map](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_map.cpp)|[Map](https://github.com/demiurgosoft/dont-crush-my-castle/wiki/Map)|0.3|
+
+For the testing, an open-source .png file under spr folder is used [example_clock.png](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/spr/example_clock.png)
+![example_clock.png](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/spr/example_clock.png)
+
+This image is part of the project [time-reaver](https://github.com/BurningFlower/time-reaver) under CCLicense by [Jorge Durán Llanos] (https://github.com/Caesar95)     
+ <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licencia de Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a>
