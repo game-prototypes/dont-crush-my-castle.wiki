@@ -14,9 +14,9 @@ To check the repositories or get more info go to the wiki [Home](Home)
   * [Enemy Attributes](Enemy Attributes)
   * [Enemy Set](Enemy Set)
 * **[Other Documentation](Other Documentation)**
-  * [Test](Test)
   * [AL Utils](Al Utils)
   * [Al Animation](Al Animation)
+  * [Test](Test)
   * [Debug Log](Debug Log)
   * [Reference](Reference)
 
