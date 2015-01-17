@@ -7,6 +7,8 @@ Planned Features:
 - [ ] Custom enemies/builds   
 
 **BRANCHES:**
+There are two main branches in this project, master, with all the stable work, and development, with features not tested
+The builds below show if current state of each branch have passed our [tests](Test) (which you can execute on your own)
  * [master](https://github.com/demiurgosoft/dont-crush-my-castle/tree/master) [![Build Status](https://travis-ci.org/demiurgosoft/dont-crush-my-castle.svg?branch=master)](https://travis-ci.org/demiurgosoft/dont-crush-my-castle)
  * [development](https://github.com/demiurgosoft/dont-crush-my-castle/tree/Development) [![Build Status](https://travis-ci.org/demiurgosoft/dont-crush-my-castle.svg?branch=development)](https://travis-ci.org/demiurgosoft/dont-crush-my-castle)
  
