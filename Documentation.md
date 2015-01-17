@@ -7,7 +7,6 @@ Don't Crush my Castle is a Tower Defense style game programmed with [Allegro 5](
 To check the repositories or get more info go to the wiki [Home](Home)
 
 ###Index
-Don't Crush my Castle documentation is divided in the following parts:
 * **[Maps](Map)**
   * [Tiles](Tile)
   * [Tilesets](Tileset)
@@ -15,6 +14,7 @@ Don't Crush my Castle documentation is divided in the following parts:
   * [Enemy Attributes](Enemy Attributes)
   * [Enemy Set](Enemy Set)
 * **[Other Documentation](Other Documentation)**
+  * [Test](Test)
   * [AL Utils](Al Utils)
   * [Al Animation](Al Animation)
   * [Debug Log](Debug Log)
