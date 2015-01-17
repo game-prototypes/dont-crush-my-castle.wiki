@@ -1,4 +1,4 @@
-# Welcome  [![Build Status](https://travis-ci.org/demiurgosoft/dont-crush-my-castle.svg?branch=master)](https://travis-ci.org/demiurgosoft/dont-crush-my-castle)
+# Welcome
 Don't Crush My Castle is an open-source and highly-customizable tower defense programmed in C++
 
 Planned Features:
