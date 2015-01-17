@@ -6,8 +6,9 @@ Planned Features:
 - [ ] Random [Maps](Map)   
 - [ ] Custom enemies/builds   
 
-To check the latest version [click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/Development)
-
+**BRANCHES:**
+ * [master](https://github.com/demiurgosoft/dont-crush-my-castle/tree/master) [![Build Status](https://travis-ci.org/demiurgosoft/dont-crush-my-castle.svg?branch=master)](https://travis-ci.org/demiurgosoft/dont-crush-my-castle)
+ * [development](https://github.com/demiurgosoft/dont-crush-my-castle/tree/Development) [![Build Status](https://travis-ci.org/demiurgosoft/dont-crush-my-castle.svg?branch=development)](https://travis-ci.org/demiurgosoft/dont-crush-my-castle)
  
 Don't Crush My Castle is being developed in C++ with [Allegro 5](https://github.com/liballeg/allegro5) and [Tiled](https://github.com/bjorn/tiled)
 
