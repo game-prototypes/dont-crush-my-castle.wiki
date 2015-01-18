@@ -1,3 +1,5 @@
+>The cake is a lie
+
 To test the different modules of DCmC, some default tests can be done, these tests have been integrated with [travis-ci](https://travis-ci.org), so you can easily see if the current commit of each branch have been correctly build and passed this test:    
 * master [![Build Status](https://travis-ci.org/demiurgosoft/dont-crush-my-castle.svg?branch=master)](https://travis-ci.org/demiurgosoft/dont-crush-my-castle)
 * development [![Build Status](https://travis-ci.org/demiurgosoft/dont-crush-my-castle.svg?branch=development)](https://travis-ci.org/demiurgosoft/dont-crush-my-castle)
