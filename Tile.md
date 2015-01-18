@@ -41,8 +41,6 @@ Tiles are defined with a tile_type enum ([See Reference](Reference)), which defi
 * `draw_resized(float x,float y,unsigned int width) const` same as draw, but it will resize the bitmap to given size before drawing, the resize will only be used for the drawn bitmap, the original bitmap will not be changed. _note that this function have worse performance that draw_
 * `unsigned int get_size() const` returns the bitmap width (same as height)
 * `bool check() const` will check if the bitmap is correct (there is a not null bitmap and is a squared bitmap), return true if everything is fine    
-**Private**
-* ~~`void destroy_bitmap(bitmap)`~~ will destroy bitmap (calling `al_destroy_bitmap(bitmap)`) _this method will soon be removed_
 
 ###Operators
 * `tile& operator=(const tile &other)` assignment operator, will copy the bitmap of other into a new one (avoiding multiple tiles pointing to same bitmap), also, will destroy any bitmap before copying the new one
