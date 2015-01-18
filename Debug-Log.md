@@ -5,9 +5,9 @@ Simple namespace debug_log handle easy error debugging
 
 * `enum log_type{comment,warning,err,fatal_error}` define type of log report ([See Reference](Reference))
 
-|Name|Version|Implementation|
-|----|-------|--------------|
-|Debug Log|0.2|[debug_log.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/utilities/debug_log.h)
+|Name|Version|Header|Implementation|
+|----|-------|------|--------------|
+|Debug Log|0.3|[debug_log.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/utilities/debug_log.h)|[debug_log.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/utilities/debug_log.cpp)|
 
 _Note that logs report will show the version of the debug_log class (which will represent the general version of Don't Crush My Castle) and may change from class to class in development stages_
 
