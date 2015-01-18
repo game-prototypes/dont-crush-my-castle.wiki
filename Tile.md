@@ -23,15 +23,26 @@ Tiles are defined with a tile_type enum ([See Reference](Reference)), which defi
 * `tile_type type` defines the type of tile (blocked,road,special,open_ground or null_tile) as a _tile_type_ enum ([See Reference](Reference))
 
 **Private**
-* `ALLEGRO_BITMAP* bitmap` pointer to the bitmap (allegro_bitmap) that will be used to draw the tile **it is heavily recommended to assign only one tile for each bitmap, avoiding duplicated pointers**
+* `ALLEGRO_BITMAP* bitmap` pointer to the bitmap (allegro_bitmap) that will be used to draw the tile, class tile will ensure that only one tile points to the same bitmap, copying bitmap when creating a new tile and destroying it when necessary
 
 ###Constructors
 * `tile()` default constructor, defines a tile with null type
-* `tile(tile_type type,ALLEGRO_BITMAP *bitmap)` constructor with type and bitmap, will resize given bitmap if width and height are different (to the lower value)
+* `tile(tile_type type,ALLEGRO_BITMAP *bitmap)` constructor with type and bitmap, will resize given bitmap if width and height are different (to the lower value), note that this will create a new bitmap
+* `tile(tile_type type,ALLEGRO_BITMAP *bitmap,unsigned int width)` same as full constructor, but will always resize bitmap to a square of given width
+* `tile(const tile &other)` copy constructor, will create a new tile and copy the bitmap (so both tiles will point to a different bitmap)
+
+###Destructor
+* `~tile()` will destroy the pointed bitmap ``(al_destroy_bitmap(bitmap)`
 
 ###Methods
 **Public**
 * `void resize(unsigned int width)` resize the bitmap of the tile to the given width (height will be the same)
 * `void draw(float x,float y) const` draws tile in x,y position (this method uses al_draw_bitmap, so the tile will be drawn on the target bitmap defined by al_set_target_bitmap)
-* `draw_resized(float x,float y,unsigned int width) const` same as draw, but it will resize the bitmap to given size before drawing _note that this function have worse performance that draw_
-* `void destroy_bitmap()` destroy the ALLEGRO_BITMAP of the tile, this function should only be called by [tileset](Tileset)
+* `draw_resized(float x,float y,unsigned int width) const` same as draw, but it will resize the bitmap to given size before drawing, the resize will only be used for the drawn bitmap, the original bitmap will not be changed. _note that this function have worse performance that draw_
+* `unsigned int get_size() const` returns the bitmap width (same as height)
+* `bool check() const` will check if the bitmap is correct (there is a not null bitmap and is a squared bitmap), return true if everything is fine    
+**Private**
+* ~~`void destroy_bitmap(bitmap)`~~ will destroy bitmap (calling `al_destroy_bitmap(bitmap)`) _this method will soon be removed_
+
+###Operators
+* `tile& operator=(const tile &other)` assignment operator, will copy the bitmap of other into a new one (avoiding multiple tiles pointing to same bitmap), also, will destroy any bitmap before copying the new one
