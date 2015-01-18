@@ -1,4 +1,4 @@
-DCmC is still under heavy development, so there are not a playable version currently, However, some code and features are working and may be used for this or any open-source project. Before downloading or cloning **check if the current version you are downloading is working** (green is good)
+DCmC is still under heavy development, so there are not a playable version yet, However, some code and features are working and may be used for this or any open-source project. Before downloading or cloning **check if the current version you are downloading is working** (green is good)
 
  * master [![Build Status](https://travis-ci.org/demiurgosoft/dont-crush-my-castle.svg?branch=master)](https://travis-ci.org/demiurgosoft/dont-crush-my-castle)
  * development [![Build Status](https://travis-ci.org/demiurgosoft/dont-crush-my-castle.svg?branch=development)](https://travis-ci.org/demiurgosoft/dont-crush-my-castle)
