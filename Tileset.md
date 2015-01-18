@@ -2,6 +2,7 @@ _This Documentation is from a code still under heavy development, you may find e
 
 ###Overview
 Tileset stores and defines a set of [tiles](Tile) with the same size to be used when drawing a [map](Map) and checking tiles properties ([tile_type](Reference)), each map should have a pointer to a single tileset (different maps can point to the same tileset as long as the tiles ids are correct), with the [tile_id](Reference) is possible to access to that tile information through the Tileset.
+Each tile id in the tileset won't change until that tile is erased from the tileset, but "free" ids will be reused, trying to avoid "holes" in the tileset when removing tiles.
 
 |Name|Version|Header|Implementation|
 |----|-------|------|--------------|
@@ -15,8 +16,9 @@ Some definitions are given to use in the class (see all definitions and global v
 
 ###Variables
 **Private**
-* `map<tile_id,tile> tile_list` stores all the [tiles](Tile), ordered by the tile_id (assigns one id per tile)
 * `string name` name (if any) of the tileset
+* `map<tile_id,tile> tile_list` stores all the [tiles](Tile), ordered by the tile_id (assigns one id per tile)
+* `tile_i` lowest_free` represents the lowest id unused (to avoid having "holes" in the map)
 * `unsigned int tile_size` the width/height of a tile (in pixels)
     
 **Static**
