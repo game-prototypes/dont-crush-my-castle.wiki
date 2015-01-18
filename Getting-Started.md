@@ -9,4 +9,5 @@ To set up it in your system, please go [Allegro5 Wiki](https://wiki.allegro.cc/i
 
 _Note that you'll need Allegro 5 (5.0 or 5.1), any previous version (<=4) will not work (blame allegro people, not me)_
 
-###Compiling and testing
+###Compiling and [testing](Test)
+The most easy way to compile and test DCmC is to run [test.sh](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/test.sh)
