@@ -14,12 +14,13 @@ Tiles are defined with a tile_type enum ([See Reference](Reference)), which defi
 * _blocked:_ defines a tile where it is not allowed to build anything, enemies can't pass through blocked tiles
 * _road:_ defines a tile where player can't build anything, enemies will pass through these tiles, and there must be a connection of road tiles between spawner and castle (this may change in the future)
 * _ground:_ player can build towers on these tiles and enemies won't walk over ground tiles (this may change in the future, with two different ground tiles)
+* _open_ground:_ player can build towers and enemies can move through empty tiles
 * _special:_ defines a special tile which will be handled in a special way, not behaviour is defined
 * _null_tile:_ (default value)tile with no behaviour assigned,usually this type is assigned in case of error when creating or loading tiles (for a correct use of tiles with no behaviour assigned, special type should be used)
 
 ###Variables
 **Public**
-* `tile_type type` defines the type of tile (blocked,road,special or null_tile) as a _tile_type_ enum ([See Reference](Reference))
+* `tile_type type` defines the type of tile (blocked,road,special,open_ground or null_tile) as a _tile_type_ enum ([See Reference](Reference))
 
 **Private**
 * `ALLEGRO_BITMAP* bitmap` pointer to the bitmap (allegro_bitmap) that will be used to draw the tile **it is heavily recommended to assign only one tile for each bitmap, avoiding duplicated pointers**
