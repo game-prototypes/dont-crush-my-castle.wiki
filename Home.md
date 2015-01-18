@@ -14,7 +14,9 @@ This project participates in the following contests:
 
 * [Certamen de Proyectos Libres de la UGR](http://osl.ugr.es/2014/09/26/premios-a-proyectos-libres-de-la-ugr/)
 
+**[Getting Started](Getting Started)**    
 **Too see the full Documentation [click here](Documentation)**
+
 ###Branches
 There are two main branches in this project, master, with all the stable work, and development, with features not tested.The builds below show if current state of each branch have passed our [tests](Test) (which you can execute on your own)
  * [master](https://github.com/demiurgosoft/dont-crush-my-castle/tree/master) [![Build Status](https://travis-ci.org/demiurgosoft/dont-crush-my-castle.svg?branch=master)](https://travis-ci.org/demiurgosoft/dont-crush-my-castle)
