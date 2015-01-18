@@ -52,6 +52,6 @@ Some definitions are given to use in the class (see all definitions and global v
 * `void draw_scaled_tile(tile_id id,float x,float y,unsigned int tile_size) const` draw the tile bitmap scaled to given tile_size
 * `void resize_tileset(int tile_size)` resize all the bitmaps of the tileset to the given size _All the bitmaps will be resized permanently, so you will never recover the original bitmaps...ever_
 * `void destroy_tileset()` destroy all the bitmaps of the tiles, clear the tile_list and the name and set tile_height and tile_width to 0
-* `bool check() const` checks that all tiles in tileset have the tileset size
+* `bool check() const` checks that all tiles in tileset have the tileset size    
 **Private**
 * `tile_id get_next_free_id() const` returns the next free id in the map (after the current lower_free)
