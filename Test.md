@@ -4,6 +4,7 @@ To test the different modules of DCmC, some default tests can be done, these tes
 
 The test is a simple [bash script](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/test.sh) that will compile and execute the different tests located in [test folder](https://github.com/demiurgosoft/dont-crush-my-castle/tree/master/src/test), returning 0 if everything is correct, and 1 if something went wrong with any test.    
 _Also, a cute output will tell you if each module was OK or not_
+To learn how to use these tests, please [Click Here](Getting Started)
 
 ###Test List 
    
