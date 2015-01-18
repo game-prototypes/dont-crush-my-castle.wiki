@@ -6,7 +6,7 @@ Some types are defined in _Don't Crush My Castle_, here is a small reference to 
 * **tile_type**: enumeration that defines the different kinds of [tiles](Tile) (cells in the [map](Map))(blocked,road,ground,open_ground or special) defined on [Tile](Tile)
 * **enemy_animation**: enumeration which defines each type of [animation](Al Animation) to use in enemies (idle_anim,up_anim,down_anim,left_anim,right_anim and dead_anim), defined in [Enemy](Enemy)
 
-* **tile_id**: define the data type for a tile id (the id referenced in a [tileset](Tileset) and [tilemap](Map)), currently defined as int in [Tileset](Tileset)
+* **tile_id**: define the data type for a tile id (the id referenced in a [tileset](Tileset) and [tilemap](Map)), currently defined as unsigned int in [Tileset](Tileset)
 
 ###Other definitions
 _Nothing to see here, keep moving_
