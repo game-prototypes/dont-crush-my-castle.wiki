@@ -3,8 +3,6 @@ _This Documentation is from a code still under heavy development, you may find e
 ###Overview
 Tileset stores and defines a set of [tiles](Tile) with the same size to be used when drawing a [map](Map) and checking tiles properties ([tile_type](Reference)), each map should have a pointer to a single tileset (different maps can point to the same tileset as long as the tiles ids are correct), with the [tile_id](Reference) is possible to access to that tile information through the Tileset.
 
-Tileset is defined in the files [tileset.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/map/tileset.h) and [tileset.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/map/tileset.cpp) 
-
 |Name|Version|Header|Implementation|
 |----|-------|------|--------------|
 |Tileset|0.3|[tileset.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tileset.h)|[tileset.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/map/tileset.cpp)|
@@ -13,7 +11,7 @@ _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-cr
 
 ###Definitions
 Some definitions are given to use in the class (see all definitions and global variables in [Reference page](Reference))
-* **tile_id** define the data type to store a tile id (the id referenced in a tileset and tilemap), currently defined as int.
+* **tile_id** define the data type to store a tile id (the id referenced in a tileset and tilemap), currently defined as unsigned int.
 
 ###Variables
 **Private**
