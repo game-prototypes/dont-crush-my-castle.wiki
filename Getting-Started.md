@@ -12,7 +12,7 @@ _Note that you'll need Allegro 5 (5.0 or 5.1), any previous version (<=4) will n
 ###Compiling and [testing](Test)
 The most easy way to compile and test DCmC is to run [test.sh](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/test.sh)(`./test.sh` or `bash test.sh`) it is important that you execute the script in dont-crush-my-castle/ directory
 
-This script will compile, execute the different [tests](Test) and clean all compiled files, it will tell you OK or FAIL in each test
+This script will compile, execute the different [tests](Test) and clean all compiled files, it will tell you OK or FAIL in each test.    
 If the branch you cloned (or downloaded) have the build as passed, and you installed correctly Allegro 5 the script should tell you
 > FINAL RESULT - OK
 
