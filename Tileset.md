@@ -7,7 +7,7 @@ Tileset is defined in the files [tileset.h](https://github.com/demiurgosoft/dont
 
 |Name|Version|Header|Implementation|
 |----|-------|------|--------------|
-|Tileset|0.3|[tileset.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/map/tileset.h)|[tileset.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/map/tileset.cpp)|
+|Tileset|0.3|[tileset.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tileset.h)|[tileset.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/map/tileset.cpp)|
 
 _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_
 
