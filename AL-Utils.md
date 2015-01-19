@@ -7,6 +7,14 @@ Al Utils are some generic utilities based on ALLEGRO 5.0 for drawing and manipul
 |Al Utils|0.3|[al_utils.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/utilities/al_utils.h)|[al_utils.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/utilities/al_utils.cpp)|
 
 ###Al Utils Functions:
+* `unsigned int get_bitmap_width(const ALLEGRO_BITMAP *bmp)` returns bitmap width (using cont_cast over al_get_bitmap_width)
+
+* `unsigned int get_bitmap_height(const ALLEGRO_BITMAP *bmp)` returns bitmap height (using cont_cast over al_get_bitmap_height)
+
+* `void draw_bitmap(const ALLEGRO_BITMAP *bmp,unsigned int x,unsigned int y)` draw given bitmap in position [x,y]
+
+* `void draw_scaled(const ALLEGRO_BITMAP *bmp,unsigned int x,unsigned int y,unsigned int width,unsigned int height)`  draw given bitmap in position [x,y] changing size to width x height    
+_Note that previous functions use const_cast to allow using const ALLEGRO_BITMAP over draw and get size functions (which should not change original bitmap)_
 
 * `void resize_bitmap(ALLEGRO_BITMAP *&bitmap,unsigned int x,unsigned int y)` Resize given bitmap (bmp) to given sizes x and y (original bitmap will be destroyed and bmp will point to resized bitmap)
 
@@ -22,4 +30,4 @@ Al Utils are some generic utilities based on ALLEGRO 5.0 for drawing and manipul
 
 * `double convert_speed(double speed,const ALLEGRO_TIMER *timer)` return the given speed (in pixels per second) into pixels per frame of the given timer _note that the given timer should be the same that will be used when calling movement_update_
 
-* `void draw_centered(ALLEGRO_BITMAP *bitmap,double x,double y)` draw given bitmap centered in position (x,y)
+* `void draw_centered(const ALLEGRO_BITMAP *bitmap,double x,double y)` draw given bitmap centered in position (x,y)
