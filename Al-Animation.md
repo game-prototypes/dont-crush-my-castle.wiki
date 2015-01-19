@@ -26,7 +26,7 @@ _Some upper-class is expected in the future to handle all animations (create and
 Even if the animation is ready to work, all constructors set active boolean to false by default, so it is important to call `activate()` method to start the animation
 * `al_anim()` default constructor, set all values to 0
 * `al_anim(const vector<ALLEGRO_BITMAP *> bitmap_sheet,double duration,const ALLEGRO_TIMER *timer)` makes an animation from the given bitmaps, the full animation will last the given duration (in seconds) between the first frame to the last (given the timer speed)
-* `al_anim(ALLEGRO_BITMAP *bitmap_sheet,unsigned int width,unsigned int height,double duration,const ALLEGRO_TIMER *timer)` will slice given bitmap in small bitmaps of given width and height, these bitmaps will be the sprites of the animation, the slice is done with the [Al Utils](Al Utils) method slice_bitmap
+* `al_anim(const ALLEGRO_BITMAP *bitmap_sheet,unsigned int width,unsigned int height,double duration,const ALLEGRO_TIMER *timer)` will slice given bitmap in small bitmaps of given width and height, these bitmaps will be the sprites of the animation, the slice is done with the [Al Utils](Al Utils) method slice_bitmap
 
 ###Methods
 
@@ -51,7 +51,7 @@ Even if the animation is ready to work, all constructors set active boolean to f
 * `void destroy()` destroy all the bitmaps in the animation and set all the values to default _only use this when there are no instances of al_anim with the same bitmaps still in use_
 
 **Private**
-* `void load_from_bitmap(ALLEGRO_BITMAP *bitmap,unsigned int width,unsigned int height)` slices given bitmap in small bitmaps as frames
+* `void load_from_bitmap(const ALLEGRO_BITMAP *bitmap,unsigned int width,unsigned int height)` slices given bitmap in small bitmaps as frames
 * `void check() const` check that the class is working properly and report all problems using [Debug Log](Debug Log)
 
 **Note that all animation timing depends on the timer used, and internal values will change to fit into the timer so it is important to use values of fps according to animation duration**
