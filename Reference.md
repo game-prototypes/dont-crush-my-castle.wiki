@@ -9,5 +9,5 @@ Some types are defined in _Don't Crush My Castle_, here is a small reference to 
 
 * **tile_id**: define the data type for a tile id (the id referenced in a [tileset](Tileset) and [tilemap](Map)), currently defined as **int** in [Tileset](Tileset)
 
-###Other definitions
-_Nothing to see here, keep moving_
+###Global variables
+* `static const tile_id null_tile_id=-1` tile_id defined as -1 to indicate a null_tile id, defined in [Tileset](Tileset)
