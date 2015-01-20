@@ -27,8 +27,8 @@ Tiles are defined with a tile_type enum ([See Reference](Reference)), which defi
 
 ###Constructors
 * `tile()` default constructor, defines a tile with null type
-* `tile(tile_type type,ALLEGRO_BITMAP *bitmap)` constructor with type and bitmap, will resize given bitmap if width and height are different (to the lower value), note that this will create a new bitmap
-* `tile(tile_type type,ALLEGRO_BITMAP *bitmap,unsigned int width)` same as full constructor, but will always resize bitmap to a square of given width
+* `tile(tile_type type,const ALLEGRO_BITMAP *bitmap)` constructor with type and bitmap, will resize given bitmap if width and height are different (to the lower value), note that this will create a new bitmap
+* `tile(tile_type type,const ALLEGRO_BITMAP *bitmap,unsigned int width)` same as full constructor, but will always resize bitmap to a square of given width
 * `tile(const tile &other)` copy constructor, will create a new tile and copy the bitmap (so both tiles will point to a different bitmap)
 
 ###Destructor
