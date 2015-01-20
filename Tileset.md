@@ -30,7 +30,10 @@ Some definitions are given to use in the class (see all definitions and global v
 * ~~`tileset(const Tmx::Tileset *ts)`~~ constructor from a tmx node for tileset, using tmx_tiletype_property for tile_type properties in tmx _(currently unused)_
 * `tileset(const string &name,ALLEGRO_BITMAP* bitmap,const vector<tile_type> & types,unsigned int tile_size,int ntiles=-1)` full constructor of a tileset, given by a name, a bitmap (which will be sliced into ntiles tiles with [slice_bitmap](Al Utils)), tiles types are given in the types vector, and each tile size is given with width and height, if ntiles<=0, it will generates all the possible tiles in the bitmap
 * `tileset(ALLEGRO_BITMAP* bitmap,const vector<tile_type> &types,unsigned int tile_size,int ntiles=-1)` same as full constructor but without a name (which will be an empty name by default) 
-
+  
+* `tileset(const string &name,const tile &t,unsigned int tile_size)` full constructor with only one tile (wich will be copied)
+* `tileset(const tile &t,unsigned int tile_size)` constructor with one tile without name
+* `tileset(const tile &t)` simple constructor from one tile, size of tileset will be set to the tile given
 ###Destructor
 * `~tileset()` clear tile_list (erasing all tiles in tileset)
 
