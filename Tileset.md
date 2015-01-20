@@ -17,7 +17,7 @@ Some definitions are given to use in the class (see all definitions and global v
 
 ###Variables
 **Private**
-* `string name` name (if any) of the tileset
+* `string name` name (if any) of the tileset, currently unused, but it is recommended to set a different name for each tileset, so they may be differentiated 
 * `map<tile_id,tile> tile_list` stores all the [tiles](Tile), ordered by the tile_id (assigns one id per tile)
 * `tile_id lowest_free` represents the lowest id unused (to avoid having "holes" in the map)
 * `unsigned int tile_size` the width/height of a tile (in pixels)
