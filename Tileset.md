@@ -12,7 +12,7 @@ _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-cr
 
 ###Definitions
 Some definitions are given to use in the class (see all definitions and global variables in [Reference page](Reference))
-* **tile_id** define the data type to store a tile id (the id referenced in a tileset and tilemap), currently defined as unsigned int.
+* **tile_id** define the data type to store a tile id (the id referenced in a tileset and tilemap), currently defined as **int**.
 
 ###Variables
 **Private**
