@@ -16,6 +16,7 @@ _Before reading more about enemy set, remember to check the pages about [enemy a
 * `string name` name of the set, currently it's not necessary, but it is recommended to assign a name to each enemy set
 * `map<string,enemy_attributes> enemies` stores all the different [enemies attributes](Enemy Attribute), the key of the map is the name of the enemy
 * `const ALLEGRO_TIMER *timer` timer that will be used to format the speed of all enemies spawned
+
 ###Constructors
 * `enemy_set()` default constructor
 * `enemy_set(const string &name,const ALLEGRO_TIMER* timer)` constructor with name and timer
@@ -30,10 +31,11 @@ _Before reading more about enemy set, remember to check the pages about [enemy a
 * `void set_name(const string &name)` change the enemy_set name
 * `void add_enemy(const enemy_attributes &info)` adds new enemy info, automatically sets the attribute name as key of the map
 * `void set_timer(const ALLEGRO_TIMER *timer)` sets the timer to given timer _This will change speed of future spawned enemies, but won't modify already spawned enemies_
+* `void remove_enemy(const string &name)` removes given enemy without destroying its attirbutes
 * `string get_name() const` returns the name of the enemy set
 * `unsigned int get_size() const` returns the size of enemy_set (number of different [enemy attributes](Enemy Attributes) in the set
+* `bool empty() const` return true if there are no tributes in enemy_set
 * `enemy spawn_enemy(const string &name,unsigned int level,double posx,double posy)` returns the enemy with given name, spawned int given position (will show an error and return a null enemy if name is not found in the map)
+* `bool check()` checks that all the class is working properly, returns false if not
 
-**Private**
-* `void check()` checks that all the class is working properly, showing errors through [debug log](Debug Log) 
 
