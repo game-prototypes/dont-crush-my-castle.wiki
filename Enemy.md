@@ -6,7 +6,7 @@ _This Documentation is from a code still under heavy development, you may find e
 Enemies are the bad guys that will try to break into your castle and destroy it (like in any Tower Defense), enemy class defines **one instance** of an enemy.
 
 |Name|Version|Header|Implementation|
-|----|-------|------|--------------|
+|:--:|:-----:|:----:|:------------:|
 |Enemy|0.4|[enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy.h)|[enemy.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemy.cpp)|
 
 _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_   
