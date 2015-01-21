@@ -4,7 +4,7 @@ _This Documentation is from a code still under heavy development, you may find e
 All [enemies](Enemy) should be an enemy instance with attributes given by enemy set, which will spawn new enemies and correctly delete all information related to bitmaps at the end
 
 |Name|Version|Header|Implementation|
-|----|-------|------|--------------|
+|:--:|:-----:|:----:|:------------:|
 |Enemy Attributes|0.4|[enemyset.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy.h)|[enemyset.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemyset.cpp)|
 
 _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_   
