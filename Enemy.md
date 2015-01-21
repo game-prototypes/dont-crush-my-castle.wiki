@@ -30,10 +30,11 @@ Up,down,left and right animations are used when the enemy is moving, changing be
 * `unsigned int life` defines the current life of the enemy, if drops to 0, enemy dies :cry:
 * ~~`unsigned int level`~~ defines the level of the enemy (which may change enemy base attributes) _(currently unused, check issue #30)_
 * `double speed` current speed of the enemy (in pixels per frame)
-* `pair<double,double> position` current position of the enemy to be drawn _currently is the top-left pixel of the enemy, but it may change to be the center of the bitmap
+* `pair<double,double> position` current position of the enemy to be drawn _currently is the top-left pixel of the enemy, but it may change to be the center of the bitmap_
 * `pair<double,double> destiny` position that the enemy will move (in a straight line) if equals to position, enemy don't move and goes to idle state
 * `bool active` if active, enemy will react to update method and will be drawn into the scenery
 * `enemy_animation current_animation` defines the current animation to be drawn (and the enemy status on the last frame)
+* `const ALLEGRO_TIMER *timer` timer used in enemy animations
 _Some relevant information of the enemy is stored in [Enemy Attributes class](Enemy Attribute)_
 
 ###Constructors   
