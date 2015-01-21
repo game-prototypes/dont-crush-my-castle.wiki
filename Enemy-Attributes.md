@@ -4,8 +4,8 @@ _This Documentation is from a code still under heavy development, you may find e
 All [enemies](Enemy) base attributes are defined on a struct as well as the animations needed to draw the enemy
 
 |Name|Version|Header|Implementation|
-|----|-------|------|--------------|
-|Enemy Attributes|0.2|[enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/enemy/enemy.h)|[enemy.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/enemy/enemy.cpp)|
+|:--:|:-----:|:----:|:------------:|
+|Enemy Attributes|0.4|[enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy.h)|[enemy.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemy.cpp)|
 
 _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_   
 
