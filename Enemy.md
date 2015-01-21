@@ -46,17 +46,20 @@ All constructors will set the active value to false, so spawn method should be c
 
 **Public**
 * ~~`void set_level(unsigned int life)`~~ sets enemy level _(currently unused, check issue #30)_
-* void spawn(double posx,double posy)` spawn the enemy in given position _this may be a private method in the future, as it should only be called with constructor_
+* `void spawn(double posx,double posy)` spawn the enemy in given position _this may be a private method in the future, as it should only be called with constructor_
 
 * `string get_name() const` returns the enemy name (found in attributes)
+* `string get_speed() const` returns enemy speed (in pixels per seconds)
 * `unsigned int get_life() const` returns the enemy remaining life
+* ~~`unsigned int get_level() const`~~ returns enemy level (currently unused)
 * `unsigned int get_max_life() const` returns the enemy maximum life _(which is stored in [attributes](Enemy Attributes)_
+* `unsigned int get_reward() const` returns enemy reward
 * `pair<double,double> get_position() const` return current position given in a pair of coordinates x,y
 * `pair<double,double> get_destiny() const` return destiny of the enemy (if equals to position, the enemy is on idle stage)
 * `bool alive() const` true if the enemy still alive(life>0)
 * `bool spawned() const` true if enemy is active (after calling spawn or ful constructor)
 * `bool idle() const` true if enemy is on idle state (position equals destiny)
-
+* `enemy_animation get_current animation() const` returns current animation of enemy
 * `void stop()` sets the destiny to the current position, stopping the movement, making the enemy to be in a idle state
 * `void move_to(double x,double y)` sets destination, this will make enemy to start moving to given position until reached,stopped or called again to move_to
 * `decrease_life(unsigned int dam)` decrease life in dam value (without counting the armor), this should be used for continuous damage,special or magical damage
@@ -65,6 +68,7 @@ All constructors will set the active value to false, so spawn method should be c
 * `void deactivate()` deactivates the enemy, so no longer will be drawn or updated (recommended to call this after the enemy was killed)
 * `void update()` updates the movement one frame, also updates the animation between idle,movement and dead. It is important to call this function each timer event (being timer the same timer given at attributes constructor) before calling draw
 * `void draw()` draw current animation, should be called after update in the same frame
+* `bool check()` check the class is working properly, returns false if not
 
 **Private**
 
@@ -72,4 +76,3 @@ All constructors will set the active value to false, so spawn method should be c
 * `void set_to_idle()` set enemy to idle (stopping all animations and loading idle animation)
 * `void stop_movement_anim()` stop all movement animations
 * `void set_speed(double spd,const ALLEGRO_TIMER *timer)` sets enemy speed in pixels per frame from given speed in pixels per second using convert_speed from [Al Utils](Al Utils)
-* `void check()` checks the enemy is ready to spawn (all animations and values set correctly) showing the errors with [Debug Log](Debug Log)
