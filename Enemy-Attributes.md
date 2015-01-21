@@ -9,7 +9,7 @@ All [enemies](Enemy) base attributes are defined on a struct as well as the anim
 
 _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_   
 
-**Enemies Animations:** Enemy animations define the full set of [animations](Al Anim) that an enemy need to be drawn, you can [check the reference](Reference) or see the full information [here](https://github.com/demiurgosoft/dont-crush-my-castle/wiki/Enemy#overview)
+**Enemies Animations:** Enemy animations define the full set of [animations](Al Animation) that an enemy need to be drawn, you can [check the reference](Reference) or see the full information [here](https://github.com/demiurgosoft/dont-crush-my-castle/wiki/Enemy#overview)
 
 ###Variables
 enemy attributes are given as a struct, so all variables and methods are **Public**
