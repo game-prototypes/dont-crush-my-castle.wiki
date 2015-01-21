@@ -27,6 +27,7 @@ enemy attributes are given as a struct, so all variables and methods are **Publi
 * `unsigned int max_life` maximum life of the enemy (and life when spawned)
 * `unsigned int armor` armor of the enemy
 * `unsigned int reward` reward for killing this enemy
+
 _This values are common for each kind of enemy, but them may change in each enemy depending on level_
 ###Constructors
 
