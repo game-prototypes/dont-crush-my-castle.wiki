@@ -7,7 +7,7 @@ Enemies are the bad guys that will try to break into your castle and destroy it 
 
 |Name|Version|Header|Implementation|
 |----|-------|------|--------------|
-|Enemy|0.2|[enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/enemy/enemy.h)|[enemy.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/lib/enemy/enemy.cpp)|
+|Enemy|0.4|[enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy.h)|[enemy.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemy.cpp)|
 
 _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_   
 
