@@ -18,7 +18,8 @@ enemy attributes are given as a struct, so all variables and methods are **Publi
 * `double speed` enemy speed in pixels per second, _class enemy will modify this speed according to the timer_
 * `unsigned int max_life` maximum life of the enemy (and life when spawned)
 * `unsigned int armor` armor of the enemy
-
+* `unsigned int reward` reward for killing this enemy
+_This values are common for each kind of enemy, but them may change in each enemy depending on level_
 ###Constructors
 
 * `enemy_attributes()` default constructor, set all info to 0
