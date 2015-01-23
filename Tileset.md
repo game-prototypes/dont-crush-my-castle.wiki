@@ -5,8 +5,8 @@ Tileset stores and defines a set of [tiles](Tile) with the same size to be used 
 Each tile id in the tileset won't change until that tile is erased from the tileset, but "free" ids will be reused, trying to avoid "holes" in the tileset when removing tiles.
 
 |Name|Version|Header|Implementation|
-|----|-------|------|--------------|
-|Tileset|0.3|[tileset.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tileset.h)|[tileset.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/map/tileset.cpp)|
+|:--:|:-----:|:----:|:------------:|
+|Tileset|0.4|[tileset.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tileset.h)|[tileset.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/map/tileset.cpp)|
 
 _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_
 
