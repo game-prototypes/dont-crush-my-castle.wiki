@@ -37,17 +37,27 @@ _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-cr
 * `pair<double,double> get_position() const` returns tower position (in pixels)
 
 * `unsigned int get_range() const` returns tower range (in pixels)
+
 * `unsigned int get_damage()const` returns tower attack damage
+
 * `unsigned int get_cost() const` returns prize of the tower (in gold or bit-coins)
+
 * `atk_type get_attack_type() const` returns attack type
+
 * `bool in_range(pair<double,double> target) const` return true if position given is in range
+
 * `bool can_attack()const` return true if tower can attack (counter reached 0)
+
 * `void update()` update tower timers if active (call each frame)
+
 * `void draw() const` draw tower
+
 * `tower_atk attack(const pair<double,double> target)` spawn an attack with given position as target
+
 * `bool check() const` check class is working properly, returns false if not
 
 **Private**
  * `void set_delay()` sets delay of attack
+
  * `void reset_counter()` resets attack counter
 
