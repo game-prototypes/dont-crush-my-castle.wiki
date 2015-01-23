@@ -2,7 +2,6 @@ _This Documentation is from a code still under heavy development, you may find e
 
 ###Overview
 
-
 |Name|Version|Header|Implementation|
 |:--:|:-----:|:----:|:------------:|
 |Tower Atk|0.4|[tower_atk.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower_atk.h)|[tower_atk.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower_atk.cpp)|
