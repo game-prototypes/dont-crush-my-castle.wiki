@@ -28,7 +28,7 @@ Up,down,left and right animations are used when the enemy is moving, changing be
 **Private**
 * `enemy_attributes attributes` defines all the general information of the enemy (animations,name, max armor etc..), this information is shared between all enemies of the same kind (same name in same [enemy set](Enemy Set)), the information about the current enemy (spawned on the game) is stored in this enemy class), also, to avoid redundancy, all enemy animations are stored in attributes (even if they are changed in enemy class)
 * `unsigned int life` defines the current life of the enemy, if drops to 0, enemy dies :cry:
-* ~~`unsigned int level`~~ defines the level of the enemy (which may change enemy base attributes) _(currently unused, check issue #30)_
+* `unsigned int level` defines the level of the enemy (which may change enemy base attributes)
 * `double speed` current speed of the enemy (in pixels per frame)
 * `pair<double,double> position` current position of the enemy to be drawn _currently is the top-left pixel of the enemy, but it may change to be the center of the bitmap_
 * `pair<double,double> destiny` position that the enemy will move (in a straight line) if equals to position, enemy don't move and goes to idle state
@@ -46,8 +46,6 @@ All constructors will set the active value to false, so spawn method should be c
 ###Methods
 
 **Public**
-* ~~`void set_level(unsigned int level)`~~ sets enemy level _(currently unused, check issue #30)_
-
 * `void spawn(double posx,double posy)` spawn the enemy in given position _this may be a private method in the future, as it should only be called with constructor_
 
 * `string get_name() const` returns the enemy name (found in attributes)
@@ -56,7 +54,7 @@ All constructors will set the active value to false, so spawn method should be c
 
 * `unsigned int get_life() const` returns the enemy remaining life
 
-* ~~`unsigned int get_level() const`~~ returns enemy level (currently unused)
+* `unsigned int get_level() const` returns enemy level
 
 * `unsigned int get_max_life() const` returns the enemy maximum life _(which is stored in [attributes](Enemy Attributes)_
 
@@ -101,3 +99,5 @@ All constructors will set the active value to false, so spawn method should be c
 * `void stop_movement_anim()` stop all movement animations
 
 * `void set_speed(double spd,const ALLEGRO_TIMER *timer)` sets enemy speed in pixels per frame from given speed in pixels per second using convert_speed from [Al Utils](Al Utils)
+
+* `void set_level(unsigned int level)` sets enemy level
