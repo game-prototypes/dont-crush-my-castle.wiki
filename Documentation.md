@@ -16,7 +16,7 @@ To check the repositories or get more info go to the wiki [Home](Home)
   * [Enemy Set](Enemy Set)
 * **[Towers](Tower)
   * [Tower Attack](Tower Attack)
-  * [Tower Set](Tower Set
+  * [Tower Set](Tower Set)
 * **[Other Documentation](Other Documentation)**
   * [AL Utils](Al Utils)
   * [Al Animation](Al Animation)
