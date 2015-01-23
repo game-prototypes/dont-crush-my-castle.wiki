@@ -16,6 +16,7 @@ To learn how to use these tests, please [Click Here](Getting Started)
 |[Test Anim](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_anim.cpp)|[Al Anim](Al Animation)|0.4|
 |[Test Map](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_map.cpp)|[Map](Map)|0.4|
 |[Test Enemy](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_enemy.cpp)|[Enemy](Enemy)|0.4|
+|[Test Tower](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_tower.cpp)|[Tower](Tower)|0.4|
 
 For the testing, an open-source .png file under spr folder is used [example_clock.png](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/spr/example_clock.png)
 ![example_clock.png](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/spr/example_clock.png)
