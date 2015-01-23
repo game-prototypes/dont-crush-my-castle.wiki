@@ -30,4 +30,6 @@ _Note that previous functions use const_cast to allow using const ALLEGRO_BITMAP
 
 * `double convert_speed(double speed,const ALLEGRO_TIMER *timer)` return the given speed (in pixels per second) into pixels per frame of the given timer _note that the given timer should be the same that will be used when calling movement_update_
 
+* `unsigned int get_frames(double seconds,const ALLEGRO_TIMER *timer)` returns number of frames (of given timer) that fills given seconds
+
 * `void draw_centered(const ALLEGRO_BITMAP *bitmap,double x,double y)` draw given bitmap centered in position (x,y)
