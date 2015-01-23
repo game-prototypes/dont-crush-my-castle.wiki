@@ -39,6 +39,7 @@ _This values are common for each kind of enemy, but them may change in each enem
 
 like variables, all methods are public
 * `void insert_animation(enemy_animation type,const al_anim &anim)` inserts new animation of given type, erasing any old animation with same type _This behaviour may change in the future to avoid undestroyed bitmaps_
+* `void increase_level(unsigned int level)` increase attributes values in given levels according to level_ratio value ([see reference](Reference))
 * `void clear()` clear all info of attribute, but don't destroy [animations](Al Anim)
 * `void destroy()` destroy animations bitmaps and clear all the data
 * `bool check() const` check all the attributes are correct, returning false if any problem or incorrect attribute
