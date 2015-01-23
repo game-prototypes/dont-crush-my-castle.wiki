@@ -14,7 +14,7 @@ To check the repositories or get more info go to the wiki [Home](Home)
 * **[Enemies](Enemy)**
   * [Enemy Attributes](Enemy Attributes)
   * [Enemy Set](Enemy Set)
-* **[Towers](Tower)
+* **[Towers](Tower)**
   * [Tower Attack](Tower Attack)
   * [Tower Set](Tower Set)
 * **[Other Documentation](Other Documentation)**
