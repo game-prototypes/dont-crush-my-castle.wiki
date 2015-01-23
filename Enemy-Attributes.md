@@ -9,6 +9,9 @@ All [enemies](Enemy) base attributes are defined on a struct as well as the anim
 
 _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_   
 
+**Levels Ratio**
+* `const double level_ratio=0.3` shows the ratio each level will increase base values (default is 0.3, 30%)
+
 **Enemies Animations**    
 Each enemy have a set of [animations](Al Animation) which will be used to draw the enemy in the scenery, depending on his actions, currently there are 6 different animations per enemy, these types are defined on the enumeration _enemy_animation_ in [enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/enemies/lib/enemy/enemy.h) file ([See Reference](Reference)).
 * _idle_anim:_ animation to use when enemy is not moving
