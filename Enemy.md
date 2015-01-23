@@ -13,6 +13,9 @@ _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-cr
 
 _Before reading more about enemies, remember to check the page about [enemy attributes](Enemy Attributes) as well as the [reference](Reference)_
 
+**Levels Ratio**
+* `const double level_ratio=0.3` shows the ratio each level will increase base values (default is 0.3, 30%)
+
 **Enemies Animations**    
 Each enemy have a set of [animations](Al Animation) which will be used to draw the enemy in the scenery, depending on his actions, currently there are 6 different animations per enemy, these types are defined on the enumeration _enemy_animation_ in [enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/enemies/lib/enemy/enemy.h) file ([See Reference](Reference)).
 * _idle_anim:_ animation to use when enemy is not moving
