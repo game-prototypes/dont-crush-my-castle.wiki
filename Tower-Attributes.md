@@ -10,28 +10,25 @@ Tower attributes defines the attributes of a type of tower in a struct, it will 
 _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_ 
 
 ###Variables
-All variables of attack_attributes are **public**
-
-* `ALLEGRO_BITMAP *bitmap` bitmap to draw the attack (before colliding) (e.g arrow or fireball)
-* `al_anim collision_anim` not looped [animation](Al Animation) for collision (e.g explosion)
-* `unsigned int damage` damage of the attack to the [enemy](Enemy)
-* `unsigned int range` range of the tower/attack (in pixels), maximum distance an enemy could be attacked
-* `double delay` delay (in seconds) between attacks (will not affect continuous attacks)
-* `atk_type type` type of attack (see above or  in [reference](Reference))
-* `double speed` speed of attack (movement) in pixels/second
+All variables of tower_attributes are **public**
+* `ALLEGRO_BITMAP *bitmap` main bitmap of the towers (static)
+* `atk_attributes atk` atk attributes of the tower
+* `unsigned int cost` cost of the tower (gold or something)
+* `string name` name of the tower (e.g archer tower)
 
 ###Constructors
-* `atk_attributes()` default constructor
-
-* `atk_attributes(ALLEGRO_BITMAP *bitmap,al_anim collision_anim,unsigned int damage,unsigned int range,unsigned int delay,double speed,atk_type type=shoot_atk)` full constructor
-
-###Destructor
-* `~atk_attributes()` destructor, clear data but don't destroy animations or bitmap
-
+* `tower_attributes()` default constructor
+* `tower_attributes(const string &name,ALLEGRO_BITMAP *bitmap,const atk_attributes &atk,unsigned int cost)` full constructor
+###Destructors
+* `~tower_attributes()` destructor, will not destroy animations or bitmaps    
 ###Methods
-All methods of attack_attributes are **public**
-* `void clear()` clear all data (don't destroy bitmaps or animation)
+All methods in the struct are **public**
+* `unsigned int get_width() const` returns tower bitmap width
 
-* `void destroy()` destroy all data, destroying bitmaps and animation
+* `unsigned int get_height() const` returns tower bitmap height
 
-* `bool check() const` checks if all data is correct, returns false if not
+* `void resize(unsigned int width,unsigned int height)` resize bitmap (this will change the original bitmap)
+
+* `bool check() const` returns true if everything is fine
+
+* `void destroy()` fully destroy attributes (bitmaps,animations and atk_attributes) does nothing to timers
