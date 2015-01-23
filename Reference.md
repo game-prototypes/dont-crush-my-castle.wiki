@@ -11,3 +11,5 @@ Some types are defined in _Don't Crush My Castle_, here is a small reference to 
 
 ###Global variables
 * `static const tile_id null_tile_id=-1` tile_id defined as -1 to indicate a null_tile id, defined in [Tileset](Tileset)
+**Levels Ratio**
+* `const double level_ratio=0.3` shows the ratio each level will increase base values (default is 0.3, 30%), defined int [Enemy](Enemy)
