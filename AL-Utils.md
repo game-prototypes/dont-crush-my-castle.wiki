@@ -4,7 +4,7 @@ Al Utils are some generic utilities based on ALLEGRO 5.0 for drawing and manipul
 
 |Name|Version|Header|Implementation|
 |:--:|:-----:|:----:|:------------:|
-|Al Utils|0.3|[al_utils.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/utilities/al_utils.h)|[al_utils.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/utilities/al_utils.cpp)|
+|Al Utils|0.4|[al_utils.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/utilities/al_utils.h)|[al_utils.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/utilities/al_utils.cpp)|
 
 ###Al Utils Functions:
 * `unsigned int get_bitmap_width(const ALLEGRO_BITMAP *bmp)` returns bitmap width (using cont_cast over al_get_bitmap_width)
