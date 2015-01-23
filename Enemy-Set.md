@@ -5,7 +5,7 @@ All [enemies](Enemy) should be an enemy instance with attributes given by enemy 
 
 |Name|Version|Header|Implementation|
 |:--:|:-----:|:----:|:------------:|
-|Enemy Attributes|0.4|[enemyset.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemyset.h)|[enemyset.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemyset.cpp)|
+|Enemy Attributes|0.4|[enemy_set.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy_set.h)|[enemy_set.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemy_set.cpp)|
 
 _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_   
 
