@@ -37,4 +37,4 @@ _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-cr
 * `unsigned int get_size() const` returns set size
 * `bool empty() const` returns true if map is empty
 * `tower spawn_tower(const string &name,double posx,double posy)` returns a new spawned tower
-* `bool check() const` checks if class is working properly, returns false if no
+* `bool check() const` checks if class is working properly, returns false if not
