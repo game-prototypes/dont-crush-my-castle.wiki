@@ -8,7 +8,7 @@ Each animated object in the scene will have an instance of al_anim (or more than
 
 |Name|Version|Header|Implementation|
 |:--:|:-----:|:----:|:------------:|
-|Al Anim|0.3|[al_anim.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/utilities/al_anim.h)|[al_anim.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/utilities/al_anim.cpp)|
+|Al Anim|0.4|[al_anim.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/utilities/al_anim.h)|[al_anim.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/utilities/al_anim.cpp)|
 
 _Some upper-class is expected in the future to handle all animations (create and destroy bitmaps), in the same way [tileset](Tileset) handle the bitmaps for [tilemaps](Tilemap)_    
 
