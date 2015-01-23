@@ -19,8 +19,10 @@ All variables of tower_attributes are **public**
 ###Constructors
 * `tower_attributes()` default constructor
 * `tower_attributes(const string &name,ALLEGRO_BITMAP *bitmap,const atk_attributes &atk,unsigned int cost)` full constructor
+
 ###Destructors
-* `~tower_attributes()` destructor, will not destroy animations or bitmaps    
+* `~tower_attributes()` destructor, will not destroy animations or bitmaps 
+   
 ###Methods
 All methods in the struct are **public**
 * `unsigned int get_width() const` returns tower bitmap width
