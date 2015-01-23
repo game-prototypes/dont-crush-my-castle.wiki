@@ -19,21 +19,15 @@ There are different types of attack, defined on an enumeration ([see referece](R
 _different types are not implemented yet, so any different between them should be programmed out of the tower class_
 
 ###Variables
-All variables of attack_attributes are **Public**
+All variables of attack_attributes are **public**
 
 * `ALLEGRO_BITMAP *bitmap` bitmap to draw the attack (before colliding) (e.g arrow or fireball)
-
 * `al_anim collision_anim` not looped [animation](Al Animation) for collision (e.g explosion)
-
 * `unsigned int damage` damage of the attack to the [enemy](Enemy)
-
 * `unsigned int range` range of the tower/attack (in pixels), maximum distance an enemy could be attacked
-
 * `double delay` delay (in seconds) between attacks (will not affect continuous attacks)
-
 * `atk_type type` type of attack (see above or  in [reference](Reference))
-
 * `double speed` speed of attack (movement) in pixels/second
 
-
 ###Methods
+All methods of attack_attributes are **public**
