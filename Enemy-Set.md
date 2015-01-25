@@ -49,6 +49,8 @@ _Before reading more about enemy set, remember to check the pages about [enemy a
 
 * `bool empty() const` return true if there are no tributes in enemy_set
 
+* `bool is_enemy(const string &name) const` return true if enemy with given name is in the set
+
 * `enemy spawn_enemy(const string &name,unsigned int level,double posx,double posy)` returns the enemy with given name, spawned int given position (will show an error and return a null enemy if name is not found in the map)
 
 * `bool check() const` checks that all the class is working properly, returns false if not
