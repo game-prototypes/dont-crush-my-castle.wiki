@@ -29,12 +29,23 @@ _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-cr
 ###Methods
 **Public**
 * `void set_name(const string &name)` set name of the tower_set
+
 * `void add_tower(const tower_attributes &info)` adds new tower attributes
+
 * `void set_timer(const ALLEGRO_TIMER *timer)` sets new timer (spawned towers will remain with old timer)
+
 * `void remove_tower(const string &name)` removes tower with given name
+
 * `void clear()` clear all the set info without destroying it (useful to avoid destroying animations or bitmaps with destructor)
+
 * `string get_name() const` returns set name
+
 * `unsigned int get_size() const` returns set size
+
 * `bool empty() const` returns true if map is empty
+
+* `bool is_tower(const string &name) const` return true if tower with given name exists in set
+
 * `tower spawn_tower(const string &name,double posx,double posy)` returns a new spawned tower
+
 * `bool check() const` checks if class is working properly, returns false if not
