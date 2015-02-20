@@ -28,3 +28,5 @@ To compile you can use the makefile, which will compile the project by typing `m
 * `make print-%` if you want to know what a variable in the [makefile](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/makefile) has stored, you can print it (for example, make print-CXX will tell you which compiler is used)
 
 All binary files will be under bin/ folder, you will only need those as well as files in resources folder to execute DCmC (make sure you execute them in the same folder where is resources/)
+
+Make sure you read the [documentation](Documentation) before modifying the code 
