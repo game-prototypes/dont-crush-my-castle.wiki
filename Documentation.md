@@ -20,7 +20,7 @@ To check the repositories or get more info go to the wiki [Home](Home)
   * [Tower Attack](Tower Attack)
   * [Tower Attributes](Tower Attributes)
   * [Tower Set](Tower Set)
-* **[Controllers](Controllers)
+* **[Controllers](Controllers)**
   * [Game Master](Game Master)
   * [Game Objects](Game Objects)
   * [Player Controller](Player Controller)
