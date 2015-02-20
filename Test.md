@@ -20,8 +20,8 @@ To learn how to use these tests, please [Click Here](Getting Started)
 |[Test Controller](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_controller.h)|[Controllers](Controllers)|0.6|
 
 
-For testing, an open-source .png file under spr folder is used [example_clock.png](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/spr/example_clock.png)
-![example_clock.png](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/spr/example_clock.png)
+For testing, an open-source .png file under spr folder is used [example_clock.png](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/resources/spr/example_clock.png)
+![example_clock.png](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/resources/spr/example_clock.png)
 
 This image is part of the project [time-reaver](https://github.com/BurningFlower/time-reaver) under CCLicense by [Jorge Durán Llanos] (https://github.com/Caesar95)     
  <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licencia de Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a>
