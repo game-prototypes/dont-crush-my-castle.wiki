@@ -5,21 +5,26 @@ DCmC is still under heavy development, so there are not a playable version yet, 
 
 ###Previous Set up
 DCmC needs [Allegro 5](https://github.com/liballeg/allegro5) to compile.    
-To set up it in your system, please go [Allegro5 Wiki](https://wiki.allegro.cc/index.php?title=Getting_Started), if you are running Ubuntu (or another debian-based distro) you can easily install allegro5 packages with ```sudo apt-get install allegro5-dev```
+To set up it in your system, please go [Allegro5 Wiki](https://wiki.allegro.cc/index.php?title=Getting_Started), if you are running Ubuntu (or another debian-based distro) you can easily install allegro5 packages with 
+```
+sudo apt-get install allegro5-dev
+```
 
 _Note that you'll need Allegro 5 (5.0 or 5.1), any previous version (<=4) will not work (blame allegro people, not me)_
 
+**DCmC uses C++11, make sure your compiler is compatible**
+
 ###Compiling and [testing](Test)
-The most easy way to compile and test DCmC is to run [test.sh](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/test.sh)(`./test.sh` or `bash test.sh`) it is important that you execute the script in dont-crush-my-castle/ directory
+The easiest way to compile and test DCmC is to run [test.sh](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/test.sh)(`./test.sh` or `bash test.sh`) it is important that you execute the script in dont-crush-my-castle/ directory
 
 This script will compile, execute the different [tests](Test) and clean all compiled files, it will tell you OK or FAIL in each test.    
 If the branch you cloned (or downloaded) have the build as passed, and you installed correctly Allegro 5 the script should tell you
 > FINAL RESULT - OK
 
-To manually compile(so the script won't erase binary or object files) you can use the make instruction, which will compile the project (currently only tests) just type `make`. There are different arguments you can give to make:    
-* `make test` will compile the tests (currently is same as make)    
+To compile you can use the makefile, which will compile the project by typing `make` in terminal. There are different arguments you can give to make:    
+* `make test` will compile the tests 
 * `make clean` will remove all binaries (under bin directory) and .o files (under obj directory)    
 * `make astyle` if the code seems ugly (bad indentation etc..) this command will easily indent correctly all .h and .cpp files in the project (you need astyle installed on your system)    
 * `make print-%` if you want to know what a variable in the [makefile](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/makefile) has stored, you can print it (for example, make print-CXX will tell you which compiler is used)
 
-All binary files will be under bin/ folder, you will only need those as well as files in spr folder to execute DCmC (make sure you execute them in the same folder where is spr/)
+All binary files will be under bin/ folder, you will only need those as well as files in resources folder to execute DCmC (make sure you execute them in the same folder where is resources/)
