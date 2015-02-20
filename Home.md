@@ -4,7 +4,7 @@ Don't Crush My Castle is an open-source and highly-customizable tower defense pr
 **Planned Features:**
 - [ ] Custom Campaign mode
 - [ ] Random [Maps](Map)   
-- [ ] Custom enemies/builds   
+- [ ] Custom [enemies](Enemy)/[towers](Tower)
 
 Don't Crush My Castle is being developed in C++ with [Allegro 5](https://github.com/liballeg/allegro5) and [Tiled](https://github.com/bjorn/tiled)
 
