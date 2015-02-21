@@ -11,20 +11,6 @@ Enemies are the bad guys that will try to break into your castle and destroy it 
 
 _Before reading more about enemies, remember to check the page about [enemy attributes](Enemy Attributes) as well as the [reference](Reference)_
 
-**Levels Ratio**
-* `const double level_ratio=0.3` shows the ratio each level will increase base values (default is 0.3, 30%)
-
-**Enemies Animations**    
-Each enemy have a set of [animations](Al Animation) which will be used to draw the enemy in the scenery, depending on his actions, currently there are 6 different animations per enemy, these types are defined on the enumeration _enemy_animation_ in [enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/enemies/lib/enemy/enemy.h) file ([See Reference](Reference)).
-* _idle_anim:_ animation to use when enemy is not moving
-* _up_anim:_ animation when enemy is moving up in the screen
-* _down_anim:_ when moving down
-* _left_anim:_ when moving left
-* _right_anim:_ when moving right
-* _dead_anim:_ when enemy die    
-
-Up,down,left and right animations are used when the enemy is moving, changing between them depending on the direction of movement
-
 ###Variables
 **Private**
 * `enemy_attributes attributes` defines all the general information of the enemy (animations,name, max armor etc..), this information is shared between all enemies of the same kind (same name in same [enemy set](Enemy Set)), the information about the current enemy (spawned on the game) is stored in this enemy class), also, to avoid redundancy, all enemy animations are stored in attributes (even if they are changed in enemy class)
