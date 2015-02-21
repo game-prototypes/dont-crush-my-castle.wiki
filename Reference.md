@@ -9,6 +9,8 @@ Some types are defined in _Don't Crush My Castle_, here is a small reference to 
 
 * **tile_id**: define the data type for a tile id (the id referenced in a [tileset](Tileset) and [tilemap](Map)), currently defined as **int** in [Tileset](Tileset)
 
+* ~~**mouse_button**~~ enumeration that defines the 3 buttons of a mouse (_currently unused_), `input_handler::mouse_button`
+
 ###Global variables
 * `static const tile_id null_tile_id=-1` tile_id defined as -1 to indicate a null_tile id, defined in [Tileset](Tileset)
 **Levels Ratio**
