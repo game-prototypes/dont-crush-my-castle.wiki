@@ -31,6 +31,7 @@ _Any playable map should have at least one spawner and one destination_
 
 ###Destructor
 * `~tilemap()`
+
 ###Methods
 **Public**
 * `void clear()` clear all the map info except the tileset
