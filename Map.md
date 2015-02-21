@@ -28,6 +28,7 @@ _Any playable map should have at least one spawner and one destination_
 * `tilemap(const string &name,const vector<vector<tile_id>> &background,const tileset *tiles,const set<pair<unsigned int,unsigned int>> &destination,const set<pair<unsigned int,unsigned int>> &spawners)` full constructor with a name, a matrix of tile_id,sets of spawners and destinations and a pointer to a [tileset](Tileset), foreground and path_map of the same size will be automatically generated
 * `tilemap(const vector<vector<tile_id>> &background,const tileset *tiles,const set<pair<unsigned int,unsigned int>> &destination,const set<pair<unsigned int,unsigned int>> &spawners)` same as before, but the map will have an empty name
 * ~~`void loadtmx(string filename)`~~ load from a tmx/xml file with given path (not implemented yet)
+
 ###Destructor
 * `~tilemap()`
 ###Methods
