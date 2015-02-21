@@ -7,9 +7,7 @@ Enemies are the bad guys that will try to break into your castle and destroy it 
 
 |Name|Version|Header|Implementation|
 |:--:|:-----:|:----:|:------------:|
-|Enemy|0.4|[enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy.h)|[enemy.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemy.cpp)|
-
-_To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_   
+|Enemy|0.6|[enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy.h)|[enemy.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemy.cpp)|  
 
 _Before reading more about enemies, remember to check the page about [enemy attributes](Enemy Attributes) as well as the [reference](Reference)_
 
@@ -25,17 +23,23 @@ Each enemy have a set of [animations](Al Animation) which will be used to draw t
 * _right_anim:_ when moving right
 * _dead_anim:_ when enemy die    
 
-Up,down,left and right animations are used when the enemy is moving, changing between them depending on the direction of movement _These set of animations may be updated with new not necessary animations like combat or special effects_
+Up,down,left and right animations are used when the enemy is moving, changing between them depending on the direction of movement
 
 ###Variables
 **Private**
 * `enemy_attributes attributes` defines all the general information of the enemy (animations,name, max armor etc..), this information is shared between all enemies of the same kind (same name in same [enemy set](Enemy Set)), the information about the current enemy (spawned on the game) is stored in this enemy class), also, to avoid redundancy, all enemy animations are stored in attributes (even if they are changed in enemy class)
+
 * `unsigned int life` defines the current life of the enemy, if drops to 0, enemy dies :cry:
+
 * `unsigned int level` defines the level of the enemy (which may change enemy base attributes)
 * `double speed` current speed of the enemy (in pixels per frame)
+
 * `pair<double,double> position` current position of the enemy to be drawn _currently is the top-left pixel of the enemy, but it may change to be the center of the bitmap_
+
 * `pair<double,double> destiny` position that the enemy will move (in a straight line) if equals to position, enemy don't move and goes to idle state
+
 * `bool active` if active, enemy will react to update method and will be drawn into the scenery
+
 * `enemy_animation current_animation` defines the current animation to be drawn (and the enemy status on the last frame)
 
 _Some relevant information of the enemy is stored in [Enemy Attributes class](Enemy Attribute)_
@@ -44,11 +48,14 @@ _Some relevant information of the enemy is stored in [Enemy Attributes class](En
 All constructors will set the active value to false, so spawn method should be called for the enemy to start working
 * `enemy()` default constructor, set all values to 0 and the coordinates of position/destiny to (-1,-1), set active to false
 
-* ` enemy(const enemy_attributes &attributes,unsigned int level,double posx,double posy,const ALLEGRO_TIMER *timer);` sets all values to the base attributes, set given level (currently unused) and spawn the enemy to given position, also formats enemy speed according to given Allegro timer
+* ` enemy(const enemy_attributes &attributes,unsigned int level,double posx,double posy,const ALLEGRO_TIMER *timer)` sets all values to the base attributes, set given level (currently unused) and spawn the enemy to given position, also formats enemy speed according to given Allegro timer
+
+###Destructor
+* `~enemy()` clear enemy infor without destroying animations 
 
 ###Methods
-
 **Public**
+
 * `void spawn(double posx,double posy)` spawn the enemy in given position _this may be a private method in the future, as it should only be called with constructor_
 
 * `string get_name() const` returns the enemy name (found in attributes)
@@ -67,9 +74,11 @@ All constructors will set the active value to false, so spawn method should be c
 
 * `pair<double,double> get_destiny() const` return destiny of the enemy (if equals to position, the enemy is on idle stage)
 
-* `bool alive() const` true if the enemy still alive(life>0)
+* `bool alive() const` returns true if the enemy still alive(life>0)
 
-* `bool spawned() const` true if enemy is active (after calling spawn or ful constructor)
+* `bool spawned() const` returns true if enemy is active (after calling spawn or full constructor)
+
+* `bool is_active() const` returns true if enemy is active (same as spawned)
 
 * `bool idle() const` true if enemy is on idle state (position equals destiny)
 
@@ -77,7 +86,7 @@ All constructors will set the active value to false, so spawn method should be c
 
 * `void stop()` sets the destiny to the current position, stopping the movement, making the enemy to be in a idle state
 
-* `void move_to(double x,double y)` sets destination, this will make enemy to start moving to given position until reached,stopped or called again to move_to
+* `void move_to(double x,double y)` sets destination, this will make enemy to start moving to given position until reached,stopped or called again to move_to, also sets the current_animation value
 
 * `decrease_life(unsigned int dam)` decrease life in dam value (without counting the armor), this should be used for continuous damage,special or magical damage
 
@@ -104,3 +113,5 @@ All constructors will set the active value to false, so spawn method should be c
 * `void set_speed(double spd,const ALLEGRO_TIMER *timer)` sets enemy speed in pixels per frame from given speed in pixels per second using convert_speed from [Al Utils](Al Utils)
 
 * `void set_level(unsigned int level)` sets enemy level
+
+* `void set_movement_animation()` change movement animation according to destiny
