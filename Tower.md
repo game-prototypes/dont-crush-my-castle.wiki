@@ -7,24 +7,31 @@ Defines an instance of a player tower, with given [tower attributes](Tower Attri
 
 |Name|Version|Header|Implementation|
 |:--:|:-----:|:----:|:------------:|
-|Tower Attributes|0.4|[tower.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower.h)|[tower.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower.cpp)|
+|Tower Attributes|0.6|[tower.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower.h)|[tower.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower.cpp)|
 
 _Before reading this, make sure you have read the pages about [Tower Attack Attributes](Tower Attack Attributes),[Tower Attack](Tower Attack) and [Tower Attributes](Tower Attributes)_
-
-_To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_ 
 
 ###Variables
 **Private**   
 * `tower_attributes attributes` [attributes](Tower Attributes) of instanced tower
+
 * `pair<double,double> position` tower position (in pixels) _In the future it may be in tiles or something
+
 * `unsigned int atk_counter` time to next attack (in frames)
+
 * `unsigned int atk_delay` time between attack (in frames)
+
 * `bool active` indicates if tower should be updated (it will be drawn even if is false)
+
 * `const ALLEGRO_TIMER *timer` timer used to update tower and instantiate [tower attacks](Tower Attack)
 
 ###Constructors
 * `tower()` default constructor
+
 * `tower(const tower_attributes &attributes,double posx,double posy,const ALLEGRO_TIMER *timer)` full constructor
+
+###Destructor
+* `~tower()`
 
 ###Methods
 **Public**
