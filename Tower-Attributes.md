@@ -5,23 +5,25 @@ Tower attributes defines the attributes of a type of tower in a struct, it will 
 
 |Name|Version|Header|Implementation|
 |:--:|:-----:|:----:|:------------:|
-|Tower Attributes|0.4|[tower.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower.h)|[tower.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower.cpp)|
-
-_To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_ 
+|Tower Attributes|0.6|[tower.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower.h)|[tower.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower.cpp)|
 
 ###Variables
 All variables of tower_attributes are **public**
-* `ALLEGRO_BITMAP *bitmap` main bitmap of the towers (static)
 * `atk_attributes atk` atk attributes of the tower
+
+* `ALLEGRO_BITMAP *bitmap` main bitmap of the towers (static)
+
 * `unsigned int cost` cost of the tower (gold or something)
+
 * `string name` name of the tower (e.g archer tower)
 
 ###Constructors
 * `tower_attributes()` default constructor
+
 * `tower_attributes(const string &name,ALLEGRO_BITMAP *bitmap,const atk_attributes &atk,unsigned int cost)` full constructor
 
-###Destructors
-* `~tower_attributes()` destructor, will not destroy animations or bitmaps 
+###Destructor
+* `~tower_attributes()` will not destroy animations or bitmaps 
    
 ###Methods
 All methods in the struct are **public**
