@@ -7,8 +7,6 @@ Maps in Don't Crush My Castle are [Tilemaps](Map), this means that all the map i
 |:--:|:-----:|:----:|:------------:|
 |Tile|0.6|[tile.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tile.h)|[tile.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/map/tile.cpp)|
 
-_To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_
-
 **Types of Tiles**   
 Tiles are defined with a tile_type enum ([See Reference](Reference)), which defines the behaviour of the tile in-game, the different types are:
 * _blocked:_ defines a tile where it is not allowed to build anything, enemies can't pass through blocked tiles
@@ -32,7 +30,7 @@ Tiles are defined with a tile_type enum ([See Reference](Reference)), which defi
 * `tile(const tile &other)` copy constructor, will create a new tile and copy the bitmap (so both tiles will point to a different bitmap)
 
 ###Destructor
-* `~tile()` will destroy the pointed bitmap ``(al_destroy_bitmap(bitmap)`
+* `~tile()` will destroy the tile bitmap
 
 ###Methods
 **Public**
