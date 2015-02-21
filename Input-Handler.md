@@ -11,7 +11,9 @@ Input Handler class simplifies the standard mouse & keyboard input of allegro
 ###Variables
 **Private**
 * `function<void(int,unsigned int,unsigned int)> click_mouse` callback function to handle mouse clicks events, the arguments are button number ,mouse position x, and mouse position y
+
 * `function<void(int)> key_pressed` callback function to handle key events, argument is id of pressed key
+
 * `function<void(int)> mouse_wheel` callback function to handle mouse wheel events (being the argument the movement of wheel)
 
 _Note that these are c++11 callback functions, from the library functional_
@@ -23,7 +25,11 @@ _Note that these are c++11 callback functions, from the library functional_
 * `~input_handler()` uninstall mouse and keyboard, so it will be impossible to use them until al_instal_X is called again or a new input_handler is defined
 
 ###Methods
-* `pair<unsigned int,unsigned int> get_mouse_position() const` returns current mouse position (updating mouse information)
+* `pair<unsigned int,unsigned int> get_mouse_position() const` returns current mouse position (updating mouse 
+information)
+
 * `bool is_pressed(int keycode) const` return true if the key with given keycode (Allegro keycode) is being pressed
+
 * `void update(const ALLEGRO_EVENT &event) const` will check if given event is a mouse or a keyboard event, calling the function with the necessary events
+
 * `bool check() const` will check class is working properly, checking if all callback functions are callable (returns false if there is any problem)
