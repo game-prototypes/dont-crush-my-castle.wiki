@@ -1,6 +1,7 @@
 _Don't Crush my Castle is still under early developing, so the following documentation may be incorrect or may change in future versions._    
 _The cow is sorry about this_
 >Following documentation refers to version alpha 0.6
+
 ###Introduction
 Don't Crush my Castle is a Tower Defense style game programmed with [Allegro 5](https://github.com/liballeg/allegro5) in C++.
 
