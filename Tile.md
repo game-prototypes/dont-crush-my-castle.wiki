@@ -5,7 +5,7 @@ Maps in Don't Crush My Castle are [Tilemaps](Map), this means that all the map i
 
 |Name|Version|Header|Implementation|
 |:--:|:-----:|:----:|:------------:|
-|Tile|0.4|[tile.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tile.h)|[tile.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/map/tile.cpp)|
+|Tile|0.6|[tile.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tile.h)|[tile.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/map/tile.cpp)|
 
 _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_
 
