@@ -25,8 +25,11 @@ Tiles are defined with a tile_type enum ([See Reference](Reference)), which defi
 
 ###Constructors
 * `tile()` default constructor, defines a tile with null type
+
 * `tile(tile_type type,const ALLEGRO_BITMAP *bitmap)` constructor with type and bitmap, will resize given bitmap if width and height are different (to the lower value), note that this will create a new bitmap
+
 * `tile(tile_type type,const ALLEGRO_BITMAP *bitmap,unsigned int width)` same as full constructor, but will always resize bitmap to a square of given width
+
 * `tile(const tile &other)` copy constructor, will create a new tile and copy the bitmap (so both tiles will point to a different bitmap)
 
 ###Destructor
@@ -35,9 +38,13 @@ Tiles are defined with a tile_type enum ([See Reference](Reference)), which defi
 ###Methods
 **Public**
 * `void resize(unsigned int width)` resize the bitmap of the tile to the given width (height will be the same)
+
 * `void draw(float x,float y) const` draws tile in x,y position (this method uses al_draw_bitmap, so the tile will be drawn on the target bitmap defined by al_set_target_bitmap)
+
 * `draw_resized(float x,float y,unsigned int width) const` same as draw, but it will resize the bitmap to given size before drawing, the resize will only be used for the drawn bitmap, the original bitmap will not be changed. _note that this function have worse performance that draw_
+
 * `unsigned int get_size() const` returns the bitmap width (same as height)
+
 * `bool check() const` will check if the bitmap is correct (there is a not null bitmap and is a squared bitmap), return true if everything is fine    
 
 ###Operators
