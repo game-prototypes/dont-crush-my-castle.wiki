@@ -16,12 +16,13 @@ To check the repositories or get more info go to the wiki [Home](Home)
   * [Enemy Attributes](Enemy Attributes)
   * [Enemy Set](Enemy Set)
 * **[Towers](Tower)**
-  * [Tower Attack Attributes](Tower Attack Attributes)
   * [Tower Attack](Tower Attack)
+      * [Tower Attack Attributes](Tower Attack Attributes)
   * [Tower Attributes](Tower Attributes)
   * [Tower Set](Tower Set)
 * **[Controllers](Controllers)**
   * [Game Master](Game Master)
+      * [Spawners](Spawners)
   * [Game Objects](Game Objects)
   * [Player Controller](Player Controller)
 * **[Other Documentation](Other Documentation)**
