@@ -1,7 +1,7 @@
-_This page is only to make the index blue, but if you still insists, here is a list of Other Documentation_
+Other Documentation includes all the documentation that is not included in main modules:
 * [AL Utils](Al Utils)
 * [Al Animation](Al Animation)
+* [Input Handler](Input Handler)
+* [Test](Test)
 * [Debug Log](Debug Log)
 * [Reference](Reference)
-
-Which you can also find in the [Documentation Page](Documentation)
