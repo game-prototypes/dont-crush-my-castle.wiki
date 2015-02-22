@@ -14,12 +14,10 @@ Input Handler class simplifies the standard mouse & keyboard input of allegro
 
 * `function<void(int)> key_pressed` callback function to handle key events, argument is id of pressed key
 
-* `function<void(int)> mouse_wheel` callback function to handle mouse wheel events (being the argument the movement of wheel)
-
 _Note that these are c++11 callback functions, from the library functional_
 
 ###Contructors
-* `input_handler(ALLEGRO_EVENT_QUEUE *event_queue,function<void(int,unsigned int,unsigned int)> click_mouse,function<void(int)> key_pressed,function<void(int)> mouse_wheel)` full constructor, with event_queue to use for mouse & keyboard events and the 3 callback functions, this constructor will install keyboard and mouse to be used with allegro
+* `input_handler(ALLEGRO_EVENT_QUEUE *event_queue,function<void(int,unsigned int,unsigned int)> click_mouse,function<void(int)> key_pressed)` full constructor, with event_queue to use for mouse & keyboard events and the 2 callback functions, this constructor will install keyboard and mouse to be used with allegro
 
 ###Destructor
 * `~input_handler()` uninstall mouse and keyboard, so it will be impossible to use them until al_instal_X is called again or a new input_handler is defined
