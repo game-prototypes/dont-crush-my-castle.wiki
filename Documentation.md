@@ -23,7 +23,7 @@ To check the repositories or get more info go to the wiki [Home](Home)
   * [Tower Set](Tower Set)
 * **[Controllers](Controllers)**
   * [Game Master](Game Master)
-      * [Spawners](Spawners)
+      * [Spawners](Game Spawner)
   * [Game Objects](Game Objects)
   * [Player Controller](Player Controller)
 * **[Other Documentation](Other Documentation)**
