@@ -11,7 +11,13 @@ Some types are defined in _Don't Crush My Castle_, here is a small reference to 
 
 * ~~**mouse_button**~~ enumeration that defines the 3 buttons of a mouse (_currently unused_), `input_handler::mouse_button`
 
+* `typedef std::stack<std::pair<unsigned int,string> > spawn_wave` defines a wave of enemies, being each element of stack the name of an enemy and the number of them, enemies will appear in the order of the stack elements defined in [game spawner](Game Spawner)
+
 ###Global variables
 * `static const tile_id null_tile_id=-1` tile_id defined as -1 to indicate a null_tile id, defined in [Tileset](Tileset)
-**Levels Ratio**
+
 * `const double level_ratio=0.3` shows the ratio each level will increase base values (default is 0.3, 30%), defined in [Enemy](Enemy)
+
+* `const double enemies_spawn_delay=0.1` delay (in seconds) between each enemy spawn defined in [game spawner](Game Spawner)
+
+* `const unsigned int check_towers_atk_delay=1` delay (in frames) between checking tower attacks, defined in [game master](Game Master)
