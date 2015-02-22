@@ -16,7 +16,7 @@ The enemies by default will appear randomly between the different spawning posit
 * `const double enemies_spawn_delay=0.1` delay (in seconds) between each enemy spawn _This may change in future versions_
 
 ###Variables
-**private**
+**Private**
 * `vector<spawn_wave> waves` all waves in game
 
 * `unsigned int delay` delay between waves
@@ -30,3 +30,17 @@ The enemies by default will appear randomly between the different spawning posit
 
 ###Destructor
 * `~game_spawner()` clears all spawning information
+
+###Methods
+**Public**
+* `void add_wave(const spawn_wabe &wave)` adds a new wave to the spawner
+
+* `void clear()` clears all waves
+
+* `unsigned int get_delay() const` returns the wave delay
+
+* `unsigned int get_total_waves() const` return the number of waves
+
+* `const spawn_wave& get_wave(unsigned int wave_number) const` return wave in wave_number position (returns empty wave if wave_number>=waves size
+
+* `bool check() const` check that class is working properly, returns true if everything is fine
