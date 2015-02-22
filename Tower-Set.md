@@ -5,22 +5,25 @@ Stores a set of [tower attributes](Tower Attributes) that may be used to instant
 
 |Name|Version|Header|Implementation|
 |:--:|:-----:|:----:|:------------:|
-|Tower Set|0.4|[tower_set.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower_set.h)|[tower_set.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower_set.cpp)|
+|Tower Set|0.6|[tower_set.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower_set.h)|[tower_set.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower_set.cpp)|
 
 _Before reading this, make sure you have read the pages about [Tower Attack Attributes](Tower Attack Attributes),[Tower Attack](Tower Attack),[Tower Attributes](Tower Attributes) and [Towers](Tower)_
-
-_To see the latest version, [Click here](https://github.com/demiurgosoft/dont-crush-my-castle/tree/development)_ 
 
 ###Variables
 **Private**
 * `string name` name of the set
+
 * `map<string,tower_attributes> towers` map that stores all attributes, with the tower_name as key value
+
 * `const ALLEGRO_TIMER *timer; timer to be used when spawning towers
 
 ###Constructor
 * `tower_set()` default constructor
+
 * `tower_set(const string &name,const ALLEGRO_TIMER *timer)` empty set constructor
+
 * `tower_set(const string &name,const vector<tower_attributes> &tower_list,const ALLEGRO_TIMER *timer)` constructor from vector of attributes (full constructor)
+
 * `tower_set(const string &name,const tower_attributes &tower_attr,const ALLEGRO_TIMER *timer)` constructor for one element
 
 ###Destructor
@@ -45,6 +48,8 @@ _To see the latest version, [Click here](https://github.com/demiurgosoft/dont-cr
 * `bool empty() const` returns true if map is empty
 
 * `bool is_tower(const string &name) const` return true if tower with given name exists in set
+
+* `set<string> get_tower_names() const` return a set with all the towers names
 
 * `tower spawn_tower(const string &name,double posx,double posy)` returns a new spawned tower
 
