@@ -51,4 +51,5 @@ Player Controller implements all user actions (building and removing towers main
 * `void remove_tower(tower_id)` removes the tower with given id
 
 * `pair<unsigned int,unsigned int> translate_position(double x,double y) const` converts position in pixels to tiles (in the current map)
+
 * `pair<double,double> translate_position(unsigned int x,unsigned int y) const` converts position in tiles to pixels (in the current map), returned position will be the center of the tile
