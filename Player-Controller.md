@@ -23,7 +23,7 @@ Player Controller implements all user actions (building and removing towers main
 * `player_controller(tower_set &towers,game_objects &objects,tilemap &game_map)` full constructor
 
 ###Destructor
-* `~player_constroller()` clears all info, without destroying any spawned element
+* `~player_controller()` clears all info, without destroying any spawned element
 
 ###Methods
 **Public**
