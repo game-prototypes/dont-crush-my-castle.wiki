@@ -7,7 +7,7 @@ The enemies by default will appear randomly between the different spawning posit
 
 |Name|Version|Header|Implementation|
 |:--:|:-----:|:----:|:------------:|
-|Game Spawners|0.6|[game_master.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/controller/game_master.h)|game_master.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/controller/game_master.cpp)|
+|Game Spawners|0.6|[game_master.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/controller/game_master.h)|[game_master.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/controller/game_master.cpp)|
 
 ###Definitions
 
