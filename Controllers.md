@@ -4,6 +4,6 @@ The different controllers are the main game logic, and provides an easy way to i
 In controllers section you may find:
 
 * [Game Master](Game Master)
-  * [Spawners](Spawners)
+  * [Spawners](Game Spawner)
 * [Game Objects](Game Objects)
 * [Player Controller](Player Controller)
