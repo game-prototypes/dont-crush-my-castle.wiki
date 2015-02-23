@@ -9,6 +9,10 @@ Defines an instance of a player tower, with given [tower attributes](Tower Attri
 |:--:|:-----:|:----:|:------------:|
 |Tower Attributes|0.6|[tower.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower.h)|[tower.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower.cpp)|
 
+![tower.jpg](https://cloud.githubusercontent.com/assets/5960567/6321361/e2e88d42-bafa-11e4-9ba8-5e06c446d5dd.png)    
+_Example of tower_ | CCLicense by [nicubunu](http://opengameart.org/content/round-tower)
+
+
 _Before reading this, make sure you have read the pages about [Tower Attack Attributes](Tower Attack Attributes),[Tower Attack](Tower Attack) and [Tower Attributes](Tower Attributes)_
 
 ###Variables
@@ -67,4 +71,3 @@ _Before reading this, make sure you have read the pages about [Tower Attack Attr
  * `void set_delay()` sets delay of attack
 
  * `void reset_counter()` resets attack counter
-
