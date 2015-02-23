@@ -7,7 +7,7 @@ DCmC is still under heavy development, so there are not a playable version yet, 
 DCmC needs [Allegro 5](https://github.com/liballeg/allegro5) to compile.    
 To set up it in your system, please go [Allegro5 Wiki](https://wiki.allegro.cc/index.php?title=Getting_Started), if you are running Ubuntu (or another debian-based distro) you can easily install allegro5 packages with 
 ```
-sudo apt-get install allegro5-dev
+sudo apt-get install liballegro5-dev
 ```
 
 _Note that you'll need Allegro 5 (5.0 or 5.1), any previous version (<=4) will not work (blame allegro people, not me)_
