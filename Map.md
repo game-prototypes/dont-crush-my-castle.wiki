@@ -11,7 +11,7 @@ For the creation of new maps, the application [Tiled](https://github.com/bjorn/t
 _Before reading more about maps, remember to check the pages about [tiles](Tile) and [tilesets](Tileset) as well as the [reference](Reference)_
 
 ![alpha_map.jpg](https://cloud.githubusercontent.com/assets/5960567/6321360/e2df2d06-bafa-11e4-8852-615a79e5bb51.jpg)    
-_Example of map (alpha 0.6)
+_Example of map (alpha 0.6)_
 
 
 ###Variables
