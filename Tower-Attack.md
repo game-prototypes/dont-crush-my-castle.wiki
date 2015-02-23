@@ -7,6 +7,9 @@ Defines an instance of an attack, all the attack information is stored in a [atk
 |:--:|:-----:|:----:|:------------:|
 |Tower Atk|0.6|[tower_atk.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower_atk.h)|[tower_atk.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower_atk.cpp)| 
 
+![explosion.png](https://cloud.githubusercontent.com/assets/5960567/6321362/e2e8e760-bafa-11e4-8323-6cf10f20553c.png)    
+_Collision animation example_ | CCLicense by [Cuzco](http://opengameart.org/content/explosion)
+
 ###Variables
 **Private**   
 * `atk_attributes attributes` attributes of the attack ([click here for more info](Tower Attack Attributes))
