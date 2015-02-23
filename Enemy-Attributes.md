@@ -11,13 +11,19 @@ All [enemies](Enemy) base attributes are defined on a struct as well as the anim
 * `const double level_ratio=0.3` shows the ratio each level will increase base values (default is 0.3, 30%)
 
 **Enemies Animations**    
-Each enemy have a set of [animations](Al Animation) which will be used to draw the enemy in the scenery, depending on his actions, currently there are 6 different animations per enemy, these types are defined on the enumeration _enemy_animation_ in [enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/enemies/lib/enemy/enemy.h) file ([See Reference](Reference)).
-* _idle_anim:_ animation to use when enemy is not moving
-* _up_anim:_ animation when enemy is moving up in the screen
-* _down_anim:_ when moving down
-* _left_anim:_ when moving left
-* _right_anim:_ when moving right
-* _dead_anim:_ when enemy die    
+Each enemy have a set of [animations](Al Animation) which will be used to draw the enemy in the scenery, depending on his actions, currently there are 6 different animations per enemy, these types are defined on the enumeration _enemy_animation_ in [enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/enemies/lib/enemy/enemy.h) file ([See Reference](Reference)).  
+
+
+|Animation Name|Description|Example|
+|:------------:|:---------:|:-----:|
+|idle_anim|when enemy not moving|![idle_anim.png](https://cloud.githubusercontent.com/assets/5960567/6321294/495f702a-baf8-11e4-9f36-866679e54ea6.png)|
+|up_anim|when moving up in screen|![up_anim.png](https://cloud.githubusercontent.com/assets/5960567/6321340/e558bf80-baf9-11e4-8daf-62ca7c8a67be.png)|
+|down_anim|when moving down|![down_anim.png](https://cloud.githubusercontent.com/assets/5960567/6321293/495cedf0-baf8-11e4-87bb-5c21edfcb7b1.png)|
+|left_anim|when moving left|![left_anim.png](https://cloud.githubusercontent.com/assets/5960567/6321338/e55307f2-baf9-11e4-9bc1-eb6b2e8919c1.png)|
+|right_anim|when moving right|![rigth_anim.png](https://cloud.githubusercontent.com/assets/5960567/6321339/e554d49c-baf9-11e4-832c-33bbf8bd1a89.png)|
+|dead_anim|when enemy dies (not loopeable)|![dead_anim.png](https://cloud.githubusercontent.com/assets/5960567/6321337/e525307a-baf9-11e4-8381-eccbafac38ba.png)|
+
+The example enemy is part of "Medieval fantasy character sprites" art by [Johannes Sjölund] (http://opengameart.org/content/character-animations-clothes-armor-weapons-skeleton-enemy-combat-dummy) under CCLicense
 
 
 ###Variables
