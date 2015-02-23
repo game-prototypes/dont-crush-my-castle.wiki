@@ -17,7 +17,7 @@ Tiles are defined with a tile_type enum ([See Reference](Reference)), which defi
 * _null_tile:_ (default value)tile with no behaviour assigned,usually this type is assigned in case of error when creating or loading tiles (for a correct use of tiles with no behaviour assigned, special type should be used)
 
 ![Tiles example](https://cloud.githubusercontent.com/assets/5960567/6321296/497e66c4-baf8-11e4-9ed8-469c09457da6.png)    
-_Example of 3 tiles (road,ground and blocked) | under CCLicense by [George_](http://opengameart.org/content/old-tiles)
+_Example of 3 tiles (road,ground and blocked)_ | under CCLicense by [George_](http://opengameart.org/content/old-tiles)
 
 
 ###Variables
