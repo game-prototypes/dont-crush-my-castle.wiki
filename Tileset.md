@@ -8,6 +8,9 @@ Each tile id in the tileset won't change until that tile is erased from the tile
 |:--:|:-----:|:----:|:------------:|
 |Tileset|0.6|[tileset.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tileset.h)|[tileset.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/map/tileset.cpp)|
 
+![Tileset](https://cloud.githubusercontent.com/assets/5960567/6321295/4977ac8a-baf8-11e4-8f6c-a3a6881f3a08.png)    
+_Example of tileset_ | under CCLicense by [George_](http://opengameart.org/content/old-tiles)
+
 ###Definitions
 Some definitions are given to use in the class (see all definitions and global variables in [Reference page](Reference))
 * **tile_id** define the data type to store a tile id (the id referenced in a tileset and tilemap), currently defined as **int**.
