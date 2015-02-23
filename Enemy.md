@@ -12,7 +12,7 @@ Enemies are the bad guys that will try to break into your castle and destroy it 
 _Before reading more about enemies, remember to check the page about [enemy attributes](Enemy Attributes) as well as the [reference](Reference)_
 
 ![Enemy_idle.jpg](https://cloud.githubusercontent.com/assets/5960567/6321294/495f702a-baf8-11e4-9f36-866679e54ea6.png)   
-_Example of enemy_
+_Example of enemy_ | "Medieval fantasy character sprites" art by [Johannes Sjölund] (http://opengameart.org/content/character-animations-clothes-armor-weapons-skeleton-enemy-combat-dummy) under CCLicense
 
 
 ###Variables
