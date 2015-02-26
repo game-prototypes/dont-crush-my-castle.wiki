@@ -2,7 +2,7 @@
 Don't Crush My Castle (DCmC) is an open-source and highly-customizable tower defense programmed in C++
 
 
-![DCmC alpha 0.6 screenshot](https://cloud.githubusercontent.com/assets/5960567/6321292/4957a8f4-baf8-11e4-91a2-799f0982091d.jpg)    
+![DCmC alpha 0.6 screenshot](https://cloud.githubusercontent.com/assets/5960567/6384307/1d816f8e-bd5b-11e4-8133-31ed7dea97ff.jpg)    
 _DCmC alpha 0.6 screenshot_
 
 Don't Crush My Castle is being developed in C++ with [Allegro 5](https://github.com/liballeg/allegro5) and [Tiled](https://github.com/bjorn/tiled)
