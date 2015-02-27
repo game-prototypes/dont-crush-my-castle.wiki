@@ -12,3 +12,8 @@ The following Content is included in [DCmC repository](https://github.com/demiur
 * [explosion.png](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/resources/spr/explosion.png) is under CCLicense by [Cuzco](http://opengameart.org/content/explosion)
 
 * [cannonball.png](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/resources/spr/cannonball.png) is part of the tutorial [Physics Game Entirely using PHYSICS](https://www.scirra.com/tutorials/1157/physics-game-entirely-using-physics) under CCLicense by [Lordshiva1948](https://www.scirra.com/users/lordshiva1948)
+
+
+All DCmC Project is under GNU GPL V3 License ([See Here](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/LICENSE)), while all related content ([wiki](Home) and [blog](http://demiurgosoft.github.io/dont-crush-my-castle/)) is under CC License
+
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
