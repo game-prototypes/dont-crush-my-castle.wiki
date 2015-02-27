@@ -2,3 +2,4 @@
 * [Getting Started] (Getting Started)
 * [Documentation](Documentation)
 * [Reference](Reference)
+* [Attributions](Attributions)
