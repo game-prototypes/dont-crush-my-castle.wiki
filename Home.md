@@ -27,4 +27,4 @@ There are two main branches in this project, master, with all the stable work, a
 [GitHubPages](http://demiurgosoft.github.io/dont-crush-my-castle/)
 
 
-This Project is Open-Source under GNU GPL v3 ([See License here](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/LICENSE))
+This Project is Open-Source under GNU GPL v3 ([See License here](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/LICENSE)), all content in DCmC repository is Open-Source ([See Attributions](Attributions))
