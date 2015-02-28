@@ -71,8 +71,8 @@ _These two functions have the same structure as [input handler](Input Handler) c
 
 **Private**
 
-* `void build_tower(double x,double y)` will try to build a current_tower in given position [x,y] (tower will be built if player controller allows building in given position,current_tower exists and there are enough coins. If build is successful coins will be taken
+* `void build_tower(double x,double y)` will try to build a current_tower in given position (x,y) (tower will be built if player controller allows building in given position,current_tower exists and there are enough coins). If build is successful coins will be taken
 
-* `void remove_tower(double x,double y)` will remove tower in position [x,y] (if there is a tower) if the tower exists, half of its costs will be retrieved as coins to the player
+* `void remove_tower(double x,double y)` will remove tower in position (x,y) (if there is a tower) if the tower exists, half of its costs will be retrieved as coins to the player
 
 * `game_over()` will deactivate the player and will call the function `lose_function`
