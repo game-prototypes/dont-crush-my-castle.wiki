@@ -9,7 +9,7 @@ A game object only defines a position and a boolean (active or not) and some pub
 |Game Object|0.7    |[game_object.h][game_object.h]|[game_object.cpp][game_object.cpp]|
 
 ###Variables
-**Protected**
+**Protected**    
 All enemy variables are protected, so children classes can access to them freely
 * `pair<double,double> position` defines the position of the game object
 
@@ -24,6 +24,7 @@ All enemy variables are protected, so children classes can access to them freely
 * `~game_object()`
 
 ###Methods
+**Public**    
 * `void activate()` will set active value as true
 
 * `void deactivate()` will set active value as false 
