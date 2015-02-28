@@ -3,9 +3,9 @@ _This Documentation is from a code still under heavy development, you may find e
 ###Overview
 All [enemies](Enemy) should be an enemy instance with attributes given by enemy set, which will spawn new enemies and correctly delete all information related to bitmaps at the end
 
-|Name|Version|Header|Implementation|
-|:--:|:-----:|:----:|:------------:|
-|Enemy Attributes|0.6|[enemy_set.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy_set.h)|[enemy_set.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemy_set.cpp)|
+|Name            |Version|Header                    |Implementation                |
+|:--------------:|:-----:|:------------------------:|:----------------------------:|
+|Enemy Attributes|0.7    |[enemy_set.h][enemy_set.h]|[enemy_set.cpp][enemy_set.cpp]|
 
 _Before reading more about enemy set, remember to check the pages about [enemy attributes](Enemy Attributes), [enemies](Enemy) as well as the [reference](Reference)_
 
@@ -52,3 +52,7 @@ _Before reading more about enemy set, remember to check the pages about [enemy a
 * `enemy spawn_enemy(const string &name,unsigned int level,double posx,double posy)` returns the enemy with given name, spawned int given position (will show an error and return a null enemy if name is not found in the map)
 
 * `bool check() const` checks that all the class is working properly, returns false if not
+
+
+[enemy_set.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy_set.h
+[enemy_set.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemy_set.cpp
