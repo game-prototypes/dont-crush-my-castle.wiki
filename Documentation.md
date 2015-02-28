@@ -26,6 +26,7 @@ To check the repositories or get more info go to the wiki [Home](Home)
       * [Spawners](Game Spawner)
   * [Game Objects](Game Objects)
   * [Player Controller](Player Controller)
+  * [Player](Player)
 * **[Other Documentation](Other Documentation)**
   * [AL Utils](Al Utils)
   * [Al Animation](Al Animation)
