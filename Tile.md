@@ -3,9 +3,9 @@ _This Documentation is from a code still under heavy development, you may find e
 ###Overview
 Maps in Don't Crush My Castle are [Tilemaps](Map), this means that all the map is composed by simple images (called Tiles), each tile define a **squared** bitmap that will be used to draw the tile and a type that will define the kind of tile, also, each tile has an id defined in his [Tileset](Tileset).
 
-|Name|Version|Header|Implementation|
-|:--:|:-----:|:----:|:------------:|
-|Tile|0.6|[tile.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tile.h)|[tile.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/map/tile.cpp)|
+|Name|Version|Header          |Implementation      |
+|:--:|:-----:|:--------------:|:------------------:|
+|Tile|0.6    |[tile.h][tile.h]|[tile.cpp][tile.cpp]|
 
 **Types of Tiles**   
 Tiles are defined with a tile_type enum ([See Reference](Reference)), which defines the behaviour of the tile in-game, the different types are:
@@ -16,7 +16,7 @@ Tiles are defined with a tile_type enum ([See Reference](Reference)), which defi
 * _special:_ defines a special tile which will be handled in a special way, not behaviour is defined
 * _null_tile:_ (default value)tile with no behaviour assigned,usually this type is assigned in case of error when creating or loading tiles (for a correct use of tiles with no behaviour assigned, special type should be used)
 
-![Tiles example](https://cloud.githubusercontent.com/assets/5960567/6321296/497e66c4-baf8-11e4-9ed8-469c09457da6.png)    
+![Tiles example][image1]    
 _Example of 3 tiles (road,ground and blocked)_ | under CCLicense by [George_](http://opengameart.org/content/old-tiles)
 
 
@@ -53,3 +53,8 @@ _Example of 3 tiles (road,ground and blocked)_ | under CCLicense by [George_](ht
 
 ###Operators
 * `tile& operator=(const tile &other)` assignment operator, will copy the bitmap of other into a new one (avoiding multiple tiles pointing to same bitmap), also, will destroy any bitmap before copying the new one
+
+
+[tile.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tile.h
+[tile.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/map/tile.cpp
+[image1]:https://cloud.githubusercontent.com/assets/5960567/6321296/497e66c4-baf8-11e4-9ed8-469c09457da6.png
