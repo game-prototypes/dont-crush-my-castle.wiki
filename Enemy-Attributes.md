@@ -3,9 +3,9 @@ _This Documentation is from a code still under heavy development, you may find e
 ###Overview
 All [enemies](Enemy) base attributes are defined on a struct as well as the animations needed to draw the enemy
 
-|Name|Version|Header|Implementation|
-|:--:|:-----:|:----:|:------------:|
-|Enemy Attributes|0.6|[enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy.h)|[enemy.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemy.cpp)|  
+|Name            |Version|Header            |Implementation        |
+|:--------------:|:-----:|:----------------:|:--------------------:|
+|Enemy Attributes|0.7    |[enemy.h][enemy.h]|[enemy.cpp][enemy.cpp]|
 
 **Levels Ratio**
 * `const double level_ratio=0.3` shows the ratio each level will increase base values (default is 0.3, 30%)
@@ -63,3 +63,7 @@ Like variables, all methods are public:
 * `void destroy()` destroy animations bitmaps and clear all the data
 
 * `bool check() const` check all the attributes are correct, returning false if any problem or incorrect attribute
+
+
+[enemy.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy.h
+[enemy.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemy.cpp
