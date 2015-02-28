@@ -1,6 +1,6 @@
 _This Documentation is from a code still under heavy development, you may find errors,sudden changes or the answer to life,universe and everything_
 ###Overview
-Don't Crush my Castle is a tiled-based tower defense game, so all the maps in the game are made from squared [cells](Tile) where all objects, enemies and buildings are placed.
+Don't Crush my Castle is a tiled-based tower defense game, so all the maps in the game are made from squared [cells](Tile) where all objects, enemies and buildings are placed, the map class stores the information of each tile, whether is occupied or not and the position of the different spawners, also will generate the enemies path.
 
 For the creation of new maps, the application [Tiled](https://github.com/bjorn/tiled) will be used, this means that Don't Crush My Castle will work with tmx maps. Also, it is expected to add random map creation to Don't Crush my Castle as well as quick an easy maps and textures import.
 
