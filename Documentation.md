@@ -29,6 +29,7 @@ To check the repositories or get more info go to the wiki [Home](Home)
   * [Player](Player)
 * **[Other Documentation](Other Documentation)**
   * [AL Utils](Al Utils)
+  * [Game Object](Game Object)
   * [Al Animation](Al Animation)
   * [Input Handler](Input Handler)
   * [Test](Test)
