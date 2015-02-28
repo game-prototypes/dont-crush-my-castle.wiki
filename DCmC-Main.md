@@ -3,10 +3,9 @@ _This Documentation is from a code still under heavy development, you may find e
 ###Overview
 Don't Crush my Castle main code implements the basic gameplay as a tower-defense game. Currently is more a test than final game, but it is intended to be playable
 
-|![Example of DCmC gameplay](https://cloud.githubusercontent.com/assets/5960567/6321292/4957a8f4-baf8-11e4-91a2-799f0982091d.jpg)|
-|:----------------------:|
-|Example of DCmC gameplay|
-
+|![Example of DCmC gameplay][image1]|
+|:---------------------------------:|
+|Example of DCmC gameplay           |
 
 
 |Name|Version|Implementation      |
@@ -43,3 +42,4 @@ Also game_objects,game_map and another testing objects are defined in the main m
 _To see how to compile it, [Click Here](Getting Started)_
 
 [DCmC.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/main/DCmC.cpp
+[Image1]:https://cloud.githubusercontent.com/assets/5960567/6321292/4957a8f4-baf8-11e4-91a2-799f0982091d.jpg
