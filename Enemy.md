@@ -3,16 +3,18 @@
 _This Documentation is from a code still under heavy development, you may find errors,sudden changes or the answer to life,universe and everything_
 
 ###Overview
-Enemies are the bad guys that will try to break into your castle and destroy it (like in any Tower Defense), enemy class defines **one instance** of an enemy.
+Enemies are the bad guys that will try to break into your castle and destroy it (like in any Tower Defense), enemy class defines **one instance** of an enemy and is derived from [game object](Game Object). Each enemy will be a game object that will move through the [map](Map) following the path map generated, each killed enemy will reward the player with some coins, while each enemy that gets to the destiny will takes one (or more) player life .
 
-|Name|Version|Header|Implementation|
-|:--:|:-----:|:----:|:------------:|
-|Enemy|0.6|[enemy.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy.h)|[enemy.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemy.cpp)|  
+The control of enemies comes from that class [game master](Game Master), being the enemy instance only a holder of information and animations thats moves from one point to the other (kind of zombies)
 
-_Before reading more about enemies, remember to check the page about [enemy attributes](Enemy Attributes) as well as the [reference](Reference)_
+|Name |Version|Header            |Implementation        |
+|:---:|:-----:|:----------------:|:--------------------:|
+|Enemy|0.7    |[enemy.h][enemy.h]|[enemy.cpp][enemy.cpp]|
 
-![Enemy_idle.jpg](https://cloud.githubusercontent.com/assets/5960567/6321294/495f702a-baf8-11e4-9f36-866679e54ea6.png)   
-_Example of enemy_ | "Medieval fantasy character sprites" art by [Johannes Sjölund] (http://opengameart.org/content/character-animations-clothes-armor-weapons-skeleton-enemy-combat-dummy) under CCLicense
+_Before reading more about enemies, remember to check the page about [enemy attributes](Enemy Attributes),[game object](Game Object) as well as the [reference](Reference)_
+
+![Enemy_idle.jpg][image1]    
+_Example of enemy_ |"Medieval fantasy character sprites" art by [Johannes Sjölund] (http://opengameart.org/content/character-animations-clothes-armor-weapons-skeleton-enemy-combat-dummy) under CCLicense
 
 
 ###Variables
@@ -22,13 +24,10 @@ _Example of enemy_ | "Medieval fantasy character sprites" art by [Johannes Sjöl
 * `unsigned int life` defines the current life of the enemy, if drops to 0, enemy dies :cry:
 
 * `unsigned int level` defines the level of the enemy (which may change enemy base attributes)
+
 * `double speed` current speed of the enemy (in pixels per frame)
 
-* `pair<double,double> position` current position of the enemy to be drawn _currently is the top-left pixel of the enemy, but it may change to be the center of the bitmap_
-
 * `pair<double,double> destiny` position that the enemy will move (in a straight line) if equals to position, enemy don't move and goes to idle state
-
-* `bool active` if active, enemy will react to update method and will be drawn into the scenery
 
 * `enemy_animation current_animation` defines the current animation to be drawn (and the enemy status on the last frame)
 
@@ -41,7 +40,7 @@ All constructors will set the active value to false, so spawn method should be c
 * ` enemy(const enemy_attributes &attributes,unsigned int level,double posx,double posy,const ALLEGRO_TIMER *timer)` sets all values to the base attributes, set given level (currently unused) and spawn the enemy to given position, also formats enemy speed according to given Allegro timer
 
 ###Destructor
-* `~enemy()` clear enemy infor without destroying animations 
+* `~enemy()` clear enemy information without destroying animations 
 
 ###Methods
 **Public**
@@ -60,15 +59,11 @@ All constructors will set the active value to false, so spawn method should be c
 
 * `unsigned int get_reward() const` returns enemy reward
 
-* `pair<double,double> get_position() const` return current position given in a pair of coordinates x,y
-
 * `pair<double,double> get_destiny() const` return destiny of the enemy (if equals to position, the enemy is on idle stage)
 
 * `bool alive() const` returns true if the enemy still alive(life>0)
 
 * `bool spawned() const` returns true if enemy is active (after calling spawn or full constructor)
-
-* `bool is_active() const` returns true if enemy is active (same as spawned)
 
 * `bool idle() const` true if enemy is on idle state (position equals destiny)
 
@@ -84,7 +79,7 @@ All constructors will set the active value to false, so spawn method should be c
 
 * `void kill()` sets life automatically to 0 and starts the dead animation
 
-* `void deactivate()` deactivates the enemy, so no longer will be drawn or updated (recommended to call this after the enemy was killed)
+* `unsigned int destiny_reached()` destroys the enemy and returns lives taken (this will be called bt [Game Master](Game Master) when the enemy achieves the final destiny
 
 * `void update()` updates the movement one frame, also updates the animation between idle,movement and dead. It is important to call this function each timer event (being timer the same timer given at attributes constructor) before calling draw
 
@@ -105,3 +100,8 @@ All constructors will set the active value to false, so spawn method should be c
 * `void set_level(unsigned int level)` sets enemy level
 
 * `void set_movement_animation()` change movement animation according to destiny
+
+
+[enemy.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy.h
+[enemy.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemy.cpp
+[image1]:https://cloud.githubusercontent.com/assets/5960567/6321294/495f702a-baf8-11e4-9f36-866679e54ea6.png
