@@ -4,14 +4,15 @@ Don't Crush my Castle is a tiled-based tower defense game, so all the maps in th
 
 For the creation of new maps, the application [Tiled](https://github.com/bjorn/tiled) will be used, this means that Don't Crush My Castle will work with tmx maps. Also, it is expected to add random map creation to Don't Crush my Castle as well as quick an easy maps and textures import.
 
-|Name|Version|Header|Implementation|
-|:--:|:-----:|:----:|:------------:|
-|Map|0.6|[tilemap.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tilemap.h)|[tilemap.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/map/tilemap.cpp)|
+|Name|Version|Header                |Implementation            |
+|:--:|:-----:|:--------------------:|:------------------------:|
+|Map |0.7    |[tilemap.h][tilemap.h]|[tilemap.cpp][tilemap.cpp]|
 
 _Before reading more about maps, remember to check the pages about [tiles](Tile) and [tilesets](Tileset) as well as the [reference](Reference)_
 
-![alpha_map.jpg](https://cloud.githubusercontent.com/assets/5960567/6321360/e2df2d06-bafa-11e4-8852-615a79e5bb51.jpg)    
-_Example of map (alpha 0.6)_
+|![alpha_map.jpg][image1]    |
+|:--------------------------:|
+|_Example of map (alpha 0.6)_|
 
 
 ###Variables
@@ -114,3 +115,8 @@ _Any playable map should have at least one spawner and one destination_
 * `vector< vector<int> > generate_path_map() const` generates a new path_map from given background,foregound and destinations
 
 * ~~`void load_background(const Tmx::Layer *lay,int width,int height)`~~ loads from tmx file (currently unused)
+
+
+[tilemap.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tilemap.h
+[tilemap.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/map/tilemap.cpp
+[image1]:https://cloud.githubusercontent.com/assets/5960567/6321360/e2df2d06-bafa-11e4-8852-615a79e5bb51.jpg
