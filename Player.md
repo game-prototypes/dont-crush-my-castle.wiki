@@ -11,9 +11,6 @@ Also a callback function (lose_funcion) should be given, so it will be called wh
 |Player|0.7    |[player.h][player.h]|[player.cpp][player.cpp]|
 
 
-[player.cpp]: https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/controller/player.cpp
-[player.h]: https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/controller/player.h
-
 ###Variables
 **Private**
 * `player_controller controller` [controller](Player Controller) that will be created and used by the player
@@ -76,3 +73,6 @@ _These two functions have the same structure as [input handler](Input Handler) c
 * `void remove_tower(double x,double y)` will remove tower in position (x,y) (if there is a tower) if the tower exists, half of its costs will be retrieved as coins to the player
 
 * `game_over()` will deactivate the player and will call the function `lose_function`
+
+[player.cpp]: https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/controller/player.cpp
+[player.h]: https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/controller/player.h
