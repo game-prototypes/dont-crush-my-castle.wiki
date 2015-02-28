@@ -4,12 +4,13 @@ _This Documentation is from a code still under heavy development, you may find e
 Tileset stores and defines a set of [tiles](Tile) with the same size to be used when drawing a [map](Map) and checking tiles properties ([tile_type](Reference)), each map should have a pointer to a single tileset (different maps can point to the same tileset as long as the tiles ids are correct), with the [tile_id](Reference) is possible to access to that tile information through the Tileset.
 Each tile id in the tileset won't change until that tile is erased from the tileset, but "free" ids will be reused, trying to avoid "holes" in the tileset when tiles are removed.
 
-|Name|Version|Header|Implementation|
-|:--:|:-----:|:----:|:------------:|
-|Tileset|0.6|[tileset.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tileset.h)|[tileset.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/map/tileset.cpp)|
+|Name   |Version|Header                |Implementation            |
+|:-----:|:-----:|:--------------------:|:------------------------:|
+|Tileset|0.7    |[tileset.h][tileset.h]|[tileset.cpp][tileset.cpp]|
 
-![Tileset](https://cloud.githubusercontent.com/assets/5960567/6321295/4977ac8a-baf8-11e4-8f6c-a3a6881f3a08.png)    
-_Example of tileset_ | under CCLicense by [George_](http://opengameart.org/content/old-tiles)
+|![Tileset][image1]                                                                          |
+|:------------------------------------------------------------------------------------------:|    
+|_Example of tileset_, under CCLicense by [George_](http://opengameart.org/content/old-tiles)|
 
 ###Definitions
 Some definitions are given to use in the class (see all definitions and global variables in [Reference page](Reference))
@@ -83,3 +84,7 @@ Some definitions are given to use in the class (see all definitions and global v
  
 **Private**
 * `tile_id get_next_free_id() const` returns the next free id in the map (after the current lower_free)
+
+[tileset.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tileset.h
+[tileset.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/map/tileset.cpp
+[image1]:https://cloud.githubusercontent.com/assets/5960567/6321295/4977ac8a-baf8-11e4-8f6c-a3a6881f3a08.png
