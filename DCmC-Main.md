@@ -5,7 +5,7 @@ Don't Crush my Castle main code implements the basic gameplay as a tower-defense
 
 |![Example of DCmC gameplay][image1]|
 |:---------------------------------:|
-|Example of DCmC gameplay           |
+|_Example of DCmC gameplay_           |
 
 
 |Name|Version|Implementation      |
