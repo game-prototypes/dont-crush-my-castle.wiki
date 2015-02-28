@@ -1,7 +1,7 @@
 _This Documentation is from a code still under heavy development, you may find errors,sudden changes or the answer to life,universe and everything_
 
 ###Overview
-Game object is a base class that defines a generic game object in the game (i.e. [enemies][Enemy] or [towers][Tower]), all game objects are stored in a [Game Objects](Game Objects) class.
+Game object is a base class that defines a generic game object in the game (i.e. [enemies](Enemy) or [towers](Tower)), all game objects are stored in a [Game Objects](Game Objects) class.
 A game object only defines a position and a boolean (active or not) and some public methods common to all game objects, by default, all game objects are inactive, and is the children class task to set the active value to true.
 
 |Name       |Version|Header                        |Implementation                    |
