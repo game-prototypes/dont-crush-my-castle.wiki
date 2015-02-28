@@ -7,3 +7,4 @@ In controllers section you may find:
   * [Spawners](Game Spawner)
 * [Game Objects](Game Objects)
 * [Player Controller](Player Controller)
+* [Player](Player)
