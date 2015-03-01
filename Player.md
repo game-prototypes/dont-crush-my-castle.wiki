@@ -61,7 +61,7 @@ Also a callback function (lose_funcion) should be given, so it will be called wh
 
 * `void click_action(int button,unsigned int x,unsigned int y)` will perform the action to a mouse click in position [x,y] (by default it will be build if left click and remove tower if right click) if possible
 
-* `void key_action(int keycode)` will perform the action to given key pressed
+* `void key_action(int keycode)` will perform the action to given key pressed    
 _These two functions have the same structure as [input handler](Input Handler) callbacks, so it is possible to use directly as callbacks for input handlers, but it is not recommendable as any possible action outside of in-game actions will not be performed_
 
 * `bool check() conts` will check that everything is working and return false if not (will also check that callback function `lose_function` is callable)
