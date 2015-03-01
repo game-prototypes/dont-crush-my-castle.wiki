@@ -5,10 +5,9 @@ A Game Spawner defines the enemy waves independently of number or position of sp
 
 The enemies by default will appear randomly between the different spawning position in a map
 
-|Name|Version|Header|Implementation|
-|:--:|:-----:|:----:|:------------:|
-|Game Spawners|0.6|[game_master.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/controller/game_master.h)|[game_master.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/controller/game_master.cpp)|
-
+|Name         |Version|Header                        |Implementation                    |
+|:-----------:|:-----:|:----------------------------:|:--------------------------------:|
+|Game Spawners|0.7    |[game_master.h][game_master.h]|[game_master.cpp][game_master.cpp]|
 ###Definitions
 
 * `typedef std::stack<std::pair<unsigned int,string> > spawn_wave` defines a wave of enemies, being each element of stack the name of an enemy and the number of them, enemies will appear in the order of the stack elements
@@ -44,3 +43,6 @@ The enemies by default will appear randomly between the different spawning posit
 * `const spawn_wave& get_wave(unsigned int wave_number) const` return wave in wave_number position (returns empty wave if wave_number>=waves size
 
 * `bool check() const` check that class is working properly, returns true if everything is fine
+
+[game_master.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/controller/game_master.h
+[game_master.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/controller/game_master.cpp
