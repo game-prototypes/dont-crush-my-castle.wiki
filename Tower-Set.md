@@ -3,9 +3,9 @@ _This Documentation is from a code still under heavy development, you may find e
 ###Overview
 Stores a set of [tower attributes](Tower Attributes) that may be used to instantiate [towers](Tower)
 
-|Name|Version|Header|Implementation|
-|:--:|:-----:|:----:|:------------:|
-|Tower Set|0.6|[tower_set.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower_set.h)|[tower_set.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower_set.cpp)|
+|Name     |Version|Header                    |Implementation                |
+|:-------:|:-----:|:------------------------:|:----------------------------:|
+|Tower Set|0.7    |[tower_set.h][tower_set.h]|[tower_set.cpp][tower_set.cpp]|
 
 _Before reading this, make sure you have read the pages about [Tower Attack Attributes](Tower Attack Attributes),[Tower Attack](Tower Attack),[Tower Attributes](Tower Attributes) and [Towers](Tower)_
 
@@ -51,6 +51,11 @@ _Before reading this, make sure you have read the pages about [Tower Attack Attr
 
 * `set<string> get_tower_names() const` return a set with all the towers names
 
+* `unsigned int get_tower_cost(const string &name) const` returns the cost of the tower with given name
+
 * `tower spawn_tower(const string &name,double posx,double posy)` returns a new spawned tower
 
 * `bool check() const` checks if class is working properly, returns false if not
+
+[tower_set.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower_set.h
+[tower_set.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower_set.cpp
