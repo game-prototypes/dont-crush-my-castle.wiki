@@ -3,9 +3,9 @@ _This Documentation is from a code still under heavy development, you may find e
 ###Overview
 Tower attack attributes define the characteristics of a tower-attack (type,damage etc...) in a struct, each type of tower should have a different atk_attributes class.
 
-|Name|Version|Header|Implementation|
-|:--:|:-----:|:----:|:------------:|
-|Tower Atk|0.6|[tower_atk.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower_atk.h)|[tower_atk.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower_atk.cpp)| 
+|Name     |Version|Header                    |Implementation                |
+|:-------:|:-----:|:------------------------:|:----------------------------:|
+|Tower Atk|0.7    |[tower_atk.h][tower_atk.h]|[tower_atk.cpp][tower_atk.cpp]|
 
 **Attack types**
 There are different types of attack, defined on an enumeration ([see referece](Reference))
@@ -48,3 +48,7 @@ All methods of attack_attributes are **public**
 * `void destroy()` destroy all data, including bitmaps and animation
 
 * `bool check() const` checks if all data is correct, returns false if not
+
+
+[tower_atk.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower_atk.h
+[tower_atk.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower_atk.cpp
