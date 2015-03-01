@@ -1,11 +1,11 @@
 _This Documentation is from a code still under heavy development, you may find errors,sudden changes or the answer to life,universe and everything_
 
 ###Overview
-Tower attributes defines the attributes of a type of tower in a struct, it will have also a  [atk_attributes](Tower Attack Attributes) associated
+Tower attributes defines the attributes of a kind of tower in a struct, it will have also a [atk_attributes](Tower Attack Attributes) associated, any [tower](Tower) instance is generated from it's tower attributes
 
-|Name|Version|Header|Implementation|
-|:--:|:-----:|:----:|:------------:|
-|Tower Attributes|0.6|[tower.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower.h)|[tower.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower.cpp)|
+|Name            |Version|Header            |Implementation        |
+|:--------------:|:-----:|:----------------:|:--------------------:|
+|Tower Attributes|0.7    |[tower.h][tower.h]|[tower.cpp][tower.cpp]|
 
 ###Variables
 All variables of tower_attributes are **public**
@@ -36,3 +36,6 @@ All methods in the struct are **public**
 * `bool check() const` returns true if everything is fine
 
 * `void destroy()` fully destroy attributes (bitmaps,animations and atk_attributes) does nothing to timers
+
+[tower.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower.h
+[tower.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower.cpp
