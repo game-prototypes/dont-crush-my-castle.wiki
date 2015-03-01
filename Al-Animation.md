@@ -6,11 +6,10 @@ Al Animation stores and handles simple animation by switching between bitmaps wh
 
 Each animated object in the scene will have an instance of al_anim (or more than one), which bitmaps pointers will be the same in case of the same kind objects, because of this, pointed bitmaps will be reused (the same way [tiles](Tile) use the same bitmaps defined in tiles) so these bitmaps will not be destroyed when the instance does.
 
-|Name|Version|Header|Implementation|
-|:--:|:-----:|:----:|:------------:|
-|Al Anim|0.6|[al_anim.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/utilities/al_anim.h)|[al_anim.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/utilities/al_anim.cpp)|
-
-_Some upper-class is expected in the future to handle all animations (create and destroy bitmaps), in the same way [tileset](Tileset) handle the bitmaps for [tilemaps](Tilemap)_    
+|Name   |Version|Header                |Implementation            |
+|:-----:|:-----:|:--------------------:|:------------------------:|
+|Al Anim|0.7    |[al_anim.h][al_anim.h]|[al_anim.cpp][al_anim.cpp]|
+  
 
 ###Variables
 **Private**
@@ -85,3 +84,7 @@ Even if the animation is ready to work, all constructors set active boolean to f
 * `void load_from_bitmap(const ALLEGRO_BITMAP *bitmap,unsigned int width,unsigned int height)` slices given bitmap in small bitmaps as frames
 
 **Note that all animation timing depends on the timer used, and internal values will change to fit into the timer so it is important to use values of fps according to animation duration**
+
+
+[al_anim.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/utilities/al_anim.h
+[al_anim.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/utilities/al_anim.cpp
