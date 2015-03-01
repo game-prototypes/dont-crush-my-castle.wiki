@@ -1,6 +1,6 @@
 > Or How I Learned to Stop Worrying and Love the Bug
 
-_This class is no longer used in DCmC, and will probably be removed or updated shortly_
+_These functions are no longer used in DCmC, and will probably be removed or updated shortly_
 
 ###Overview
 Simple namespace debug_log handle easy error debugging 
