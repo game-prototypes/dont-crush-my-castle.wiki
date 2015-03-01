@@ -3,11 +3,11 @@ _This Documentation is from a code still under heavy development, you may find e
 ###Overview
 Game Master controls all the automatic events of DCmC gameplay (updates towers and enemies, draw and spawn), game master also updates  [game objects class](Game Objects) adding or removing elements (attacks and enemies).
 
-Like [Game Objects](Game Objects) and [Player Controller](Player Controller) only one instance of Game Master should be running in a level of tower defense
+Like [Game Objects](Game Objects) and [Player Controller](Player Controller) only one instance of Game Master should be running in the same level
 
-|Name|Version|Header|Implementation|
-|:--:|:-----:|:----:|:------------:|
-|Game Master|0.6|[game_master.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/controller/game_master.h)|[game_master.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/controller/game_master.cpp)|
+|Name       |Version|Header                        |Implementation                    |
+|:---------:|:-----:|:----------------------------:|:--------------------------------:|
+|Game Master|0.7    |[game_master.h][game_master.h]|[game_master.cpp][game_master.cpp]|
 
 ###Definitions
 * `const unsigned int check_towers_atk_delay=1` defines the number of frames between checks of the tower attacks (it's a costly operation that may be better to do only in certain frames)
@@ -36,12 +36,14 @@ Like [Game Objects](Game Objects) and [Player Controller](Player Controller) onl
 
 * `unsigned int spawn_delay_counter` counter to next enemy spawn (in frames)
 
+* `function<void()> win_function` callback function which will be called when player wins (no left enemies)
+
 * `bool active` true if game_master is active (if false, it will not update or spawn)
 
 ###Constructors
 * `game_master()` default constructor
 
-* `game_master(enemy_set &enemies,game_objects &objects,const tilemap &game_map,const game_spawner &spawner,const ALLEGRO_TIMER *timer)` full constructor
+* `game_master(enemy_set &enemies,game_objects &objects,const tilemap &game_map,const game_spawner &spawner,const ALLEGRO_TIMER *timer,function<void()> win_function)` full constructor
 
 ###Destructor
 * `~game_master()` clears all infor, but doesn't affect to enemies or game objects
@@ -72,3 +74,6 @@ Like [Game Objects](Game Objects) and [Player Controller](Player Controller) onl
 
 * `void set_delays(const ALLEGRO_TIMER *timer)` updates all delays (from seconds to frames) according to given timer
 * `void game_over()` this method will be called when there are no more enemies alive or to spawn
+
+[game_master.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/controller/game_master.h
+[game_master.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/controller/game_master.cpp
