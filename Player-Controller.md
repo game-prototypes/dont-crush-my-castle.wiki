@@ -3,9 +3,9 @@ _This Documentation is from a code still under heavy development, you may find e
 ###Overview
 Player Controller implements all user actions (building and removing towers mainly) this actions should be triggered by [Input Handler](Input Handler)
 
-|Name|Version|Header|Implementation|
-|:--:|:-----:|:----:|:------------:|
-|Player Controller|0.6|[player_controller.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/controller/player_controller.h)|[player_controller.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/controller/player_controller.cpp)|
+|Name             |Version|Header                                    |Implementation                          |
+|:---------------:|:-----:|:----------------------------------------:|:--------------------------------------:|
+|Player Controller|0.7    |[player_controller.h][player_controller.h]|[player_controller.cpp][player_controller.cpp]|
 
 ###Variables
 **Private**
@@ -17,7 +17,7 @@ Player Controller implements all user actions (building and removing towers main
 
 * `tilemap *game_map` pointer to [map](Map)
 
-###COntructors
+###Contructors
 * `player_controller()` default constructor
 
 * `player_controller(tower_set &towers,game_objects &objects,tilemap &game_map)` full constructor
@@ -38,6 +38,8 @@ Player Controller implements all user actions (building and removing towers main
 
 * `void remove_tower(double x,double y)` removes tower in given position (if any)
 
+* `bool is_tower(double x,double y) const` return true if there is a tower in given position
+
 * `tower* get_tower(double x,double y)` returns a pointer to the tower in given position (null if there is no tower)
 
 * `const tower *get_tower(double x,double y) const` returns a const pointer to tower in given position
@@ -53,3 +55,7 @@ Player Controller implements all user actions (building and removing towers main
 * `pair<unsigned int,unsigned int> translate_position(double x,double y) const` converts position in pixels to tiles (in the current map)
 
 * `pair<double,double> translate_position(unsigned int x,unsigned int y) const` converts position in tiles to pixels (in the current map), returned position will be the center of the tile
+
+
+[player_controller.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/controller/player_controller.h
+[player_controller.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/controller/player_controller.cpp
