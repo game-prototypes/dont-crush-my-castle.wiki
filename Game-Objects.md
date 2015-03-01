@@ -1,11 +1,12 @@
 _This Documentation is from a code still under heavy development, you may find errors,sudden changes or the answer to life,universe and everything_
 
 ###Overview
-Game Objects controls the creation,updating and destroying of gaming elements like enemies, towers or attacks, it is usually controlled by [game master](Game Master) and [player controller](Player Controller), all attacks and enemies will be automatically erased when necessary, while towers will only be spawned and destroyed when said
+Game Objects controls the creation,updating and destroying of [game elements](Game Object) like enemies, towers or attacks, it is usually controlled by [game master](Game Master) and [player controller](Player Controller), all attacks and enemies will be automatically erased when necessary, while towers will only be spawned and destroyed when said
 
-|Name|Version|Header|Implementation|
-|:--:|:-----:|:----:|:------------:|
-|Game Objects|0.6|[game_objects.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/controller/game_objects.h)|[game_objects.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/controller/game_objects.cpp)|
+|Name        |Version|Header                          |Implementation                      |
+|:----------:|:-----:|:------------------------------:|:----------------------------------:|
+|Game Objects|0.7    |[game_objects.h][game_objects.h]|[game_objects.cpp][game_objects.cpp]|
+
 
 ###Definitions
 * `typedef unsigned int tower_id` defines an id for a tower (always >=1, 0 reserved for null tile)
@@ -16,6 +17,8 @@ Game Objects controls the creation,updating and destroying of gaming elements li
 * `map<tower_id,tower> spawned_towers` spawned [towers](Tower) in the game
 
 * `list<pair<list<enemy>::iterator,tower_atk> > spawned_attacks` all [spawned attacks](Tower Attack), associated to targeted enemy
+
+* `unsigned int reward` reward for killing enemies (it will accumulate all the rewards until get_reward is called)
 
 * `tower_id current_id` current tower_id to be assigned 
 
@@ -48,6 +51,8 @@ Game Objects controls the creation,updating and destroying of gaming elements li
 
 * `unsigned int killed_enemies() const` returns the number of killed enemies
 
+* `unsigned int get_reward()` return the rewards value and sets reward to 0
+
 * `list<enemy>::iterator get_first_enemy()` returns an iterator to the first enemy in the list
 
 * `list<enemy>::const_iterator get_first_enemy() const` returns a const_iterator  to the first enemy in the list
@@ -66,13 +71,13 @@ Game Objects controls the creation,updating and destroying of gaming elements li
 
 * `void update_attacks()` updates all attacks
 
-* `void draw_towers() const` draws all towers
-
-* `void draw_enemies() const` draws all enemies
-
-* `void draw_attacks() const` draws all attacks
+* `void draw() const` will draw all the game objects, ordered by vertical position (from top to bottom)
 
 * `bool check()` checks the class is working properly, returns false if not
 
 **Private**
 * `void invalidate_attacks(vector<list<enemy>::iterator> to_invalidate)` invalidates all the attacks that have given enemies as targets (the attack animation will continue normally, but will not deal any damage) 
+
+
+[game_objects.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/controller/game_objects.h
+[game_objects.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/controller/game_objects.cpp
