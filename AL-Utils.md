@@ -2,9 +2,9 @@
 
 Al Utils are some generic utilities based on ALLEGRO 5.0 for drawing and manipulating bitmaps
 
-|Name|Version|Header|Implementation|
-|:--:|:-----:|:----:|:------------:|
-|Al Utils|0.6|[al_utils.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/utilities/al_utils.h)|[al_utils.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/utilities/al_utils.cpp)|
+|Name    |Version|Header                  |Implementation              |
+|:------:|:-----:|:----------------------:|:--------------------------:|
+|Al Utils|0.7    |[al_utils.h][al_utils.h]|[al_utils.cpp][al_utils.cpp]|
 
 ###Al Utils Functions:
 * `unsigned int get_bitmap_width(const ALLEGRO_BITMAP *bmp)` returns bitmap width (using cont_cast over al_get_bitmap_width)
@@ -13,11 +13,11 @@ Al Utils are some generic utilities based on ALLEGRO 5.0 for drawing and manipul
 
 * `ALLEGRO_BITMAP *al_load_bitmap(const string &path)` al_load_bitmap overloaded to read a string
 
-* `void draw_bitmap(const ALLEGRO_BITMAP *bmp,unsigned int x,unsigned int y)` draw given bitmap in position [x,y]
+* `void draw_bitmap(const ALLEGRO_BITMAP *bmp,double x,double y)` draw given bitmap in position [x,y]
 
 * `void draw_scaled(const ALLEGRO_BITMAP *bmp,unsigned int x,unsigned int y,unsigned int width,unsigned int height)`  draw given bitmap in position [x,y] changing size to width x height    
 
-_Note that some of theprevious functions use const_cast to allow using const ALLEGRO_BITMAP over draw and get size functions (which should not change original bitmap)_
+_Note that some of the previous functions use const_cast to allow using const ALLEGRO_BITMAP when drawing and get size functions (which should not change original bitmap)_
 
 * `void resize_bitmap(ALLEGRO_BITMAP *&bitmap,unsigned int x,unsigned int y)` Resize given bitmap (bmp) to given sizes x and y (original bitmap will be destroyed and bmp will point to resized bitmap)
 
@@ -36,3 +36,7 @@ _Note that some of theprevious functions use const_cast to allow using const ALL
 * `unsigned int get_frames(double seconds,const ALLEGRO_TIMER *timer)` returns number of frames (of given timer) that fills given seconds
 
 * `void draw_centered(const ALLEGRO_BITMAP *bitmap,double x,double y)` draw given bitmap centered in position (x,y)
+
+
+[al_utils.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/utilities/al_utils.h
+[al_utils.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/utilities/al_utils.cpp
