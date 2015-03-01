@@ -1,7 +1,8 @@
+>Ka-Boom
 _This Documentation is from a code still under heavy development, you may find errors,sudden changes or the answer to life,universe and everything_
 
 ###Overview
-Defines an instance of an attack, all the attack information is stored in a [atk_attributes](Tower Attack Attributes), a tower_atk will be active by default, moving to given destiny, after colliding, it will show the animation of collision (not looped), when the animation finish, the attack will automatically set itself to unactive, after that it could be destroyed or reused
+Defines an instance of an attack, all the attack information is stored in a [atk_attributes](Tower Attack Attributes), a tower_atk will be active by default, moving to given destiny, after colliding, it will show the animation of collision (not looped), when the animation finish, the attack will automatically set itself to inactive, after that it could be destroyed or reused. A tower attack is a child class of [game object](Game Object), so will have a position and an active value.
 
 |Name|Version|Header|Implementation|
 |:--:|:-----:|:----:|:------------:|
