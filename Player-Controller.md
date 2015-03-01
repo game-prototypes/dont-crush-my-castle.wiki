@@ -1,7 +1,8 @@
 _This Documentation is from a code still under heavy development, you may find errors,sudden changes or the answer to life,universe and everything_
 
 ###Overview
-Player Controller implements all user actions (building and removing towers mainly) this actions should be triggered by [Input Handler](Input Handler)
+Player Controller implements all user actions (building and removing towers mainly) and the effects with other elements ([game objects](Game Objects) and [map](Map)),the player controller actions should be called from the [Player](Player) class
+
 
 |Name             |Version|Header                                    |Implementation                          |
 |:---------------:|:-----:|:----------------------------------------:|:--------------------------------------:|
