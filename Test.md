@@ -12,7 +12,7 @@ To learn how to use these tests, please [Click Here](Getting Started)
    
 |Test|Modules tested|Version|
 |:----:|:--------------:|-------:|
-|[Test Utils](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_utils.cpp)|[Al Utils](Al Utils) [Input Handler](Input Handler) [Game Object][Game Object]|0.7|
+|[Test Utils](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_utils.cpp)|[Al Utils](Al Utils) [Input Handler](Input Handler) [Game Object](Game Object)|0.7|
 |[Test Anim](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_anim.cpp)|[Al Anim](Al Animation)|0.7|
 |[Test Map](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_map.cpp)|[Map](Map)|0.7|
 |[Test Enemy](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_enemy.cpp)|[Enemy](Enemy)|0.7|
