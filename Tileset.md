@@ -6,7 +6,7 @@ Each tile id in the tileset won't change until that tile is erased from the tile
 
 |Name   |Version|Header                |Implementation            |
 |:-----:|:-----:|:--------------------:|:------------------------:|
-|Tileset|0.7    |[tileset.h][tileset.h]|[tileset.cpp][tileset.cpp]|
+|Tileset|0.7.4  |[tileset.h][tileset.h]|[tileset.cpp][tileset.cpp]|
 
 |![Tileset][image1]                                                                          |
 |:------------------------------------------------------------------------------------------:|    
