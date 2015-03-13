@@ -5,7 +5,7 @@ Maps in Don't Crush My Castle are [Tilemaps](Map), this means that all the map i
 
 |Name|Version|Header          |Implementation      |
 |:--:|:-----:|:--------------:|:------------------:|
-|Tile|0.7    |[tile.h][tile.h]|[tile.cpp][tile.cpp]|
+|Tile|0.7.4  |[tile.h][tile.h]|[tile.cpp][tile.cpp]|
 
 **Types of Tiles**   
 Tiles are defined with a tile_type enum ([See Reference](Reference)), which defines the behaviour of the tile in-game, the different types are:
@@ -47,7 +47,7 @@ _Example of 3 tiles (road,ground and blocked)_ | under CCLicense by [George_](ht
 
 * `draw_resized(float x,float y,unsigned int width) const` same as draw, but it will resize the bitmap to given size before drawing, the resize will only be used for the drawn bitmap, the original bitmap will not be changed. _note that this function have worse performance that draw_
 
-* `unsigned int get_size() const` returns the bitmap width (same as height)
+* `unsigned int size() const` returns the bitmap width (same as height)
 
 * `bool check() const` will check if the bitmap is correct (there is a not null bitmap and is a squared bitmap), return true if everything is fine    
 
