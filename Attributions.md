@@ -19,6 +19,13 @@ is under CCLicense by [terceranexus6](https://github.com/terceranexus6)
 * [cannonball.png](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/resources/spr/cannonball.png) is part of the tutorial [Physics Game Entirely using PHYSICS](https://www.scirra.com/tutorials/1157/physics-game-entirely-using-physics) under CCLicense by [Lordshiva1948](https://www.scirra.com/users/lordshiva1948)
 
 
+###Tools
+Following tools have been heavily used for DCmC developing, and some of them are provided with the DCmC repository as are needed to compile the project
+* [Allegro 5](http://alleg.sourceforge.net/git.html) open-source videogame libreary for C++, used for all graphics,sound and other modules of DCmC
+
+* [TinyXML2](https://github.com/leethomason/tinyxml2) Small xml parser, used to read the DCmC [XML](XML) files (files [tinyxml2.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/utilities/tinyxml2.h) and [tinyxml2.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/utilities/tinyxml2.cpp) in DCmC repository are part of TinyXML2 project
+
+
 All DCmC Project is under GNU GPL V3 License ([See Here](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/LICENSE)), while all related content ([wiki](Home) and [blog](http://demiurgosoft.github.io/dont-crush-my-castle/)) is under CC License
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
