@@ -39,9 +39,9 @@ All enemy variables are protected, so children classes can access to them freely
 
 * `pair<double,double> get_position() const` will return game objects position
 
-* `void virtual draw() const=0` draw the bitmap (this method should be implemented on the children class **Obligatory**
+* `void virtual draw() const=0` draw the bitmap (this method should be implemented on the children class **obligatory**
 
-* `void virtual update() const=0` updates the game objects (this method should be implemented on the children class **Obligatory**)
+* `void virtual update() const=0` updates the game objects (this method should be implemented on the children class **obligatory**)
 
 * `bool check() const` will check the class is working properly (usually it will be hided with a children check)
 
