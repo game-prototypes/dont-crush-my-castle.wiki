@@ -9,7 +9,7 @@ The control of enemies comes from that class [game master](Game Master), being t
 
 |Name |Version|Header            |Implementation        |
 |:---:|:-----:|:----------------:|:--------------------:|
-|Enemy|0.7    |[enemy.h][enemy.h]|[enemy.cpp][enemy.cpp]|
+|Enemy|0.7.5  |[enemy.h][enemy.h]|[enemy.cpp][enemy.cpp]|
 
 _Before reading more about enemies, remember to check the page about [enemy attributes](Enemy Attributes),[game object](Game Object) as well as the [reference](Reference)_
 
@@ -19,7 +19,9 @@ _Example of enemy_ |"Medieval fantasy character sprites" art by [Johannes Sjölu
 
 ###Variables
 **Private**
-* `enemy_attributes attributes` defines all the general information of the enemy (animations,name, max armor etc..), this information is shared between all enemies of the same kind (same name in same [enemy set](Enemy Set)), the information about the current enemy (spawned on the game) is stored in this enemy class), also, to avoid redundancy, all enemy animations are stored in attributes (even if they are changed in enemy class)
+* `const enemy_attributes *attributes` defines all the general information of the enemy (animations,name, max armor etc..), this information is shared between all enemies of the same kind (same name in same [enemy set](Enemy Set)), the information about the current enemy (spawned on the game) is stored in this enemy class)
+
+* `map<enemy_animation,al_anim> animation` stores the animations of the enemy
 
 * `unsigned int life` defines the current life of the enemy, if drops to 0, enemy dies :cry:
 
@@ -28,6 +30,8 @@ _Example of enemy_ |"Medieval fantasy character sprites" art by [Johannes Sjölu
 * `double speed` current speed of the enemy (in pixels per frame)
 
 * `pair<double,double> destiny` position that the enemy will move (in a straight line) if equals to position, enemy don't move and goes to idle state
+
+* `bool reward_given` true if the enemy reward has already been given (to avoid giving two times the reward when enemy is dead)
 
 * `enemy_animation current_animation` defines the current animation to be drawn (and the enemy status on the last frame)
 
@@ -44,7 +48,6 @@ All constructors will set the active value to false, so spawn method should be c
 
 ###Methods
 **Public**
-
 * `void spawn(double posx,double posy)` spawn the enemy in given position _this may be a private method in the future, as it should only be called with constructor_
 
 * `string get_name() const` returns the enemy name (found in attributes)
@@ -60,6 +63,8 @@ All constructors will set the active value to false, so spawn method should be c
 * `unsigned int get_reward() const` returns enemy reward
 
 * `pair<double,double> get_destiny() const` return destiny of the enemy (if equals to position, the enemy is on idle stage)
+
+* `bool is_reward_given()` true if the reward has already been gived
 
 * `bool alive() const` returns true if the enemy still alive(life>0)
 
@@ -101,6 +106,7 @@ All constructors will set the active value to false, so spawn method should be c
 
 * `void set_movement_animation()` change movement animation according to destiny
 
+* `unsigned int get_level_increment(unsigned int value) const` returns the increment of a certain value according to enemy level
 
 [enemy.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy.h
 [enemy.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemy.cpp
