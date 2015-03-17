@@ -7,7 +7,7 @@ Defines an instance of a player tower, with given [tower attributes](Tower Attri
 
 |Name |Version|Header            |Implementation        |
 |:---:|:-----:|:----------------:|:--------------------:|
-|Tower|0.7    |[tower.h][tower.h]|[tower.cpp][tower.cpp]|
+|Tower|0.7.5  |[tower.h][tower.h]|[tower.cpp][tower.cpp]|
 
 ![tower.jpg][image1]  
 _Example of tower_ | CCLicense by [nicubunu](http://opengameart.org/content/round-tower)
@@ -17,7 +17,7 @@ _Before reading this, make sure you have read the pages about [Game Object](Game
 
 ###Variables
 **Private**   
-* `tower_attributes attributes` [attributes](Tower Attributes) of instanced tower
+* `tower_attributes *attributes` [attributes](Tower Attributes) of instanced tower
 
 * `unsigned int atk_counter` time to next attack (in frames)
 
