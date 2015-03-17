@@ -32,6 +32,8 @@ To check the repositories or get more info go to the wiki [Home](Home)
   * [Game Object](Game Object)
   * [Al Animation](Al Animation)
   * [Input Handler](Input Handler)
+  * [XML](XML)
+  * [Text Handler](Text Handler)
   * [Test](Test)
   * [Debug Log](Debug Log)
 * **[Reference](Reference)**
