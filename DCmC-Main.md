@@ -10,7 +10,7 @@ Don't Crush my Castle main code implements the basic gameplay as a tower-defense
 
 |Name|Version|Implementation      |
 |:--:|:-----:|:------------------:|
-|DCmC|0.7    |[DCmC.cpp][DCmC.cpp]|
+|DCmC|0.7.5  |[DCmC.cpp][DCmC.cpp]|
 
 Some global variables are defined on main to basic configuration of in-game options:
 * `unsigned int fps_conf=60` defines frames per second
