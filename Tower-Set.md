@@ -5,7 +5,7 @@ Stores a set of [tower attributes](Tower Attributes) that may be used to instant
 
 |Name     |Version|Header                    |Implementation                |
 |:-------:|:-----:|:------------------------:|:----------------------------:|
-|Tower Set|0.7    |[tower_set.h][tower_set.h]|[tower_set.cpp][tower_set.cpp]|
+|Tower Set|0.7.5  |[tower_set.h][tower_set.h]|[tower_set.cpp][tower_set.cpp]|
 
 _Before reading this, make sure you have read the pages about [Tower Attack Attributes](Tower Attack Attributes),[Tower Attack](Tower Attack),[Tower Attributes](Tower Attributes) and [Towers](Tower)_
 
@@ -43,7 +43,7 @@ _Before reading this, make sure you have read the pages about [Tower Attack Attr
 
 * `string get_name() const` returns set name
 
-* `unsigned int get_size() const` returns set size
+* `unsigned int size() const` returns set size
 
 * `bool empty() const` returns true if map is empty
 
