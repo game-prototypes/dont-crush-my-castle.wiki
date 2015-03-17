@@ -1,3 +1,5 @@
+>Or how to copy without failing in your exams
+
 
 ###Multimedia Content
 The following Content is included in [DCmC repository](https://github.com/demiurgosoft/dont-crush-my-castle/tree/master/resources) and is needed to play the game, here you can check the different Licenses and authors of each piece of content that isn't part of DCmC project:
