@@ -7,18 +7,20 @@ Defines an instance of an attack, all the attack information is stored in a [atk
 
 |Name     |Version|Header                    |Implementation                |
 |:-------:|:-----:|:------------------------:|:----------------------------:|
-|Tower Atk|0.7    |[tower_atk.h][tower_atk.h]|[tower_atk.cpp][tower_atk.cpp]|
+|Tower Atk|0.7.5  |[tower_atk.h][tower_atk.h]|[tower_atk.cpp][tower_atk.cpp]|
 
 ![explosion.png][image1]     
 _Attack collision animation example_  CCLicense by [Cuzco](http://opengameart.org/content/explosion)
 
 ###Variables
 **Private**   
-* `atk_attributes attributes` attributes of the attack ([click here for more info](Tower Attack Attributes))
+* `const atk_attributes *attributes` attributes of the attack ([click here for more info](Tower Attack Attributes))
 
 * `pair<double,double> destiny` final position of attack (target) where will collide
 
 * `double speed` speed (in pixels per frame) this will be calculated with given ALLEGRO_TIMER and the speed of the attributes
+
+* `double rotation` the rotation will automatically be assigned depending on the position and destiny, so the attack will always face the target (for example, arrows)
 
 * `bool collide` true after colliding (destiny reached)
 
@@ -59,6 +61,8 @@ _Note that the active value will be set to false **after** collision animation h
 * `void collision()` set collision to true, triggering collision animations (will be called when position==destiny) 
 
 * `void set_speed(const ALLEGRO_TIMER *timer)` transform pixels/second speed into pixels/frame according to given timer
+
+* `void set_rotation()` will set the rotation, given the current position and destiny of the attack
 
 [tower_atk.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower_atk.h
 [tower_atk.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower_atk.cpp
