@@ -7,7 +7,7 @@ Like [Game Objects](Game Objects) and [Player Controller](Player Controller) onl
 
 |Name       |Version|Header                        |Implementation                    |
 |:---------:|:-----:|:----------------------------:|:--------------------------------:|
-|Game Master|0.7    |[game_master.h][game_master.h]|[game_master.cpp][game_master.cpp]|
+|Game Master|0.7.5  |[game_master.h][game_master.h]|[game_master.cpp][game_master.cpp]|
 
 ###Definitions
 * `const unsigned int check_towers_atk_delay=1` defines the number of frames between checks of the tower attacks (it's a costly operation that may be better to do only in certain frames)
