@@ -9,7 +9,7 @@ Simple namespace debug_log handle easy error debugging
 
 |Name     |Version|Header                    |Implementation                |
 |:-------:|:-----:|:------------------------:|:----------------------------:|
-|Debug Log|0.7    |[debug_log.h][debug_log.h]|[debug_log.cpp][debug_log.cpp]|
+|Debug Log|~~0.7~~|[debug_log.h][debug_log.h]|[debug_log.cpp][debug_log.cpp]|
 
 _Note that logs report will show the version of the debug_log class (which will represent the general version of Don't Crush My Castle) and may change from class to class in development stages_
 
