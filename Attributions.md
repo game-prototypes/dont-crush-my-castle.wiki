@@ -27,6 +27,8 @@ Following tools have been heavily used for DCmC developing, and some of them are
 
 * [TinyXML2](https://github.com/leethomason/tinyxml2) Small xml parser, used to read the DCmC [XML](XML) files (files [tinyxml2.h](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/utilities/tinyxml2.h) and [tinyxml2.cpp](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/utilities/tinyxml2.cpp) in DCmC repository are part of TinyXML2 project
 
+* [Travis CI](https://travis-ci.org) continuous integration system used to test DCmC repositories (this green/red stuff is thanks to them):
+[![Build Status](https://travis-ci.org/demiurgosoft/dont-crush-my-castle.svg?branch=master)](https://travis-ci.org/demiurgosoft/dont-crush-my-castle)
 ------------------
 
 All DCmC Project is under GNU GPL V3 License ([See Here](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/LICENSE)), while all related content ([wiki](Home) and [blog](http://demiurgosoft.github.io/dont-crush-my-castle/)) is under CC License
