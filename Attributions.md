@@ -1,4 +1,9 @@
+
+###Multimedia Content
 The following Content is included in [DCmC repository](https://github.com/demiurgosoft/dont-crush-my-castle/tree/master/resources) and is needed to play the game, here you can check the different Licenses and authors of each piece of content that isn't part of DCmC project:
+
+* [cyberpunk_skin](https://github.com/demiurgosoft/dont-crush-my-castle/tree/master/resources/spr/ciberpunk_skin)
+is under CCLicense by [terceranexus6](https://github.com/terceranexus6)
 
 * [example_clock.png](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/resources/spr/example_clock.png) (used for testing) is under CCLicense by [Jorge Durán Llanos] (https://github.com/Caesar95)
  <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licencia de Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a>
