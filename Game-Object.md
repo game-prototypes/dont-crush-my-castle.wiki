@@ -6,7 +6,7 @@ A game object only defines a position and a boolean (active or not) and some pub
 
 |Name       |Version|Header                        |Implementation                    |
 |:---------:|:-----:|:----------------------------:|:--------------------------------:|
-|Game Object|0.7    |[game_object.h][game_object.h]|[game_object.cpp][game_object.cpp]|
+|Game Object|0.7.5  |[game_object.h][game_object.h]|[game_object.cpp][game_object.cpp]|
 
 ###Variables
 **Protected**    
@@ -33,13 +33,15 @@ All enemy variables are protected, so children classes can access to them freely
 
 * `bool is_active() const` will return true if game objects is active
 
+* `void set_position(double x,double y)` will set position to given x and y values
+
 * `void set_position(pair<double,double> position)` will set the game object position to given pair
 
 * `pair<double,double> get_position() const` will return game objects position
 
-* `void virtual draw() const` draw the bitmap (this method should be implemented on the children class
+* `void virtual draw() const=0` draw the bitmap (this method should be implemented on the children class **Obligatory**
 
-* `void virtual update() const` updates the game objects (this method should be implemented on the children class)
+* `void virtual update() const=0` updates the game objects (this method should be implemented on the children class **Obligatory**)
 
 * `bool check() const` will check the class is working properly (usually it will be hided with a children check)
 
