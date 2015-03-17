@@ -6,7 +6,7 @@ Each tile id in the tileset won't change until that tile is erased from the tile
 
 |Name   |Version|Header                |Implementation            |
 |:-----:|:-----:|:--------------------:|:------------------------:|
-|Tileset|0.7.4  |[tileset.h][tileset.h]|[tileset.cpp][tileset.cpp]|
+|Tileset|0.7.5  |[tileset.h][tileset.h]|[tileset.cpp][tileset.cpp]|
 
 |![Tileset][image1]                                                                          |
 |:------------------------------------------------------------------------------------------:|    
@@ -43,6 +43,8 @@ Some definitions are given to use in the class (see all definitions and global v
 
 * `tileset(const tile &t,unsigned int tile_size)` constructor with one tile without name
 
+* `tileset(const XMElement *tileset_root)` constructor from an [XML element](XML)
+
 * `tileset(const tile &t)` simple constructor from one tile, size of tileset will be set from the tile given
 
 ###Destructor
@@ -50,6 +52,8 @@ Some definitions are given to use in the class (see all definitions and global v
 
 ###Methods
 **Public**
+* `bool read_xml(const XMLElement *tileset_root)` will read the XML element and add all the tiles information stored, returning true if xml was successfully read, any incompatible information between current tileset and read xml will be override (like tile_size or name)
+
 * `tile_id add_tile(tile_type type,const ALLEGRO_BITMAP *bitmap)` creates a new tile with given type and bitmaps and adds it to the tileset returning the id
 
 * `tile_id add_tile(const tile &t)` adds the tile (copying into a new tile) to the tileset and returns the id
@@ -84,6 +88,23 @@ Some definitions are given to use in the class (see all definitions and global v
  
 **Private**
 * `tile_id get_next_free_id() const` returns the next free id in the map (after the current lower_free)
+
+* `vector<tile::tile_type> get_xml_types(const XMLElement *types_element)` will return in a vector all the read tile types from the xml element
+
+###XML Example
+The following example ([tileset.xml](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/resources/xml/default/tileset.xml)) will read the [ground_tileset_reduced](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/resources/spr/ground_tileset_reduced.png) tileset, assigning values to each tile
+```XML
+<Tileset Version="0.7.5" Number="3" Resize="false">
+  <Name>Tileset 0</Name>
+  <Size>32</Size>
+  <Bitmap>resources/spr/ground_tileset_reduced.png</Bitmap>
+  <Tile_Types>
+    <Type>road</Type>
+    <Type>ground</Type>
+    <Type>blocked</Type>
+  </Tile_Types>
+</Tileset>
+```
 
 [tileset.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tileset.h
 [tileset.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/map/tileset.cpp
