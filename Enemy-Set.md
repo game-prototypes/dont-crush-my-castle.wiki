@@ -5,7 +5,7 @@ All [enemies](Enemy) should be an enemy instance with attributes given by enemy 
 
 |Name            |Version|Header                    |Implementation                |
 |:--------------:|:-----:|:------------------------:|:----------------------------:|
-|Enemy Attributes|0.7    |[enemy_set.h][enemy_set.h]|[enemy_set.cpp][enemy_set.cpp]|
+|Enemy Attributes|0.7.5  |[enemy_set.h][enemy_set.h]|[enemy_set.cpp][enemy_set.cpp]|
 
 _Before reading more about enemy set, remember to check the pages about [enemy attributes](Enemy Attributes), [enemies](Enemy) as well as the [reference](Reference)_
 
@@ -43,7 +43,7 @@ _Before reading more about enemy set, remember to check the pages about [enemy a
 
 * `string get_name() const` returns the name of the enemy set
 
-* `unsigned int get_size() const` returns the size of enemy_set (number of different [enemy attributes](Enemy Attributes) in the set
+* `unsigned int size() const` returns the size of enemy_set (number of different [enemy attributes](Enemy Attributes) in the set
 
 * `bool empty() const` return true if there are no tributes in enemy_set
 
