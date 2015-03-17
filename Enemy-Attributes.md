@@ -3,9 +3,9 @@ _This Documentation is from a code still under heavy development, you may find e
 ###Overview
 All [enemies](Enemy) base attributes are defined on a struct as well as the animations needed to draw the enemy
 
-|Name            |Version|Header            |Implementation        |
-|:--------------:|:-----:|:----------------:|:--------------------:|
-|Enemy Attributes|0.7    |[enemy.h][enemy.h]|[enemy.cpp][enemy.cpp]|
+|Name            |Version|Header                                  |Implementation                              |
+|:--------------:|:-----:|:--------------------------------------:|:------------------------------------------:|
+|Enemy Attributes|0.7.5  |[enemy_attributes.h][enemy_attributes.h]|[enemy_attributes.cpp][enemy_attributes.cpp]|
 
 **Levels Ratio**
 * `const double level_ratio=0.3` shows the ratio each level will increase base values (default is 0.3, 30%)
@@ -45,6 +45,8 @@ _This values are common for each kind of enemy, but them may change in each enem
 ###Constructors
 * `enemy_attributes()` default constructor, set all info to 0
 
+* `enemy_attributes(XMLElement *enemy_root,const ALLEGRO_TIMER *timer)` constructor from an [XML file](XML), given the enemy element and timer, this constructor will also load all the animations
+
 * `enemy_attributes(const string &name,unsigned int life,unsigned int armor,double enemy_speed)` full constructor (without animations)
 
 * `enemy_attributes(const string &name,unsigned int life,unsigned int armor,double enemy_speed,const map<enemy_animation,al_anim> &animation)` full constructor with animations
@@ -54,9 +56,9 @@ _This values are common for each kind of enemy, but them may change in each enem
 
 ###Methods
 Like variables, all methods are public:
-* `void insert_animation(enemy_animation type,const al_anim &anim)` inserts new animation of given type, erasing any old animation with same type _This behaviour may change in the future to avoid undestroyed bitmaps_
+* `bool read_xml(const XMLElement *enemy_root,const ALLEGRO_TIMER *timer)` will read the xml element, and return true if it was successfully read
 
-* `void increase_level(unsigned int level)` increase attributes values in given levels according to level_ratio value ([see reference](Reference))
+* `void insert_animation(enemy_animation type,const al_anim &anim)` inserts new animation of given type, erasing any old animation with same type _This behaviour may change in the future to avoid undestroyed bitmaps_
 
 * `void clear()` clear all info of attribute, but don't destroy [animations](Al Anim)
 
@@ -64,6 +66,52 @@ Like variables, all methods are public:
 
 * `bool check() const` check all the attributes are correct, returning false if any problem or incorrect attribute
 
-
-[enemy.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy.h
-[enemy.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemy.cpp
+###XML Example
+The enemy xml will contain all the enemy info (name,life,etc.) as well as the [animations](Al Animation)
+```XML
+<Enemy Version="0.7.5">
+  <Name>Enemy_0</Name>
+  <Life>100</Life>
+  <Armor>1</Armor>
+  <Speed>50</Speed>
+  <Reward>20</Reward>
+  <Al_Animation Version="0.7.4" loop="false" type="dead">
+    <Width>64</Width>
+    <Height>64</Height>
+    <Duration>2</Duration>
+    <Bitmap_Sheet>resources/spr/enemy_0/dead.png</Bitmap_Sheet>
+  </Al_Animation>
+    <Al_Animation Version="0.7.4" loop="true" type="down">
+    <Width>64</Width>
+    <Height>64</Height>
+    <Duration>3</Duration>
+    <Bitmap_Sheet>resources/spr/enemy_0/down.png</Bitmap_Sheet>
+  </Al_Animation>
+    <Al_Animation Version="0.7.4" loop="true" type="up">
+    <Width>64</Width>
+    <Height>64</Height>
+    <Duration>3</Duration>
+    <Bitmap_Sheet>resources/spr/enemy_0/up.png</Bitmap_Sheet>
+  </Al_Animation>
+    <Al_Animation Version="0.7.4" loop="true" type="idle">
+    <Width>64</Width>
+    <Height>64</Height>
+    <Duration>3</Duration>
+    <Bitmap_Sheet>resources/spr/enemy_0/idle.png</Bitmap_Sheet>
+  </Al_Animation>
+    <Al_Animation Version="0.7.4" loop="true" type="left">
+    <Width>64</Width>
+    <Height>64</Height>
+    <Duration>3</Duration>
+    <Bitmap_Sheet>resources/spr/enemy_0/left.png</Bitmap_Sheet>
+  </Al_Animation>
+    <Al_Animation Version="0.7.4" loop="true" type="right">
+    <Width>64</Width>
+    <Height>64</Height>
+    <Duration>3</Duration>
+    <Bitmap_Sheet>resources/spr/enemy_0/right.png</Bitmap_Sheet>
+  </Al_Animation>
+</Enemy>
+```
+[enemy_attributes.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/enemy/enemy_attributes.h
+[enemy_attributes.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/enemy/enemy_attributes.cpp
