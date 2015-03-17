@@ -8,7 +8,7 @@ Each animated object in the scene will have an instance of al_anim (or more than
 
 |Name   |Version|Header                |Implementation            |
 |:-----:|:-----:|:--------------------:|:------------------------:|
-|Al Anim|0.7    |[al_anim.h][al_anim.h]|[al_anim.cpp][al_anim.cpp]|
+|Al Anim|0.7.5  |[al_anim.h][al_anim.h]|[al_anim.cpp][al_anim.cpp]|
   
 
 ###Variables
@@ -31,6 +31,8 @@ Each animated object in the scene will have an instance of al_anim (or more than
 Even if the animation is ready to work, all constructors set active boolean to false by default, so it is important to call `activate()` method to start the animation
 * `al_anim()` default constructor, set all values to 0
 
+* `al_anim(const XMLElement *animation_root,const ALLEGRO_TIMER *timer)` constructor from an [XML element](XML) 
+
 * `al_anim(const vector<ALLEGRO_BITMAP *> bitmap_sheet,double duration,const ALLEGRO_TIMER *timer)` makes an animation from the given bitmaps, the full animation will last the given duration (in seconds) between the first frame to the last (given the timer speed)
 
 * `al_anim(const ALLEGRO_BITMAP *bitmap_sheet,unsigned int width,unsigned int height,double duration,const ALLEGRO_TIMER *timer)` will slice given bitmap in small bitmaps of given width and height, these bitmaps will be the sprites of the animation, the slice is done with the [Al Utils](Al Utils) method slice_bitmap
@@ -40,6 +42,8 @@ Even if the animation is ready to work, all constructors set active boolean to f
 
 ###Methods
 **Public**
+* `bool read_xml(const XMLElement *animation_root,const ALLEGRO_TIMER *timer)` will read given [xml element](XML) overriding any stored info, will return true if successfully read
+
 * `void activate()` activates the animation, changing the bitmap when called to update certain amount of times
 
 * `void start()` same as activate, but resets count to 0 and current_delay (act like calling to stop and activate)
@@ -55,6 +59,8 @@ Even if the animation is ready to work, all constructors set active boolean to f
 * `void set_duration(double seconds,const ALLEGRO_TIMER *timer)` sets both, the duration of animation and timer
 
 * `void animation_loop(bool loop)` change the value of animation loop to the given boolean
+
+* `void resize(unsigned int w,unsigned int h)` resize all animation bitmaps to given width and height (in pixels)
 
 * `bool is_active() const` return true if the animation has been activated
 
@@ -85,6 +91,16 @@ Even if the animation is ready to work, all constructors set active boolean to f
 
 **Note that all animation timing depends on the timer used, and internal values will change to fit into the timer so it is important to use values of fps according to animation duration**
 
+###XML Example
+The xml will store the path to the sprite sheet (which will be loaded), the loop tag is optional (will be set to true by default)
+```XML
+<Al_Animation Version="0.7.5" loop="false">
+  <Width>64</Width>
+  <Height>64</Height>
+  <Duration>2</Duration>
+  <Bitmap_Sheet>resources/spr/enemy_0/dead.png</Bitmap_Sheet>
+</Al_Animation>
+```
 
 [al_anim.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/utilities/al_anim.h
 [al_anim.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/utilities/al_anim.cpp
