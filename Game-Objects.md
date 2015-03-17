@@ -1,11 +1,12 @@
 _This Documentation is from a code still under heavy development, you may find errors,sudden changes or the answer to life,universe and everything_
 
 ###Overview
-Game Objects controls the creation,updating and destroying of [game elements](Game Object) like enemies, towers or attacks, it is usually controlled by [game master](Game Master) and [player controller](Player Controller), all attacks and enemies will be automatically erased when necessary, while towers will only be spawned and destroyed when said
+Game Objects controls the creation,updating and destroying of [game elements](Game Object) like enemies, towers or attacks, it is usually controlled by [game master](Game Master) and [player controller](Player Controller), all attacks and enemies will be automatically erased when necessary, while towers will only be spawned and destroyed when said.
+[Text Handlers](Text Handler) will also be drawn and destroyed by this class
 
 |Name        |Version|Header                          |Implementation                      |
 |:----------:|:-----:|:------------------------------:|:----------------------------------:|
-|Game Objects|0.7    |[game_objects.h][game_objects.h]|[game_objects.cpp][game_objects.cpp]|
+|Game Objects|0.7.5  |[game_objects.h][game_objects.h]|[game_objects.cpp][game_objects.cpp]|
 
 
 ###Definitions
@@ -15,6 +16,8 @@ Game Objects controls the creation,updating and destroying of [game elements](Ga
 * `list<enemy> spawned_enemies` all spawned [enemies](Enemy) in the game
 
 * `map<tower_id,tower> spawned_towers` spawned [towers](Tower) in the game
+
+* `map<string,text_handler> texts` [texts](Text Handler) in the game, stored in a map, with text tag used as key
 
 * `list<pair<list<enemy>::iterator,tower_atk> > spawned_attacks` all [spawned attacks](Tower Attack), associated to targeted enemy
 
@@ -37,7 +40,11 @@ Game Objects controls the creation,updating and destroying of [game elements](Ga
 
 * `void add_attack(const tower_atk &atk,list<enemy>::iterator target)` adds a new attack, assigning to given target
 
+* `void add_text(const text_handler &new_text)` add a new text to gameobjects, removed any text with same tag
+
 * `void remove_tower(tower_id)` removes the tower with given id
+
+* `void remove_text(const string &tag)` removes text with given tag (does nothing if there is no text with same tag)
 
 * `void clear()` clear all data **without destroying**, only use when copying game_objects or destroying spawned elements outside this class
 
@@ -46,6 +53,8 @@ Game Objects controls the creation,updating and destroying of [game elements](Ga
 * `unsigned int tower_size() const` returns number of spawned towers
 
 * `unsigned int attack_size() const` returns number of spawned attacks
+
+* `unsigned int texts_size() const` returns the number of texts
 
 * `bool empty() const` returns true if there is not any spawned objects
 
@@ -65,19 +74,24 @@ Game Objects controls the creation,updating and destroying of [game elements](Ga
 
 * `const tower *get_tower(tower_id id) const` return a const pointer to the tower with given id
 
+* `text_handler *get_text(const string &tag)` returns a pointer to the text with given tag
+
+* `const text_handler *get_text(string &tag) const` returns a const pointer to the text with given tag
+
 * `vector<tower_id> update_towers()` update all the towers,returning the ids of the towers ready to fire
 
 * `vector<list<enemy>::iterator> update_enemies()` updates all enemies, destroying all dead enemies (and invalidating attacks to them), returns iterators to all enemies in idle
 
 * `void update_attacks()` updates all attacks
 
-* `void draw() const` will draw all the game objects, ordered by vertical position (from top to bottom)
+* `void draw() const` will draw all the game objects, ordered by vertical position (from top to bottom) with the exception of texts, which will always be drawn last (always visible)
 
 * `bool check()` checks the class is working properly, returns false if not
 
 **Private**
 * `void invalidate_attacks(vector<list<enemy>::iterator> to_invalidate)` invalidates all the attacks that have given enemies as targets (the attack animation will continue normally, but will not deal any damage) 
 
+* `void destroy_texts()` destroy all the texts in gameobjects
 
 [game_objects.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/controller/game_objects.h
 [game_objects.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/controller/game_objects.cpp
