@@ -12,12 +12,13 @@ To learn how to use these tests, please [Click Here](Getting Started)
    
 |Test|Modules tested|Version|
 |:----:|:--------------:|-------:|
-|[Test Utils](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_utils.cpp)|[Al Utils](Al Utils) [Input Handler](Input Handler) [Game Object](Game Object)|0.7|
-|[Test Anim](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_anim.cpp)|[Al Anim](Al Animation)|0.7|
-|[Test Map](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_map.cpp)|[Map](Map)|0.7|
-|[Test Enemy](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_enemy.cpp)|[Enemy](Enemy)|0.7|
-|[Test Tower](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_tower.cpp)|[Tower](Tower)|0.7|
-|[Test Controller](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_controller.h)|[Controllers](Controllers)|0.7|
+|[Test Utils](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_utils.cpp)|[Al Utils](Al Utils) [Input Handler](Input Handler) [Game Object](Game Object)|0.7.5|
+|[Test Anim](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_anim.cpp)|[Al Anim](Al Animation)|0.7.5|
+|[Test Map](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_map.cpp)|[Map](Map)|0.7.5|
+|[Test Enemy](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_enemy.cpp)|[Enemy](Enemy)|0.7.5|
+|[Test Tower](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_tower.cpp)|[Tower](Tower)|0.7.5|
+|[Test Controller](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_controller.h)|[Controllers](Controllers)|0.7.5|
+|[Test XML](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/test/test_xml.h)|[XML](XML)|0.7.5|
 
 
 For testing, an open-source .png file under spr folder is used [example_clock.png](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/resources/spr/example_clock.png)
