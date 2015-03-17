@@ -92,13 +92,13 @@ Some definitions are given to use in the class (see all definitions and global v
 * `vector<tile::tile_type> get_xml_types(const XMLElement *types_element)` will return in a vector all the read tile types from the xml element
 
 ###XML Example
-The following example ([tileset.xml](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/resources/xml/default/tileset.xml)) will read the [ground_tileset_reduced](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/resources/spr/ground_tileset_reduced.png) tileset, assigning values to each tile
+The following example ([tileset.xml](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/resources/xml/default/tileset.xml)) will read the [ground_tileset_reduced](https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/resources/spr/ground_tileset_reduced.png) tileset, assigning values to each tile, remember to read [xml in DCmC](XML)page
 ```XML
-<Tileset Version="0.7.5" Number="3" Resize="false">
+<Tileset Version="0.7.5" Number="3" Resize="false"> <!-- Number and Resize are optional -->
   <Name>Tileset 0</Name>
-  <Size>32</Size>
+  <Size>32</Size>  <!-- Size of each tile to slice, if resize is true, all the tileset will be resized to this size -->
   <Bitmap>resources/spr/ground_tileset_reduced.png</Bitmap>
-  <Tile_Types>
+  <Tile_Types> <!-- Each Type element inside Tile_Types will be read and assign to the tile in given position -->
     <Type>road</Type>
     <Type>ground</Type>
     <Type>blocked</Type>
