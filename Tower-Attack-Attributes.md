@@ -3,9 +3,9 @@ _This Documentation is from a code still under heavy development, you may find e
 ###Overview
 Tower attack attributes define the characteristics of a tower-attack (type,damage etc...) in a struct, each type of tower should have a different atk_attributes class.
 
-|Name     |Version|Header                    |Implementation                |
-|:-------:|:-----:|:------------------------:|:----------------------------:|
-|Tower Atk|0.7    |[tower_atk.h][tower_atk.h]|[tower_atk.cpp][tower_atk.cpp]|
+|Name     |Version|Header                                          |Implementation                |
+|:-------:|:-----:|:----------------------------------------------:|:----------------------------:|
+|Tower Atk|0.7.5  |[tower_atk_attributes.h][tower_atk_attributes.h]|[tower_atk_attributes.cpp][tower_atk_attributes.cpp]|
 
 **Attack types**
 There are different types of attack, defined on an enumeration ([see referece](Reference))
@@ -36,6 +36,8 @@ All variables of attack_attributes are **public**
 ###Constructors
 * `atk_attributes()` default constructor
 
+* `atk_attributes(const XMLElement *attributes_root,const ALLEGRO_TIMER *timer)` constructor from an [XML element](XML) and timer, this will also read the necessary bitmaps and animations
+
 * `atk_attributes(ALLEGRO_BITMAP *bitmap,al_anim collision_anim,unsigned int damage,unsigned int range,unsigned int delay,double speed,atk_type type=shoot_atk)` full constructor
 
 ###Destructor
@@ -43,12 +45,32 @@ All variables of attack_attributes are **public**
 
 ###Methods
 All methods of attack_attributes are **public**
+* `bool read_xml(const XMLElement *atk_root,const ALLEGRO_TIMER *timer)` will read the atk from the given element (overriding all the current animation info), returning true if successfully read
+
 * `void clear()` clear all data (don't destroy bitmaps or animation)
 
 * `void destroy()` destroy all data, including bitmaps and animation
 
 * `bool check() const` checks if all data is correct, returns false if not
 
+###XML Example
 
-[tower_atk.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower_atk.h
-[tower_atk.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower_atk.cpp
+```XML
+<Tower_Atk Version="0.7.5">
+  <Damage>60</Damage>
+  <Range>90</Range>
+  <Delay>2</Delay>
+  <Speed>5</Speed>
+  <Type>Shoot</Type> <!-- Type of the attack -->
+  <Sprite>resources/spr/cannonball.png</Sprite> <!-- path to bitmap file -->
+  <Al_Animation Version="0.7.5" loop="false"> <!-- collision animation -->
+    <Width>64</Width>
+    <Height>64</Height>
+    <Duration>0.5</Duration>
+    <Bitmap_Sheet>resources/spr/explosion.png</Bitmap_Sheet>
+  </Al_Animation>
+</Tower_Atk>
+```
+
+[tower_atk_attributes.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/tower/tower_atk_attributes.h
+[tower_atk_attributes.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/tower/tower_atk_attributes.cpp
