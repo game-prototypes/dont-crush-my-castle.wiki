@@ -81,31 +81,31 @@ The enemy xml will contain all the enemy info (name,life,etc.) as well as the [a
     <Duration>2</Duration>
     <Bitmap_Sheet>resources/spr/enemy_0/dead.png</Bitmap_Sheet>
   </Al_Animation>
-    <Al_Animation Version="0.7.4" loop="true" type="down">
+  <Al_Animation Version="0.7.4" loop="true" type="down">
     <Width>64</Width>
     <Height>64</Height>
     <Duration>3</Duration>
     <Bitmap_Sheet>resources/spr/enemy_0/down.png</Bitmap_Sheet>
   </Al_Animation>
-    <Al_Animation Version="0.7.4" loop="true" type="up">
+  <Al_Animation Version="0.7.4" loop="true" type="up">
     <Width>64</Width>
     <Height>64</Height>
     <Duration>3</Duration>
     <Bitmap_Sheet>resources/spr/enemy_0/up.png</Bitmap_Sheet>
   </Al_Animation>
-    <Al_Animation Version="0.7.4" loop="true" type="idle">
+  <Al_Animation Version="0.7.4" loop="true" type="idle">
     <Width>64</Width>
     <Height>64</Height>
     <Duration>3</Duration>
     <Bitmap_Sheet>resources/spr/enemy_0/idle.png</Bitmap_Sheet>
   </Al_Animation>
-    <Al_Animation Version="0.7.4" loop="true" type="left">
+  <Al_Animation Version="0.7.4" loop="true" type="left">
     <Width>64</Width>
     <Height>64</Height>
     <Duration>3</Duration>
     <Bitmap_Sheet>resources/spr/enemy_0/left.png</Bitmap_Sheet>
   </Al_Animation>
-    <Al_Animation Version="0.7.4" loop="true" type="right">
+  <Al_Animation Version="0.7.4" loop="true" type="right">
     <Width>64</Width>
     <Height>64</Height>
     <Duration>3</Duration>
