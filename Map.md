@@ -6,7 +6,7 @@ For the creation of new maps, the application [Tiled](https://github.com/bjorn/t
 
 |Name|Version|Header                |Implementation            |
 |:--:|:-----:|:--------------------:|:------------------------:|
-|Map |0.7    |[tilemap.h][tilemap.h]|[tilemap.cpp][tilemap.cpp]|
+|Map |0.7.5  |[tilemap.h][tilemap.h]|[tilemap.cpp][tilemap.cpp]|
 
 _Before reading more about maps, remember to check the pages about [tiles](Tile) and [tilesets](Tileset) as well as the [reference](Reference)_
 
