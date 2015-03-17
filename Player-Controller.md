@@ -6,7 +6,7 @@ Player Controller implements all user actions (building and removing towers main
 
 |Name             |Version|Header                                    |Implementation                          |
 |:---------------:|:-----:|:----------------------------------------:|:--------------------------------------:|
-|Player Controller|0.7    |[player_controller.h][player_controller.h]|[player_controller.cpp][player_controller.cpp]|
+|Player Controller|0.7.5  |[player_controller.h][player_controller.h]|[player_controller.cpp][player_controller.cpp]|
 
 ###Variables
 **Private**
@@ -41,7 +41,7 @@ Player Controller implements all user actions (building and removing towers main
 
 * `bool is_tower(double x,double y) const` return true if there is a tower in given position
 
-* `tower* get_tower(double x,double y)` returns a pointer to the tower in given position (null if there is no tower)
+* ~~`tower* get_tower(double x,double y)` returns a pointer to the tower in given position (null if there is no tower)~~
 
 * `const tower *get_tower(double x,double y) const` returns a const pointer to tower in given position
 
