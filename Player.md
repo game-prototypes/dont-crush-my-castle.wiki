@@ -8,7 +8,7 @@ Also a callback function (lose_funcion) should be given, so it will be called wh
 
 |Name  |Version|Header              |Implementation          |
 |:----:|:-----:|:------------------:|:----------------------:|
-|Player|0.7    |[player.h][player.h]|[player.cpp][player.cpp]|
+|Player|0.7.5    |[player.h][player.h]|[player.cpp][player.cpp]|
 
 
 ###Variables
