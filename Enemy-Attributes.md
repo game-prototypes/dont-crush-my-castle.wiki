@@ -67,7 +67,7 @@ Like variables, all methods are public:
 * `bool check() const` check all the attributes are correct, returning false if any problem or incorrect attribute
 
 ###XML Example
-The enemy xml will contain all the enemy info (name,life,etc.) as well as the [animations](Al Animation)
+The enemy [xml](XML) will contain all the enemy info (name,life,etc.) as well as the [animations](Al Animation), however, these animations should have also the attribute "type" to differentiate between the different animations
 ```XML
 <Enemy Version="0.7.5">
   <Name>Enemy_0</Name>
