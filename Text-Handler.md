@@ -5,7 +5,7 @@ Text Handler will handler one text in the game (there will be a text handler for
 
 |Name        |Version|Header                          |Implementation                      |
 |:----------:|:-----:|:------------------------------:|:----------------------------------:|
-|Text Handler|0.7.5  |[text_handler.h][text_handler.h]|[text_handler.cpp][text_handler.cpp]|
+|Text Handler|0.7.6  |[text_handler.h][text_handler.h]|[text_handler.cpp][text_handler.cpp]|
 
 ###Definitions
 * `enum alignment {align_left,align_center,align_right}` will define the text alignment, centered by default
@@ -20,12 +20,11 @@ Text Handler will handler one text in the game (there will be a text handler for
 
 ###Constructors
 * `text_handler()` default constructor
-* `text_handler(const string &tag,ALLEGRO_FONT *font,unsigned int x,unsigned int y)` simple text_handler, with default values and no text assigned
-* `text_handler(const string &tag,ALLEGRO_FONT *font,unsigned int x,unsigned int y,const string &text)` same as before, but with text assigned
-* `text_handler(const string &tag,const string &filename,unsigned int size,unsigned int x,unsigned int y,const string &text)` same as before, but font will be loaded from given filename (allowing to set the size)
+
+* `text_handler(const string &tag,const string &filename,unsigned int size,unsigned int x,unsigned int y,const string &text)` full constructor font will be loaded from given filename (allowing to set the size)
 
 ###Destructor
-* `~text_handler()` will **not** destroy the font
+* `~text_handler()` will destroy the font and clear all info
 
 ###Methods
 **Public**
@@ -51,7 +50,7 @@ Text Handler will handler one text in the game (there will be a text handler for
 
 * `unsigned int get_width() const` returns text width (in pixels) (depends on text and font)
 
-* `void clear()` clear the displayed text (tag,font and values will remain)
+* `void clear_text()` clear the displayed text (tag,font and values will remain)
 
 * `void update()` updates text (currently does nothing)
 
