@@ -8,7 +8,7 @@ Each animated object in the scene will have an instance of al_anim (or more than
 
 |Name   |Version|Header                |Implementation            |
 |:-----:|:-----:|:--------------------:|:------------------------:|
-|Al Anim|0.7.5  |[al_anim.h][al_anim.h]|[al_anim.cpp][al_anim.cpp]|
+|Al Anim|0.7.6  |[al_anim.h][al_anim.h]|[al_anim.cpp][al_anim.cpp]|
   
 
 ###Variables
