@@ -5,7 +5,7 @@ Maps in Don't Crush My Castle are [Tilemaps](Map), this means that all the map i
 
 |Name|Version|Header          |Implementation      |
 |:--:|:-----:|:--------------:|:------------------:|
-|Tile|0.7.5  |[tile.h][tile.h]|[tile.cpp][tile.cpp]|
+|Tile|0.7.6  |[tile.h][tile.h]|[tile.cpp][tile.cpp]|
 
 **Types of Tiles**   
 Tiles are defined with a tile_type enum ([See Reference](Reference)), which defines the behaviour of the tile in-game, the different types are:
