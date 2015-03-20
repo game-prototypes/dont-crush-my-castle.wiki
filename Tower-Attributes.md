@@ -31,6 +31,8 @@ All variables of tower_attributes are **public**
 All methods in the struct are **public**
 * `bool read_xml(const XMLElement *tower_root,const ALLEGRO_TIMER *timer)` read an [XML](XML) element and overrides current tower info with new tower, returns true if successfully read
 
+* `bool read_xml(const string &filename,const ALLEGRO_TIMER *timer)` load given file and load all the info from root
+
 * `unsigned int get_width() const` returns tower bitmap width
 
 * `unsigned int get_height() const` returns tower bitmap height
