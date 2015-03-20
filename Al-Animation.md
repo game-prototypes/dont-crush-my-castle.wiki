@@ -80,6 +80,8 @@ Even if the animation is ready to work, all constructors set active boolean to f
 
 * `void draw(double x,double y) const` draw the current frame centered in the position x,y of the target bitmap
 
+* ~~`void draw_resized(double x,double y,unsigned int width,unsigned int height) const`~~ draw resized to given width and height 
+
 * `void clear()` removes all the animation info without destroying bitmaps
 
 * `void destroy()` destroy all the bitmaps in the animation and set all the values to default _only use this when there are no instances of al_anim with the same bitmaps still in use_
