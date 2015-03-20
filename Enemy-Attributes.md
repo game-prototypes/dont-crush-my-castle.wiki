@@ -58,6 +58,8 @@ _This values are common for each kind of enemy, but them may change in each enem
 Like variables, all methods are public:
 * `bool read_xml(const XMLElement *enemy_root,const ALLEGRO_TIMER *timer)` will read the xml element, and return true if it was successfully read
 
+* `bool read_xml(const string &filename,const ALLEGRO_TIMER *timer)` load given xml file and load all the info from root
+
 * `void insert_animation(enemy_animation type,const al_anim &anim)` inserts new animation of given type, erasing any old animation with same type _This behaviour may change in the future to avoid undestroyed bitmaps_
 
 * `void clear()` clear all info of attribute, but don't destroy [animations](Al Anim)
