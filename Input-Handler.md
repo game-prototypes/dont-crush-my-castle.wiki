@@ -3,7 +3,7 @@ Input Handler class simplifies the standard mouse & keyboard input of allegro
 
 |Name         |Version|Header                            |Implementation                        |
 |:-----------:|:-----:|:--------------------------------:|:------------------------------------:|
-|Input Handler|0.7.5  |[input_handler.h][input_handler.h]|[input_handler.cpp][input_handler.cpp]|
+|Input Handler|0.7.6  |[input_handler.h][input_handler.h]|[input_handler.cpp][input_handler.cpp]|
 
 ###Definitions
 * ~~`enum mouse_button{primary,secondary,wheel}`~~ enumeration intended to represent the standard 3 buttons of a mouse (_currently unused_)
