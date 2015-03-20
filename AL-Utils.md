@@ -4,7 +4,7 @@ Al Utils are some generic utilities based on ALLEGRO 5.0 for drawing and manipul
 
 |Name    |Version|Header                  |Implementation              |
 |:------:|:-----:|:----------------------:|:--------------------------:|
-|Al Utils|0.7.5  |[al_utils.h][al_utils.h]|[al_utils.cpp][al_utils.cpp]|
+|Al Utils|0.7.6  |[al_utils.h][al_utils.h]|[al_utils.cpp][al_utils.cpp]|
 
 ###Al Utils Functions:
 * `unsigned int get_bitmap_width(const ALLEGRO_BITMAP *bmp)` returns bitmap width (using cont_cast over al_get_bitmap_width)
@@ -41,6 +41,9 @@ _Note that some of the previous functions use const_cast to allow using const AL
 
 * `void draw_centered(const ALLEGRO_BITMAP *bitmap,double x,double y)` draw given bitmap centered in position (x,y)
 
+* `XMLElement *get_root_element(const string &filename,XMLDocument &document)` return the root element of a XML file, nullptr if couldn't read, passing the XMLDocument where XML will be loaded, note that document will be overrided
+
+* `ALLEGRO_BITMAP *al_load_bitmap(XMLElement *element)` loads bitmap from XMLElement (which should contain the bitmap path)
 
 [al_utils.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/utilities/al_utils.h
 [al_utils.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/utilities/al_utils.cpp
