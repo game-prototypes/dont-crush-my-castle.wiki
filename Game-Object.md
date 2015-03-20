@@ -6,7 +6,7 @@ A game object only defines a position and a boolean (active or not) and some pub
 
 |Name       |Version|Header                        |Implementation                    |
 |:---------:|:-----:|:----------------------------:|:--------------------------------:|
-|Game Object|0.7.5  |[game_object.h][game_object.h]|[game_object.cpp][game_object.cpp]|
+|Game Object|0.7.6  |[game_object.h][game_object.h]|[game_object.cpp][game_object.cpp]|
 
 ###Variables
 **Protected**    
@@ -43,7 +43,7 @@ All enemy variables are protected, so children classes can access to them freely
 
 * `void virtual update() const=0` updates the game objects (this method should be implemented on the children class **obligatory**)
 
-* `bool check() const` will check the class is working properly (usually it will be hided with a children check)
+* `bool virtual check() const` will check the class is working properly (usually it will be hided with a children check)
 
 [game_object.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/utilities/game_object.h
 [game_object.cpp]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/src/utilities/game_object.cpp
