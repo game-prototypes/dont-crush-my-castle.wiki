@@ -7,7 +7,7 @@ Defines an instance of a player tower, with given [tower attributes](Tower Attri
 
 |Name |Version|Header            |Implementation        |
 |:---:|:-----:|:----------------:|:--------------------:|
-|Tower|0.7.5  |[tower.h][tower.h]|[tower.cpp][tower.cpp]|
+|Tower|0.7.6  |[tower.h][tower.h]|[tower.cpp][tower.cpp]|
 
 ![tower.jpg][image1]  
 _Example of tower_ | CCLicense by [nicubunu](http://opengameart.org/content/round-tower)
