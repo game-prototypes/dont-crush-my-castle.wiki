@@ -6,7 +6,7 @@ Each tile id in the tileset won't change until that tile is erased from the tile
 
 |Name   |Version|Header                |Implementation            |
 |:-----:|:-----:|:--------------------:|:------------------------:|
-|Tileset|0.7.5  |[tileset.h][tileset.h]|[tileset.cpp][tileset.cpp]|
+|Tileset|0.7.6  |[tileset.h][tileset.h]|[tileset.cpp][tileset.cpp]|
 
 |![Tileset][image1]                                                                          |
 |:------------------------------------------------------------------------------------------:|    
@@ -26,26 +26,18 @@ Some definitions are given to use in the class (see all definitions and global v
 * `tile_id lowest_free` represents the lowest id unused (to avoid having "holes" in the map)
 
 * `unsigned int tile_size` the width/height of a tile (in pixels)
-    
-**Static**
-* ~~`const static string tmx_tiletype_property`~~ defines the name of the property (_by default tmx_tiletype_property="tiletype"_) where the tile_type will be defined on a tmx file _(currently unused)_
 
 ###Constructors
 * `tileset()` default constructors, with empty name, and tile size equals to 0,0, lowest_free will also equals 0
 
-* ~~`tileset(const Tmx::Tileset *ts)`~~ constructor from a tmx node for tileset, using tmx_tiletype_property for tile_type properties in tmx _(currently unused)_
 
 * `tileset(const string &name,const ALLEGRO_BITMAP* bitmap,const vector<tile_type> & types,unsigned int tile_size,int ntiles=-1)` full constructor of a tileset, given by a name, a bitmap (which will be sliced into ntiles tiles with [slice_bitmap](Al Utils)), tiles types are given in the types vector, and each tile size is given with width and height, if ntiles<=0, it will generates all the possible tiles in the bitmap
 
-* `tileset(const ALLEGRO_BITMAP* bitmap,const vector<tile_type> &types,unsigned int tile_size,int ntiles=-1)` same as full constructor but without a name (which will be an empty name by default) 
-
 * `tileset(const string &name,const tile &t,unsigned int tile_size)` full constructor with only one tile (wich will be copied)
 
-* `tileset(const tile &t,unsigned int tile_size)` constructor with one tile without name
+* `tileset(const string &name,const tile &t)` simple constructor from one tile, size of tileset will be set from the tile given
 
 * `tileset(const XMElement *tileset_root)` constructor from an [XML element](XML)
-
-* `tileset(const tile &t)` simple constructor from one tile, size of tileset will be set from the tile given
 
 ###Destructor
 * `~tileset()` clear tile_list (erasing all tiles in tileset)
@@ -81,8 +73,6 @@ Some definitions are given to use in the class (see all definitions and global v
 * `void draw_resized_tile(tile_id id,float x,float y,unsigned int tile_size) const` draw the tile bitmap scaled to given tile_size
 
 * `void resize_tileset(int tile_size)` resize all the bitmaps of the tileset to the given size _All the bitmaps will be resized permanently, so you will never recover the original bitmaps...ever_
-
-* ~~`void add_tmx_tileset(const Tmx::Tileset *ts)`~~ adds another tmx tileset to current tileset, reassignind ids if necessary _currently unused_
 
 * `bool check() const` checks that all tiles in tileset have the tileset size
  
