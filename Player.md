@@ -32,8 +32,6 @@ Also a callback function (lose_funcion) should be given, so it will be called wh
 
 * `player(const string &name,tower_set &towers,game_objects &objects,tilemap &game_map,unsigned int lifes,unsigned int coins,function<void()> lose_function)` full constructor, with all the necessary information to create the player and player_controller
 
-* `player(tower_set &towers,game_objects &objects,tilemap &game_map,unsigned int lifes,unsigned int coins,function<void()> lose_function)` same as before, but for a player with no name
-
 ###Destructor
 * `~player()` destroy player and player controller, but don't modify the tower_set game_objects or map
 
