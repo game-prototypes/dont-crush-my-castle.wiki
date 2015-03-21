@@ -39,9 +39,9 @@ All methods in the struct are **public**
 
 * `void resize(unsigned int width,unsigned int height)` resize bitmap (this will change the original bitmap)
 
-* `bool check() const` returns true if everything is fine
-
 * `void destroy()` fully destroy attributes (bitmaps,animations and atk_attributes) does nothing to timers
+
+* `bool check() const` returns true if everything is fine
 
 ###XML Example
 XML element contains basic info of the tower (name and cost) as well as the bitmap path and an element with the [tower attack attributes](Tower Attack Attributes)
