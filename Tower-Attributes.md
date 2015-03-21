@@ -4,8 +4,8 @@ _This Documentation is from a code still under heavy development, you may find e
 Tower attributes defines the attributes of a kind of tower in a struct, it will have also a [atk_attributes](Tower Attack Attributes) associated, any [tower](Tower) instance is generated from it's tower attributes
 
 |Name            |Version|Header                                  |Implementation                              |
-|:--------------:|:-----:|:--------------------------------------:|:------------------------------------------:|
-|Tower Attributes|0.7.5  |[tower_attributes.h][tower_attributes.h]|[tower_attributes.cpp][tower_attributes.cpp]|
+|:--------------:|:-----:|:--------------------------------------:|:----------------------------------------:|
+|Tower Attributes|0.7.6  |[tower_attributes.h][tower_attributes.h]|[tower_attributes.cpp][tower_attributes.cpp]|
 
 ###Variables
 All variables of tower_attributes are **public**
