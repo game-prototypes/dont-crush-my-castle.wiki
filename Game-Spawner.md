@@ -7,7 +7,7 @@ The enemies by default will appear randomly between the different spawning posit
 
 |Name         |Version|Header                        |Implementation                    |
 |:-----------:|:-----:|:----------------------------:|:--------------------------------:|
-|Game Spawners|0.7.5  |[game_master.h][game_master.h]|[game_master.cpp][game_master.cpp]|
+|Game Spawners|0.7.6  |[game_master.h][game_master.h]|[game_master.cpp][game_master.cpp]|
 ###Definitions
 
 * `typedef std::stack<std::pair<unsigned int,string> > spawn_wave` defines a wave of enemies, being each element of stack the name of an enemy and the number of them, enemies will appear in the order of the stack elements
