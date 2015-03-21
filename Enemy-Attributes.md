@@ -5,7 +5,7 @@ All [enemies](Enemy) base attributes are defined on a struct as well as the anim
 
 |Name            |Version|Header                                  |Implementation                              |
 |:--------------:|:-----:|:--------------------------------------:|:------------------------------------------:|
-|Enemy Attributes|0.7.5  |[enemy_attributes.h][enemy_attributes.h]|[enemy_attributes.cpp][enemy_attributes.cpp]|
+|Enemy Attributes|0.7.6  |[enemy_attributes.h][enemy_attributes.h]|[enemy_attributes.cpp][enemy_attributes.cpp]|
 
 **Levels Ratio**
 * `const double level_ratio=0.3` shows the ratio each level will increase base values (default is 0.3, 30%)
