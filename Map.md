@@ -6,7 +6,7 @@ For the creation of new maps, the application [Tiled](https://github.com/bjorn/t
 
 |Name|Version|Header                |Implementation            |
 |:--:|:-----:|:--------------------:|:------------------------:|
-|Map |0.7.5  |[tilemap.h][tilemap.h]|[tilemap.cpp][tilemap.cpp]|
+|Map |0.7.6  |[tilemap.h][tilemap.h]|[tilemap.cpp][tilemap.cpp]|
 
 _Before reading more about maps, remember to check the pages about [tiles](Tile) and [tilesets](Tileset) as well as the [reference](Reference)_
 
@@ -112,9 +112,7 @@ _Any playable map should have at least one spawner and one destination_
 
 * `void set_background(const vector<vector<tile_id>> &back)` if given matrix its not rectangular (each row has different size) fills to the largest row (with null_tile_id)
 
-* `vector< vector<int> > generate_path_map() const` generates a new path_map from given background,foregound and destinations
-
-* ~~`void load_background(const Tmx::Layer *lay,int width,int height)`~~ loads from tmx file (currently unused)
+* `vector< vector<int> > generate_path_map() const` generates a new path_map from given background,foreground and destinations
 
 
 [tilemap.h]:https://github.com/demiurgosoft/dont-crush-my-castle/blob/master/include/map/tilemap.h
