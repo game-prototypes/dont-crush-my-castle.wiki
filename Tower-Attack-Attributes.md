@@ -5,7 +5,7 @@ Tower attack attributes define the characteristics of a tower-attack (type,damag
 
 |Name     |Version|Header                                          |Implementation                |
 |:-------:|:-----:|:----------------------------------------------:|:----------------------------:|
-|Tower Atk|0.7.5  |[tower_atk_attributes.h][tower_atk_attributes.h]|[tower_atk_attributes.cpp][tower_atk_attributes.cpp]|
+|Tower Atk|0.7.6  |[tower_atk_attributes.h][tower_atk_attributes.h]|[tower_atk_attributes.cpp][tower_atk_attributes.cpp]|
 
 **Attack types**
 There are different types of attack, defined on an enumeration ([see referece](Reference))
