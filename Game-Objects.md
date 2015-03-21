@@ -6,7 +6,7 @@ Game Objects controls the creation,updating and destroying of [game elements](Ga
 
 |Name        |Version|Header                          |Implementation                      |
 |:----------:|:-----:|:------------------------------:|:----------------------------------:|
-|Game Objects|0.7.5  |[game_objects.h][game_objects.h]|[game_objects.cpp][game_objects.cpp]|
+|Game Objects|0.7.6  |[game_objects.h][game_objects.h]|[game_objects.cpp][game_objects.cpp]|
 
 
 ###Definitions
