@@ -7,7 +7,7 @@ Defines an instance of an attack, all the attack information is stored in a [atk
 
 |Name     |Version|Header                    |Implementation                |
 |:-------:|:-----:|:------------------------:|:----------------------------:|
-|Tower Atk|0.7.5  |[tower_atk.h][tower_atk.h]|[tower_atk.cpp][tower_atk.cpp]|
+|Tower Atk|0.7.6  |[tower_atk.h][tower_atk.h]|[tower_atk.cpp][tower_atk.cpp]|
 
 ![explosion.png][image1]     
 _Attack collision animation example_  CCLicense by [Cuzco](http://opengameart.org/content/explosion)
