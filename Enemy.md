@@ -9,7 +9,7 @@ The control of enemies comes from that class [game master](Game Master), being t
 
 |Name |Version|Header            |Implementation        |
 |:---:|:-----:|:----------------:|:--------------------:|
-|Enemy|0.7.5  |[enemy.h][enemy.h]|[enemy.cpp][enemy.cpp]|
+|Enemy|0.7.6  |[enemy.h][enemy.h]|[enemy.cpp][enemy.cpp]|
 
 _Before reading more about enemies, remember to check the page about [enemy attributes](Enemy Attributes),[game object](Game Object) as well as the [reference](Reference)_
 
